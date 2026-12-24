@@ -254,7 +254,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1894** — Wojna o drogę nad jeziorem. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
 
-**III 1896** — Zatrzymano Weilandtów, w drodze do Ameryki. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up)
+**III 1896** — Zatrzymano Weilandtów tuż przed wyjazdem do Ameryki. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up)
 
 **13 X 1898** — Listonosz gasi ubranie na dziecku. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_243_259304)
 
@@ -397,7 +397,7 @@ Sąsiednia wieś po drugiej stronie jeziora. [43](http://maps.mapywig.org/m/Germ
 
 Wieś na południe od miasta. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
-**Kroniki okolicy** [Kiełpin](https://adamzorib.github.io/kielpin/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Polnica](https://adamzorib.github.io/polnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od folwarku pod miastem do jeziora
 
