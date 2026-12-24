@@ -1,0 +1,641 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · Folwark, który żywił zamek
+
+Kołdowo zaczyna się tuż za Człuchowem i ciągnie wzdłuż szosy na północny zachód, aż do małego jeziora. Do 1945 roku nazywało się Kaldau. Uwaga: Kałdowo i Kaldau leżą też pod Malborkiem. To zupełnie inna miejscowość. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
+
+### Groby z płyt
+
+Ludzie mieszkali tu dużo wcześniej niż Krzyżacy. W XIX wieku przyrodnik Hugo Conwentz opisał koło Kaldau groby ułożone z kamiennych płyt. [1](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324) [2](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=113) Podobne są w [Mosinach](https://adamzorib.github.io/mosiny/). Gdzie dokładnie leżały i ile ich było, nie podał.
+
+### Zimny dwór
+
+Krzyżacy mieli koło swoich zamków folwarki, czyli wielkie gospodarstwa. W okolicy Człuchowa największy był Kalthof, dosłownie „zimny dwór”. Miał wyżywić cały [konwent](https://adamzorib.github.io/czarne/slownik.html#komtur). [3](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Według starszego opracowania pracowały na nim cztery pługi. [4](https://www.digitale-sammlungen.de/de/view/bsb11370481?page=382)
+
+Z niemieckiego Kaldenhof zrobiło się po niemiecku Kaldau, a po polsku Kałdowo. Tak przynajmniej łączy te nazwy wydawca starych dokumentów, ksiądz Paul Panske. [5](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+![Zamek, który trzeba było wyżywić](assets/zamek2011.webp)
+
+Zamek w Człuchowie, 16 lipca 2011 roku. Fot. Paweł Rhode, CC0, Wikimedia Commons. [61](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w_-_zamek_(Cz%C5%82uch%C3%B2w%C3%B2,_Schlochau).jpeg)
+
+## 1454–1772 · Pańszczyzna, żyto i karczma
+
+### Kto tu pracował
+
+Folwark przeszedł po Krzyżakach w ręce polskich [starostów](https://adamzorib.github.io/czarne/slownik.html#starosta). W 1565 roku musieli na nim pracować chłopi z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). [6](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html) Chłopi z [Rychnów](https://adamzorib.github.io/rychnowy/) też, a zimą wozili zboże starosty aż do Gdańska. [7](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) Obie wiadomości znamy z gminnego opracowania, które nie podaje źródeł.
+
+### Rok 1663 w liczbach
+
+Po wojnie ze Szwecją urzędnicy króla policzyli zbiory z folwarku. Zebrano między innymi 128 kóp żyta, czyli ponad siedem i pół tysiąca snopów. Dało to 535 miar ziarna. Z tego 260 trzeba było od razu odłożyć na zasiew, a 210 zjedli ludzie na folwarku i na zamku. Zostało 65. W druku jest tu jakaś pomyłka, bo z podanych snopów żyta wyszłoby mniej. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![Zbiory z folwarku Kałdowo](assets/folwark1664.webp)
+
+Rachunek za 1663 rok. W kolejnych rubrykach: ile zebrano, ile poszło na zasiew, ile zjedzono i co zostało. Druk z 1938 roku. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Karczma „na Kałdowie”
+
+Kałdowem nazywano też przedmieście Człuchowa, tam gdzie wychodziła droga na Chojnice. [9](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Stała tam karczma starosty. W 1789 roku zwano ją żydowską. Na początku XX wieku na jej miejscu stał hotel Jankego. [9](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Przedmieście powstało na ziemi, która dawniej należała do folwarku. [16](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+W 1748 roku dzierżawca płacił za folwark 1500 złotych rocznie. [10](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+## 1772–1871 · Rząd dzieli folwark
+
+### Stodoła za 750 talarów
+
+Po rozbiorze folwark przejął król pruski. Urzędnik Schulemann, który dzierżawił dobra, wystawił w Kałdowie stodołę za 750 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). Zbankrutował, a po jego śmierci okazało się, że jest winien 8429 talarów samej zaległej dzierżawy. [12](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+![Kaldau nad jeziorem](assets/mapa17961802.webp)
+
+Mapa Schröttera. Folwark stoi na północny zachód od miasta, przy górnym końcu małego jeziora. [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Mróz przerywa sprzedaż
+
+W 1829 roku rząd ogłosił, że chce się pozbyć obu folwarków, Schlochau i Kaldau. Razem miały 5306 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) pól, łąk, pastwisk i jezior, tuż przy mieście i przy szosie z Berlina do Królewca. Były dwie możliwości: sprzedać wszystko naraz, najmniej za 18 328 talarów i stałe opłaty, albo pociąć na działki. Na 47 gospodarstw i 37 małych działek dla chałupników i ogrodników. [13](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=681)
+
+![5306 mórg do wzięcia](assets/sprzedaz1829.webp)
+
+Ogłoszenie rządu w dzienniku urzędowym. [13](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=681)
+
+Zaczęto sprzedawać działki. Jesienią przyszedł wczesny mróz i spadł śnieg, trzeba było przerwać. Zostało 37 działek. Na 12 maja 1830 roku, na ósmą rano, wyznaczono następny termin. Kto chciał licytować, musiał pokazać, że go stać. Kupujący dostawał trzy lata darmowego wypasu w lesie. [14](https://www.digitale-sammlungen.de/de/view/bsb10014902?page=284)
+
+### Wieś wzdłuż drogi
+
+Tak powstało dzisiejsze Kołdowo, wieś wyciągnięta wzdłuż szosy. [44](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) Resztę folwarku kupił urzędnik Preuss. [15](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) W 1846 roku było już 37 domów i 305 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=520) W 1867 roku cała gmina miała ich 1115, prawie cztery razy więcej. [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+Na gruntach folwarku wyrosło też nowe przedmieście, Neu Schlochau, czyli Nowy Człuchów. Miało własnego sołtysa i własną pieczęć. Nie było na niej żadnego obrazka, tylko napis. [16](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+### Jesień 1848
+
+Jesienią 1848 roku przyszła zaraza, najpewniej cholera. W Człuchowie zachorowało 59 osób i 29 zmarło. W Kaldau zachorowało pięć, zmarła jedna. [18](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
+
+## 1871–1918 · Wojna o drogę i balon z Berlina
+
+### Znak krzyża
+
+Nauczyciel Wagner miał 21 lat i był katolikiem. Od maja 1883 roku uczył w Sztumie. Wkrótce przyszedł na jego lekcję kierownik szkoły i zobaczył, że przy modlitwie żegna się znakiem krzyża także wiele dzieci ewangelickich. Zrobiła się z tego sprawa w gazetach. Wagnera przeniesiono do Kaldau. [23](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=302)
+
+Władze tłumaczyły potem, że samo żegnanie się nie było winą. Przeniosły go, bo podobno rozpowszechniał o tej sprawie nieprawdę. I nie wysłały go wcale „do nędznej wsi”, tylko do Kaldau, które ma 1300 mieszkańców i łączy się z miastem powiatowym. Gazeta nie uwierzyła. Dopisała, że związek między znakiem krzyża a przeniesieniem i tak widać, a resztę niech ocenią czytelnicy, którzy wiedzą, jak traktuje się niewygodnych urzędników. [23](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=302)
+
+![„Nie do nędznej wsi”](assets/nauczyciel1884.webp)
+
+Koniec listu władz szkolnych w berlińskiej gazecie „Germania”. [23](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=302)
+
+### Dziewięćdziesięcioro na jednego
+
+W 1887 roku do szkoły chodziło 275 dzieci, ewangelickich i katolickich razem. Uczyło ich trzech nauczycieli: Eduard Gohr, Peter Arndt i Edwin Weidemann. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+
+### Dwa dni w maju
+
+W maju 1886 roku znaleziono martwego robotnika Gregora z Kaldau. Leżał obok gospody Dobrindta, z której niedawno wyszedł. Ślady wskazywały, że ktoś go zabił. Dzień później ta sama gazeta podała, że od dwóch tygodni panuje we wsi tyfus plamisty. Zmarło już ponad dziesięć osób. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_121_139450/page/n2/mode/1up)
+
+![Dwa dni w maju](assets/gospodatyfus1886.webp)
+
+Dwie wiadomości z tej samej rubryki. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_121_139450/page/n2/mode/1up)
+
+### Otwarty grób
+
+We wrześniu 1890 roku ktoś otworzył grób na cmentarzu ewangelickim i okaleczył ciało. Pismo dla lekarzy podało, co ludzie o tym myślą. Gdy w rodzinie umierał jeden po drugim, zabobon kazał odciąć zmarłemu głowę i ją odwrócić. [27](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008) Gazeta z Torunia wiedziała, że pochowano go około dwunastu lat wcześniej, a we wsi krążą „najróżniejsze plotki”. Sprawcy nie wykryto. [62](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72213088)
+
+![Zabobon](assets/grob1890.webp)
+
+Notatka w piśmie dla lekarzy. [27](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
+
+### Pantofle na drodze
+
+W czerwcu 1894 roku kilku chałupników znad jeziora chciało zabronić gospodarzowi Warnkemu drogi, która biegła wzdłuż brzegu. W niedzielę wieczorem mężczyźni, kobiety i dzieci czekali na jego bydło. Zagrodzili drogę, bili zwierzęta pałkami i grozili, że powalą każdego. Tak było „każdego ranka, południa i wieczora”. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
+
+Miejscowy urzędnik nic nie wskórał. Sprowadzono żandarma Böckera z miasta. Kiedy przyjechał, mężczyźni byli w pracy, a drogi pilnowały kobiety „z potężnymi pałkami”. Nie chciały ustąpić. Żandarm spiął konia. Koń stanął dęba, a kobiety rozbiegły się na wszystkie strony, „zostawiając tylko kilka pantofli”. Rano droga znów była zagrodzona palami i płotem. Trzeba było oczyścić ją przymusem. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
+
+![„Zostawiając tylko kilka pantofli”](assets/droga1894.webp)
+
+Gazeta z Grudziądza, wiadomość z 19 czerwca. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
+
+### Tuż przed odjazdem
+
+W marcu 1896 roku zatrzymano wczesnym rankiem małżeństwo Weilandtów, chałupników z Kaldau. Za chwilę mieli wyjechać do Ameryki. Dom i meble już sprzedali. Mieli do odsiedzenia trzy miesiące za udział w zbiorowej przemocy i chcieli uciec przed karą. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up) Najpewniej chodziło o tamtą drogę, ale gazeta tego nie mówi.
+
+![„Tuż przed odjazdem do Ameryki”](assets/aresztowanie1896.webp)
+
+Gazeta z marca 1896 roku. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up)
+
+### Listonosz
+
+13 października 1898 roku na czteroletnim synku robotnika Lüdtkego zapaliło się ubranie. Listonosz usłyszał krzyk, przybiegł i zgasił ogień. Chłopiec był tak poparzony, że gazeta wątpiła, czy przeżyje. Co było dalej, nie wiemy. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_243_259304)
+
+### Świadek, który nie chciał mówić
+
+W 1899 roku robotnik Joseph Nehring zeznawał w sądzie w Chojnicach. Umiał po niemiecku, ale uparcie nie chciał w tym języku mówić. Dostał dobę aresztu. Odprowadzono go od razu. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77462971/page/n1/mode/1up) W jakim języku chciał zeznawać, gazeta nie pisze. Najpewniej po polsku.
+
+### Panna i gwoździe
+
+W 1894 roku kapitanowa Leistikow szukała wychowawczyni dla dwóch dziewczynek, sześć i osiem lat. Miała znać się na muzyce. Na początek dawano 300 marek. [28](https://www.digitale-sammlungen.de/de/view/bsb11464132?page=598) W 1910 roku Adolf Splettstößer zgłosił w urzędzie patentowym narzędzie do wyciągania dużych gwoździ. [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_193_165320/page/n4/mode/1up)
+
+### Czterysta metrów od celu
+
+7 czerwca 1913 roku w Berlinie wystartowało dwanaście balonów. Wiał mocny wiatr. Każdy pilot sam wybierał cel, musiał być dalej niż 250 kilometrów. Balon „Atlas” uderzył w komin gazowni i zawisł na nim. Załogę zdjęła straż, powłoka spłonęła. [37](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up)
+
+O zmierzchu ruszył balon „Chemnitz” z lekarzem wojskowym, doktorem Koschelem. Za cel obrał Kaldau, 297 kilometrów od Berlina. Wylądował 400 metrów od celu i wygrał. Drugi pilot też wybrał Kaldau. Chybił o ponad osiem kilometrów i był trzeci. [37](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up) Dlaczego obaj wybrali akurat tę wieś, nie wiemy.
+
+![Wyścig balonów](assets/balon1913.webp)
+
+Sprawozdanie w wiedeńskim piśmie lotniczym. Na liście wyników pierwsza jest „Chemnitz”. [37](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up)
+
+### Halo, numer 1
+
+W książce telefonicznej z 1914 roku numer 1 w Człuchowie ma browar R. Leya w Kaldau. Dopiero numer 2 ma landratura, czyli urząd powiatowy, również „Kaldau”. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up) Miasto i wieś były już wtedy zrośnięte.
+
+![Numer 1: browar](assets/telefony1914.webp)
+
+Dwa fragmenty tej samej szpalty książki telefonicznej. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up)
+
+## 1918–1945 · Podania i strzały
+
+### Część miasta
+
+Po pierwszej wojnie światowej Kaldau przyłączono do Człuchowa. [44](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) Dokładnej daty nie znaleźliśmy. W kalendarzu na 1927 rok urząd stanu cywilnego nazywa się już „Schlochau mit Kaldau”. [39](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) Wieś zachowała szkołę. W 1927 roku uczyło się w niej 124 dzieci. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
+
+### Diabeł na świni
+
+Nauczyciel E. Boenigk zapisał opowieści swoich uczniów. Wydrukowano je w 1928 roku. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
+
+Rosina Wollschläger opowiedziała o skarbie. Zakopali go pod starą gruszą francuscy żołnierze w drodze do Rosji i już nie wrócili. Pewien człowiek kopał trzy noce. Nie wolno mu było ani mówić, ani się śmiać. Skarb leżał już na taczce, kiedy nadjechał diabeł na świni. Świnia chrząkała i kwiczała, a diabeł popisywał się sztuczkami. Człowiek się roześmiał. Huknęło i skarbu nie było. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
+
+Gerhard Maser opowiedział o człowieku, który przyjechał z Ameryki z pieniędzmi odwiedzić krewnych. Gdy wracał, przy moście Zillnitz pękł dyszel wozu. Poszli do lasu wybrać drzewo na nowy. Woźnica wiedział o pieniądzach. Zabił go siekierą. „Od tego czasu przy moście Zillnitz straszy”. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
+
+Sam strumyk ma bardzo starą nazwę. Już w 1351 roku komtur wymienił w dokumencie młyna w [Krępsku](https://adamzorib.github.io/krepsk/) strumyk „Czilnitz”. [64](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej ten sam. Dziś to Silnica. Płynie przez Kołdowo i wpada do jeziora w Krępsku. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
+
+W trzeciej opowieści chłop z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) spotyka na drodze nagiego, owłosionego człowieka. Ten prosi: gdy będziesz wracał, przywieź mi ubranie. Chłop odmawia. W domu padają mu konie. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
+
+![„O zmierzchu”](assets/podania1928.webp)
+
+Opowieści uczniów z Kaldau w kalendarzu powiatowym. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
+
+### Strzały po gospodzie
+
+W sierpniu 1932 roku, w czasie walk między partiami, siedemdziesięcioletni leśniczy Roepke strzelił do czterech robotników. Jeden, Spors, zginął, dwaj byli ranni. Według gazety z Coburga grozili mu w gospodzie i próbowali go napaść w drodze do domu. Byli bliscy komunistom, a leśniczy nazistom. [42](https://www.digitale-sammlungen.de/de/view/bsb00001170?page=1738) To relacja tylko jednej strony. Jak skończyło się śledztwo, nie wiemy.
+
+### Obóz, którego nie ma na mapie
+
+20 lutego 1945 roku samolot sfotografował Człuchów. Niecały kilometr na północny zachód od miasta, przy szosie do Kaldau, widać baraki ustawione w półkole wokół placu apelowego. Badacze zdjęć lotniczych zauważyli, że obozu nie ma ani na planie miasta, ani na mapie z 1943 roku. Czyj był, nie piszą. [44](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146)
+
+Tydzień później, 27 lutego, Człuchów zajęła radziecka 19. Armia. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+## Od 1945 · Przedmieście, które znów jest wsią
+
+### Przedmieście rolnicze
+
+Po wojnie Kałdowo zostało najpierw przy mieście. Spis nazw z 1948 roku podaje: „Kałdowo – przedm. roln.”. [46](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W 1970 roku liczono je już do wiejskiej gromady [Chrząstowo](https://adamzorib.github.io/chrzastowo/). [48](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Kiedy dokładnie wyszło z miasta, nie wiemy. W grudniu 1972 roku zapisano je do nowej gminy Chrząstowo z siedzibą w Człuchowie. [49](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536) Nazwę zapisywano różnie, raz Kałdowo, raz Kołdowo. [47](https://polona.pl/preview/006e8dc1-4970-4417-b9f1-fbfce0f74f8a) [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
+
+### Lina
+
+W 1973 roku krowa Lina z tutejszego gospodarstwa zajęła trzecie miejsce w województwie. Miała szesnaście lat i dała do tej pory 66 tysięcy kilogramów mleka. Przeciętna krowa dawała wtedy w całym życiu od 12 do 15 tysięcy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
+
+### Dwadzieścia godzin
+
+W czerwcu 2000 roku przy budowie gazociągu płomień cofnął się do butli z acetylenem. Mogła wybuchnąć, a odłamki poleciałyby na 150 metrów. Spawacze sami pojechali po strażaków. Ci polewali butlę wodą ponad dwadzieścia godzin. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59868)
+
+### „Tak, żeby nie wygrać”
+
+Józef Mikołajczyk przyjechał w okolice Człuchowa w sierpniu 1945 roku. Sołtysem Kołdowa został w 1956 roku. Był nim 47 lat, a gazeta napisała, że 48. W 2003 roku miał 73 lata i zdrowie już nie pozwalało. Wystartował jeszcze raz, ale jak mówił, „tak, żeby nie wygrać”. Udało się. Zastąpił go Stanisław Dąbrowski. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540)
+
+### „Nie byłem orłem”
+
+Sylwester Kudźma z Kołdowa badał w Irlandii lasery. W lutym 2006 roku o jego zespole napisał dziennik „The Irish Times”. W sierpniu opowiadał o tym gazecie z Człuchowa. „W szkole podstawowej w Kołdowie nie byłem orłem”, wspominał. Był leworęczny i miał kłopoty z pisaniem. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
+
+W tym samym roku na Zielone Świątki kilkanaście kół gospodyń gotowało tu potrawy z makaronu. Drwale mieli swój konkurs, a sołtysi z przewodniczącymi kół gospodyń ścigali się w piłowaniu. Ksiądz, który był w jury, przyznał: „Nie pamiętam, kiedy tak dobrze jadłem”. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81586)
+
+### Obwodnica na podwórku
+
+W czerwcu 2008 roku miasto narysowało obwodnicę, która miała przejść przez Kołdowo. „Sołtys: nie chcę obwodnicy na podwórku”, napisała gazeta. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515) Na zebranie przyszło tyle ludzi, ile sołtys jeszcze nie widział. Jeden z mieszkańców znalazł w tym coś dobrego: „poznałem sąsiadów”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516)
+
+W lipcu w środku wsi paliła się obora z siedemdziesięcioma tonami słomy. Bydło pomogli wyprowadzić sąsiedzi. Przyjechało dziesięć jednostek straży. Dogaszały słomę do drugiej w nocy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82539)
+
+### Zielona Dolina
+
+We wrześniu 2008 roku mieszkańcy dostali pieniądze na miejsce spotkań nad jeziorem. Miały tam być boisko do siatkówki, ławki i ognisko. „Ani szkoły u nas nie ma, ani przedszkola, wieś rozciągnięta i blisko miasta”, tłumaczył jeden z nich. Grupa nazwała się Kwiaty Kołdowa, a jej projekt Zielona Dolina. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82578)
+
+### Dziś
+
+Pod koniec 2025 roku gmina naliczyła w Kołdowie 586 mieszkańców. [60](https://pl.wikipedia.org/wiki/Ko%C5%82dowo) W spisie z 2021 roku jest ich 1094. [59](https://www.polskawliczbach.pl/wies_Koldowo) Różnica bierze się najpewniej stąd, że spis doliczył osady wokół wsi.
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**1565** — Chłopi z Wierzchowa odrabiają tu pańszczyznę. [6](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+
+**1663** — Rachunek ze zbiorów folwarku. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**1748** — Folwark przynosi 1500 złotych dzierżawy. [10](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+**1789** — Karczma „na Kałdowie” zwana żydowską. [9](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+**1829** — Rząd sprzedaje folwarki pod Człuchowem. [13](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=681)
+
+**12 V 1830** — Drugi termin licytacji, przerwanej przez mróz. [14](https://www.digitale-sammlungen.de/de/view/bsb10014902?page=284)
+
+**1838** — Nowy Człuchów ma własną pieczęć. [16](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+**1846** — 37 domów i 305 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=520)
+
+**X 1848** — Zaraza, w Kaldau pięć osób chorych. [18](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
+
+**1867** — Cała gmina ma już 1115 mieszkańców. [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+**1884** — Do Kaldau przenoszą nauczyciela Wagnera. [23](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=302)
+
+**V 1886** — Śmierć przy gospodzie i tyfus plamisty. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_121_139450/page/n2/mode/1up)
+
+**1887** — 275 uczniów i trzech nauczycieli. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+
+**IX 1890** — Ktoś otwiera grób na cmentarzu. [27](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
+
+**VI 1894** — Wojna o drogę nad jeziorem. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
+
+**III 1896** — Zatrzymano Weilandtów, w drodze do Ameryki. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up)
+
+**13 X 1898** — Listonosz gasi ubranie na dziecku. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_243_259304)
+
+**1899** — Doba aresztu dla świadka Nehringa. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77462971/page/n1/mode/1up)
+
+**1910** — Narzędzie do wyciągania gwoździ. [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_193_165320/page/n4/mode/1up)
+
+**7 VI 1913** — Balon z Berlina ląduje 400 metrów od celu. [37](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up)
+
+**1914** — Telefon numer 1 ma browar w Kaldau. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up)
+
+**1927** — Kaldau jest częścią miasta. [39](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/)
+
+**1928** — Podania zapisane od dzieci. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
+
+**9 VIII 1932** — Leśniczy strzela do robotników. [42](https://www.digitale-sammlungen.de/de/view/bsb00001170?page=1738)
+
+**20 II 1945** — Zdjęcie lotnicze z nieznanym obozem. [44](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146)
+
+**27 II 1945** — Armia radziecka zajmuje Człuchów. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+**1948** — „Przedmieście rolnicze” Człuchowa. [46](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+
+**9 XII 1972** — Uchwała: Kołdowo wchodzi do nowej gminy Chrząstowo. [49](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536)
+
+**1973** — Krowa Lina jest trzecia w województwie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
+
+**VI 2000** — Strażacy chłodzą butlę ponad dwadzieścia godzin. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59868)
+
+**III 2003** — Odchodzi sołtys Józef Mikołajczyk. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540)
+
+**VI 2008** — Zebranie w sprawie obwodnicy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516)
+
+**IX 2008** — Pieniądze na miejsce spotkań nad jeziorem. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82578)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Kołdowie?
+
+*Cała gmina z przysiółkami, jeśli nie napisano inaczej*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1846 | 305 | 37 domów. [17](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=520) |
+| 1867 | 1115 | [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 1114 | 149 domów; 775 ewangelików, 324 katolików, 15 Żydów. [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1885 | 1248 | Z Nowym Człuchowem, gdzie mieszkało 259 osób. [24](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 1271 | 163 domy. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
+| 1905 | 1272 | 167 domów. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
+| 1910 | 1164 | 164 domy. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
+| 2002 | 640 | Spis powszechny. [59](https://www.polskawliczbach.pl/wies_Koldowo) |
+| 2021 | 1094 | Spis powszechny. [59](https://www.polskawliczbach.pl/wies_Koldowo) |
+| 2025 | 586 | Według raportu gminy. [60](https://pl.wikipedia.org/wiki/Ko%C5%82dowo) |
+
+### Imiona i nazwiska
+
+**Schulemann** — urzędnik i dzierżawca, zbankrutował około 1800 roku
+
+**Jan Fryderyk Preuss** — kupił resztę folwarku około 1830 roku
+
+**Wagner** — nauczyciel przeniesiony ze Sztumu, 1884 rok
+
+**Eduard Gohr, Peter Arndt, Edwin Weidemann** — nauczyciele, 1887 rok
+
+**Gregor** — robotnik, znaleziony martwy w 1886 roku
+
+**G. Warnke** — gospodarz, 1894 rok
+
+**Böcker** — żandarm z Człuchowa
+
+**Weilandtowie** — małżeństwo chałupników, 1896 rok
+
+**Joseph Nehring** — robotnik, świadek w sądzie w 1899 roku
+
+**Adolf Splettstößer** — wynalazca narzędzia do gwoździ, 1910 rok
+
+**Koschel** — lekarz wojskowy, pilot balonu „Chemnitz”
+
+**R. Ley** — właściciel browaru, telefon numer 1
+
+**E. Boenigk** — nauczyciel, zapisał podania dzieci
+
+**Rosina Wollschläger i Gerhard Maser** — uczniowie, 1928 rok
+
+**Roepke i Spors** — leśniczy i robotnik, 1932 rok
+
+**Józef Mikołajczyk** — sołtys od 1956 do 2003 roku
+
+**Sylwester Kudźma** — naukowiec, uczył się w Kołdowie
+
+### Gdzie szukać śladów rodziny?
+
+Szukaj zestawu *Kaldau, Kreis Schlochau*. Samo *Kaldau* albo *Kałdowo* to w wyszukiwarkach najczęściej wieś pod Malborkiem. [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c) Przysiółki miały własne nazwy: Eichberge, Müggenburg, Neuland, Niederung, Sandung. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+
+Od 1874 roku wieś miała własny urząd stanu cywilnego (*Standesamt Kaldau*). [21](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=101) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) W 1927 roku był już wspólny z miastem. [39](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) Ewangelicy i katolicy należeli do parafii w Człuchowie. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n215/mode/1up)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcie browaru Leya. Zdjęcie szkoły. Wspomnienia o barakach przy szosie z 1945 roku. Zdjęcia krowy Liny z wystawy.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Kołdowem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Kołdowo (Kaldau)
+
+Około 1800 roku folwark stał przy górnym końcu jeziora. Domy ciągną się stąd szosą aż pod miasto. [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Człuchów (Schlochau)
+
+Zamek, który folwark żywił. Po pierwszej wojnie światowej Kołdowo przyłączono do miasta. W 1970 roku należało już do wiejskiej gromady. [3](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [44](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) [48](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+### Most Zillnitz (Zillnitz-Brücke)
+
+Przy drodze do Rzeczenicy. Zapewne tutaj według podania straszy. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
+
+### Piaskowo (Sandung)
+
+Rząd domów na piaskach, przysiółek Kaldau. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [60](https://pl.wikipedia.org/wiki/Ko%C5%82dowo)
+
+### Jezioro (Sprinz-See)
+
+W 1829 roku rząd sprzedawał folwark razem z prawem połowu w tym jeziorze. [13](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=681)
+
+### Stołczno (Stolzenfelde)
+
+Las z mostem Zillnitz leżał między Stołcznem a Kołdowem. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
+
+### Kiełpin (Woltersdorf)
+
+Sąsiednia wieś z dworem i stacją. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Ględowo (Lichtenhagen)
+
+Sąsiednia wieś po drugiej stronie jeziora. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Dębnica (Damnitz)
+
+Wieś na południe od miasta. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+**Kroniki okolicy** [Kiełpin](https://adamzorib.github.io/kielpin/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Polnica](https://adamzorib.github.io/polnica/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer od folwarku pod miastem do jeziora
+
+Mapa z lat trzydziestych. Zaczynamy przy mieście, idziemy długą szosą i kończymy na piaskach.
+
+### Folwark pod miastem (Gut)
+
+Najpewniej dawny folwark Schlochau, sprzedawany w 1829 roku razem z Kaldau. [13](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=681) [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Książka z 2000 roku nazywa go dworem Kaldau i wywodzi z czasów krzyżackiego zamku. [44](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146)
+
+### Wieś przy szosie (Chaussee)
+
+Działki pocięto po 1829 roku. Pola to wąskie pasy, prosto od drogi. [44](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Szkoła (Schule)
+
+W 1887 roku 275 dzieci i trzech nauczycieli. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+
+### Jezioro (Sprinz-See)
+
+Wzdłuż jeziora biegła droga, o którą walczono w 1894 roku. Zapewne po tej, wschodniej stronie. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
+
+### Kaldau (Kaldau)
+
+Miejsce starego folwarku na mapie z około 1800 roku. Tu łączą się drogi. [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Piaskowo (Sandung)
+
+Nazwa niemiecka i polska znaczą to samo: piaski. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [60](https://pl.wikipedia.org/wiki/Ko%C5%82dowo)
+
+## Kaldau im Kreis Schlochau
+
+Kołdowo, bis 1945 Kaldau, beginnt gleich hinter Schlochau. Hier lag der Kalthof, das größte Vorwerk der Komturei, das den Konvent der Burg zu versorgen hatte. [3](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) 1829 bot die Regierung die Vorwerke Schlochau und Kaldau zum Verkauf an. [13](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=681) Früher Frost unterbrach die Versteigerung. [14](https://www.digitale-sammlungen.de/de/view/bsb10014902?page=284) Aus der Aufteilung entstand das lange Straßendorf. [44](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146)
+
+Im Juni 1894 stritten Käthner am See mit dem Besitzer Warnke um einen Weg. Als der Gendarm Böcker kam, liefen die Frauen davon, „nur einige Pantoffeln zurücklassend“. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up) 1913 landete der Ballon „Chemnitz“ aus Berlin 400 Meter vom gewählten Ziel Kaldau entfernt und gewann. [37](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up) Der Lehrer E. Boenigk sammelte 1928 Sagen seiner Schüler. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
+
+Einwohner der Gemeinde: 305 im Jahr 1846, 1114 im Jahr 1871, 1164 im Jahr 1910. Später gehörte Kaldau zur Stadt. [17](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=520) [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [39](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/)
+
+Zur Familienforschung: eigenes Standesamt Kaldau, Pfarreien in Schlochau. Nicht verwechseln mit Kaldau bei Marienburg. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Schriften der Naturforschenden Gesellschaft in Danzig, Neue Folge, t. 5 (sprawozdanie za lata osiemdziesiąte XIX w.)](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324) · DE  
+   Groby skrzynkowe w powiecie człuchowskim: Kaldau, Buschwinkel, Damnitzer Mühle, Mossin i Marienfelde. — Odczyt ze skanu · XII 2026
+
+2. [A. Lissauer, Die prähistorischen Denkmäler der Provinz Westpreussen, 1887](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=113) · DE  
+   Kaldau w wykazie miejsc, gdzie dr Conwentz stwierdził groby skrzynkowe. — Tekst rozpoznany maszynowo · XII 2026
+
+3. [K. Kasiske, Ordenskomturei Schlochau (Grenzmarkführer), 1938](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   S. 19 (obraz 25). Kalthof (= Kaldau), największy folwark zakonny tuż przy zamku, żywił konwent. — Odczyt ze skanu · XII 2026
+
+4. [Preussen vor 500 Jahren, 1878](https://www.digitale-sammlungen.de/de/view/bsb11370481?page=382) · DE  
+   „Kalthof, Kaldau, 4 Pflüge”: cztery pługi na folwarku. — Tekst rozpoznany maszynowo · XII 2026
+
+5. [P. Panske, Documenta Capitaneatus Slochoviensis, 1935](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. XVI (obraz 22). Stare folwarki starostwa w Strzeczonie i Kałdowie, „im Kaldenhofe”, pod miastem Człuchów. — Odczyt ze skanu · XII 2026
+
+6. [Rys historyczny – Wierzchowo (wg A. Kisielowskiego), archiwalna strona Urzędu Gminy Człuchów](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html) · PL  
+   Według lustracji z 1565 r. chłopi z Wierzchowa odrabiali pańszczyznę na folwarku w Kołdowie. Bez przypisów źródłowych. — Opracowanie wtórne · odczyt XII 2026
+
+7. [Rys historyczny – Rychnowy, archiwalna strona Urzędu Gminy Człuchów](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) · PL  
+   Według lustracji z 1565 r. chłopi z Rychnów odrabiali szarwark w Kołdowie i zimą wozili starościńskie zboże do Gdańska. Bez przypisów. — Opracowanie wtórne · odczyt XII 2026
+
+8. [J. Paczkowski, Opis królewszczyzn w województwach chełmińskiem, pomorskiem i malborskiem w roku 1664, 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 171 (obraz 189). Folwark Kałdowo: zbiory z 1663 r., wysiew, zboże na wikt zamku. — Odczyt ze skanu · XII 2026
+
+9. [K. Kościński, Człuchów, „Roczniki Towarzystwa Naukowego w Toruniu” 14, 1907](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
+   S. 136 (obraz 142). 1690: rozwalona chałupa przy lipie i Bożej Męce dla Jana Mroczyńskiego; przypis o karczmie „na Kałdowie”, zwanej w 1789 r. żydowską. — Odczyt ze skanu · XII 2026
+
+10. [„Roczniki Towarzystwa Naukowego w Toruniu” 11, 1904 (spis dochodów starostwa z 1748 r.)](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) · PL  
+   S. 207 i 222 (obrazy 217 i 232). Arenda folwarku Kałdowskiego 1500 zł; Kuchenna Dąbrówka pod Kałdowem. — Odczyt ze skanu · XII 2026
+
+11. [F. L. von Schrötter, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, ark. XIV, 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Kaldau na północny zachód od miasta, przy skrzyżowaniu dróg nad wydłużonym jeziorkiem; obok znak cegielni. — Odczyt ze skanu · XII 2026
+
+12. [K. Kościński, Człuchów, „Roczniki Towarzystwa Naukowego w Toruniu” 14, 1907](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
+   S. 139 (obraz 145), por. s. 156. Amtman Schulemann stawia w Kałdowie stodołę za 750 talarów i bankrutuje. — Odczyt ze skanu · XII 2026
+
+13. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1829](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=681) · DE  
+   S. 377–378. Rząd sprzedaje folwarki Schlochau i Kaldau: 5306 mórg, gorzelnia, polowanie, dwa jeziora. Cena minimalna i parcele na s. 378. — Odczyt ze skanu · XII 2026
+
+14. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1830](https://www.digitale-sammlungen.de/de/view/bsb10014902?page=284) · DE  
+   S. 140–141 (obrazy 284–285). Ogłoszenie z 25 II 1830: wczesny mróz i śnieg przerwały sprzedaż parcel; zostało 37 działek, w tym siedem przy folwarku Kaldau. — Odczyt ze skanu · XII 2026
+
+15. [K. Kościński, Człuchów, „Roczniki Towarzystwa Naukowego w Toruniu” 14, 1907](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
+   S. 156 (obraz 162). Folwark kupuje około 1830 r. amtman Preuss, około 1851 r. Karol Ludwig Hennig. — Odczyt ze skanu · XII 2026
+
+16. [K. Kościński, Człuchów, „Roczniki Towarzystwa Naukowego w Toruniu” 14, 1907](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
+   S. 124 (obraz 130). Nowy Człuchów (Neu Schlochau) z własnym sołtysem i pieczęcią bez godła, 1838. — Odczyt ze skanu · XII 2026
+
+17. [Topographisch-statistisch-historisches Lexikon von Deutschland, 1846](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=520) · DE  
+   Kaldau: kolonia, 37 domów i 305 mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
+
+18. [Amts-Blatt der Königlichen Regierung zu Marienwerder nr 46, 10 XI 1848](https://archive.org/details/pbc.gda.pl.Nr_046_74993) · DE  
+   Od 25 października w Kaldau 5 chorych, 4 wyzdrowiało, 1 zmarł. — Tekst rozpoznany maszynowo · XII 2026
+
+19. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n215/mode/1up) · DE  
+   S. 134–135, nr 145. Wieś: 5157,34 morgi, 97 domów, 864 mieszkańców, własna szkoła. — Odczyt ze skanu · XII 2026
+
+20. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, wyd. 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   S. 484–485, nr 42. 149 domów, 1114 osób; w 1867 r. 1115. — Odczyt ze skanu · XII 2026
+
+21. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1875](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=101) · DE  
+   Obwód urzędowy nr 16 i urząd stanu cywilnego nr 17 Kaldau. — Tekst rozpoznany maszynowo · XII 2026
+
+22. [Słownik geograficzny Królestwa Polskiego, t. III, 1882, hasło Kałdowo](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c) · PL  
+   S. 717 (obraz 723). Wieś włościańska przy bitym trakcie do Białego Boru; dalej osobne hasła Kałdowo pod Tucholą i pod Malborkiem. — Odczyt ze skanu · XII 2026
+
+23. [Germania (Berlin) nr 37, luty 1884](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=302) · DE  
+   List rejencji: katolicki nauczyciel Wagner przeniesiony ze Sztumu do Kaldau, które nie jest „nędzną wsią”. — Odczyt ze skanu · XII 2026
+
+24. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+   S. 160–161, nr 40. 1288 ha, 159 domów, 1248 osób; części: Damerau, Müggenburg, Neu Schlochau. — Odczyt ze skanu · XII 2026
+
+25. [Thorner Presse nr 121, maj 1886](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_121_139450/page/n2/mode/1up) · DE  
+   Robotnik Gregor z Kaldau znaleziony martwy przy gospodzie Dobrindta; tyfus plamisty zabija we wsi ponad 10 osób. — Odczyt ze skanu · XII 2026
+
+26. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
+   S. 125, nr 28. Szkoła wspólna dla wyznań: 3 klasy, 275 uczniów; Gohr, Arndt, Weidemann. — Odczyt ze skanu · XII 2026
+
+27. [Allgemeine medizinische Central-Zeitung, 1890](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008) · DE  
+   Szp. 1967. Tajemnicze otwarcie grobu na cmentarzu ewangelickim w Kaldau i zabobon o odciętej głowie. — Odczyt ze skanu · XII 2026
+
+28. [Die Gartenlaube, 1894](https://www.digitale-sammlungen.de/de/view/bsb11464132?page=598) · DE  
+   Ogłoszenie: kapitanowa Leistikow z Kaldau szuka wychowawczyni dla dwóch córek. — Odczyt ze skanu · XII 2026
+
+29. [Der Gesellige (Grudziądz) nr 143, 22 VI 1894, drugi arkusz](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up) · DE  
+   Chałupnicy z kijami bronią drogi nad jeziorem; żandarm Böcker spina konia. — Odczyt ze skanu · XII 2026
+
+30. [Thorner Zeitung nr 65, 17 III 1896](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up) · DE  
+   Chałupnicy Weilandt z Kaldau aresztowani tuż przed wyjazdem do Ameryki. — Odczyt ze skanu · XII 2026
+
+31. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   S. 156–157, nr 40. 163 domy, 1271 osób; części: Eichberge i Neuland. — Odczyt ze skanu · XII 2026
+
+32. [Der Gesellige (Grudziądz) nr 243, 16 X 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_243_259304) · DE  
+   Listonosz gasi ubranie na czteroletnim synku robotnika. — Tekst rozpoznany maszynowo · XII 2026
+
+33. [Thorner Zeitung nr 102, 2 V 1899](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77462971/page/n1/mode/1up) · DE  
+   Robotnik Joseph Nehring z Kaldau nie chce zeznawać po niemiecku i dostaje 24 godziny aresztu. — Odczyt ze skanu · XII 2026
+
+34. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+   S. 112–113, nr 41. 167 domów, 1272 osoby; pięć przysiółków. — Odczyt ze skanu · XII 2026
+
+35. [Die Presse (Toruń) nr 193, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_193_165320/page/n4/mode/1up) · DE  
+   Wzór użytkowy na narzędzie do wyciągania dużych gwoździ: Adolf Splettstößer, Kaldau. — Odczyt ze skanu · XII 2026
+
+36. [Gemeindelexikon, spis z 1 XII 1910, powiat Schlochau](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) · DE  
+   Nr 41. 164 domy, 1164 osoby; urząd stanu cywilnego i obwód urzędowy Kaldau. — Odczyt ze skanu · XII 2026
+
+37. [Wiener Luftschiffer-Zeitung nr 12, 1913](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up) · DE  
+   S. 221. Wyścig balonów z Berlina 7 VI 1913: „Chemnitz” ląduje 400 m od obranego celu, Kaldau pod Schlochau, i wygrywa. — Odczyt ze skanu · XII 2026
+
+38. [Książka telefoniczna, centrala Schlochau, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up) · DE  
+   Numer 1: browar Leya w Kaldau. Numer 2: landratura w Kaldau. — Odczyt ze skanu · XII 2026
+
+39. [Heimat- und Kreiskalender für den Kreis Schlochau, 1927](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) · DE  
+   Urząd stanu cywilnego „Schlochau mit Kaldau”; posterunek dla Kaldau z przysiółkami. — Tekst rozpoznany maszynowo · XII 2026
+
+40. [Wykaz szkół ludowych Marchii Granicznej, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up) · DE  
+   S. 77, nr 362(b). Szkoła wspólna dla wyznań: 3 klasy, 124 dzieci, 3 nauczycieli. — Odczyt ze skanu · XII 2026
+
+41. [Heimat- und Kreiskalender für den Kreis Schlochau, 1928](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/) · DE  
+   S. 92. „In der Abenddämmerung”: trzy podania zapisane od uczniów przez nauczyciela E. Boenigka z Kaldau. — Odczyt ze skanu · XII 2026
+
+42. [Coburger Zeitung nr 187, 11 VIII 1932](https://www.digitale-sammlungen.de/de/view/bsb00001170?page=1738) · DE  
+   Strzelanina w Kaldau: siedemdziesięcioletni leśniczy Roepke i czterej robotnicy, jeden zabity. Relacja jednostronna. — Odczyt ze skanu · XII 2026
+
+43. [Topographische Karte 1:25 000, ark. 2370 Schlochau, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) · MAPA  
+   Długa wieś przy szosie na północny zachód od miasta, szkoła, Eichberge i Sandung. — Odczyt ze skanu · XII 2026
+
+44. [Das östliche Mitteleuropa im historischen Luftbild, 2000](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) · DE  
+   S. 125–128. Zdjęcie z 20 II 1945: półkolisty obóz przy Kaldauer Straße, którego nie ma na mapach; dzieje folwarku i ulicówki. — Odczyt ze skanu · XII 2026
+
+45. [„Głos Słupski”/„Głos Koszaliński” nr 55, 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z lutego 1945 r. w okolicy Człuchowa. — Tekst rozpoznany maszynowo · XII 2026
+
+46. [Szczeciński Dziennik Wojewódzki nr 13, 5 VIII 1948](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+   Obraz 16. Gmina miejska Człuchów: „Kałdowo – przedm. roln. – Kaldau”; także Nowosiółki Człuchowskie i Niżówka. — Odczyt ze skanu · XII 2026
+
+47. [Wykaz urzędowy z 20 II 1957](https://polona.pl/preview/006e8dc1-4970-4417-b9f1-fbfce0f74f8a) · PL  
+   Agencja pocztowa „Kołdowo Człuchowskie”. — Tekst rozpoznany maszynowo · XII 2026
+
+48. [Rocznik Statystyczny Powiatu Człuchów, 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   S. 148 (obraz 150). Grunty orne w 1970 r.: 528 ha, z tego 360 ha w gospodarstwach indywidualnych. — Odczyt ze skanu · XII 2026
+
+49. [Dziennik Urzędowy WRN w Koszalinie nr 13, 20 XII 1972](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536) · PL  
+   Sołectwo Kołdowo w nowej gminie Chrząstowo z siedzibą w Człuchowie. — Odczyt ze skanu · XII 2026
+
+50. [„Głos Słupski”/„Głos Koszaliński” nr 138, 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616) · PL  
+   Krowa Lina z Kałdowa, trzecia w województwie: 16 lat i 66 tysięcy kilogramów mleka. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [„Dziennik Człuchowski” nr 25, 23 VI 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59868) · PL  
+   Strażacy przez ponad 20 godzin chłodzą butlę z acetylenem w Kołdowie. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [„Dziennik Człuchowski”, 7 III 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540) · PL  
+   Józef Mikołajczyk, sołtys Kołdowa przez 48 lat, oddaje urząd. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [„Dziennik Człuchowski” nr 23, 9 VI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81586) · PL  
+   Gminne Zielone Świątki w Kołdowie: makarony kół gospodyń, konkurs drwali. — Tekst rozpoznany maszynowo · XII 2026
+
+54. [„Dziennik Człuchowski”, 18 VIII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629) · PL  
+   Rozmowa z Sylwestrem Kudźmą z Kołdowa; o jego zespole pisał w lutym 2006 r. „The Irish Times”. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [„Dziennik Człuchowski”, 20 VI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515) · PL  
+   Protest przeciw obwodnicy przez Kołdowo, Dąbki, Nowosiółki i Piaski. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [„Dziennik Człuchowski”, 27 VI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516) · PL  
+   Zebranie w Kołdowie: „Tyle osób na zebraniu jeszcze nie widziałem”. — Tekst rozpoznany maszynowo · XII 2026
+
+57. [„Dziennik Człuchowski”, 1 VIII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82539) · PL  
+   Pożar obory w środku wsi: 70 ton słomy na strychu, bydło uratowane dzięki sąsiadom. — Tekst rozpoznany maszynowo · XII 2026
+
+58. [„Dziennik Bałtycki”, dodatek człuchowski, 26 IX 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82578) · PL  
+   Grupa Kwiaty Kołdowa urządza „Zieloną Dolinę” nad jeziorem. — Tekst rozpoznany maszynowo · XII 2026
+
+59. [Polska w liczbach, hasło Kołdowo](https://www.polskawliczbach.pl/wies_Koldowo) · PL  
+   640 osób w 2002 r., 1094 w 2021 r. SIMC 0742948. — Opracowanie wtórne · odczyt XII 2026
+
+60. [Kołdowo, Wikipedia](https://pl.wikipedia.org/wiki/Ko%C5%82dowo) · PL  
+   586 mieszkańców 31 XII 2025 (za raportem gminy), nazwa kaszubska Kòłdowò, droga krajowa nr 25. — Opracowanie wtórne · odczyt XII 2026
+
+61. [Zamek w Człuchowie, fot. Paweł Rhode, 16 VII 2011, Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w_-_zamek_(Cz%C5%82uch%C3%B2w%C3%B2,_Schlochau).jpeg) · PL  
+   Wieża zamkowa i dawny kościół na zamku. — Odczyt ze skanu · XII 2026
+
+62. [Thorner Ostdeutsche Zeitung nr 224, 25 IX 1890](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72213088) · DE  
+   Ten sam grób w Kaldau: pochówek sprzed około 12 lat, sprawca nieznany, we wsi plotki o rabunku, zemście i zabobonie. — Tekst rozpoznany maszynowo · XII 2026
+
+63. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 XII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589) · PL  
+   Rzeczka Silnica płynie przez Kołdowo i wpada do jeziora Krępsk. — Tekst rozpoznany maszynowo · XII 2026
+
+64. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 34](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 49: przywilej komtura Ludolfa Hakego dla młynarza Bernharda, 5 VI 1351. — Odczyt ze skanu · XII 2026
+
+65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Opis folwarku z 1664 roku znamy z wydania drukowanego, nie z oryginału. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
