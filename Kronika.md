@@ -198,11 +198,11 @@ W czerwcu 2000 roku przy budowie gazociągu płomień cofnął się do butli z
 
 ### „Tak, żeby nie wygrać”
 
-Józef Mikołajczyk przyjechał w okolice Człuchowa w sierpniu 1945 roku. Sołtysem Kołdowa został w 1956 roku. Był nim 47 lat, a gazeta napisała, że 48. W 2003 roku miał 73 lata i zdrowie już nie pozwalało. Wystartował jeszcze raz, ale jak mówił, „tak, żeby nie wygrać”. Udało się. Zastąpił go Stanisław Dąbrowski. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540)
+Józef Mikołajczyk przyjechał w okolice Człuchowa w sierpniu 1945 roku. Sołtysem Kołdowa został w 1956 roku. Był nim 47 lat, a gazeta napisała, że 48. W 2003 roku wystartował jeszcze raz, ale jak mówił, „tak, żeby nie wygrać”. Udało się. Zastąpił go Stanisław Dąbrowski. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540)
 
 ### „Nie byłem orłem”
 
-Sylwester Kudźma z Kołdowa badał w Irlandii lasery. W lutym 2006 roku o jego zespole napisał dziennik „The Irish Times”. W sierpniu opowiadał o tym gazecie z Człuchowa. „W szkole podstawowej w Kołdowie nie byłem orłem”, wspominał. Był leworęczny i miał kłopoty z pisaniem. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
+Sylwester Kudźma z Kołdowa badał w Irlandii lasery. W lutym 2006 roku o jego zespole napisał dziennik „The Irish Times”. W sierpniu opowiadał o tym gazecie z Człuchowa. „W szkole podstawowej w Kołdowie nie byłem orłem”, wspominał. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
 
 W tym samym roku na Zielone Świątki kilkanaście kół gospodyń gotowało tu potrawy z makaronu. Drwale mieli swój konkurs, a sołtysi z przewodniczącymi kół gospodyń ścigali się w piłowaniu. Ksiądz, który był w jury, przyznał: „Nie pamiętam, kiedy tak dobrze jadłem”. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81586)
 
