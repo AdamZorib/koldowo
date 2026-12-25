@@ -116,6 +116,10 @@ Dwie wiadomości z tej samej rubryki. [25](https://archive.org/details/kpbc.umk
 
 11 czerwca 1889 roku burza połamała w Kołdowie wiele drzew owocowych i mocno uszkodziła dachy. [27](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690741)
 
+### Łąki pod wodą
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 5 i 6 sierpnia przyjechał nad jezioro w Kołdowie, po niemiecku Springsee. Pod wodą rosły tam ramienice, rośliny, które tworzą na dnie gęste łąki. Na polach wsi zapisał skrzyp łąkowy. 7 sierpnia był już przy nadleśnictwie Lindenberg. [80](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
 ### Poszedł na jagody
 
 Na początku sierpnia 1887 roku trzynastoletni syn ogrodnika Seydla z Kaldau poszedł do lasu Lindenberg zbierać jagody. Dwa tygodnie później gazeta z Torunia napisała: „Do dziś chłopiec nie wrócił”. [74](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
@@ -175,6 +179,10 @@ O zmierzchu ruszył balon „Chemnitz” z lekarzem wojskowym, doktorem Kosche
 ![Wyścig balonów](assets/balon1913.webp)
 
 Sprawozdanie w wiedeńskim piśmie lotniczym. Na liście wyników pierwsza jest „Chemnitz”. [39](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up)
+
+### Synowie nauczyciela Gohra
+
+Dwaj synowie nauczyciela Gohra skończyli progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/), Gustav w 1896, a Reinhold w 1902 roku. Reinhold miał osiemnaście lat, a jego ojciec już nie żył. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [78](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) Wcześniej, w 1884 roku, uczył się tam Richard Meifert, urodzony w Kołdowie. Chciał pracować w urzędzie podatkowym. [79](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17)
 
 ### Halo, numer 1
 
@@ -732,6 +740,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 76. [Głos Pomorza, styczeń 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) · PL  
    Spór rolników z Krępska, Kołdowa i Stołczna z PGR-em Wyczechy o cenę ziemniaków dla gorzelni. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Program progimnazjum w Debrznie (Pr. Friedland), 1896](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) · DE  
+   S. 11: absolwenci ze świadectwem dojrzałości do obersekundy, Wielkanoc 1896. — Odczyt ze skanu · XII 2026
+
+78. [Program progimnazjum w Debrznie (Pr. Friedland), 1902](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) · DE  
+   S. 12: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1901/02. — Odczyt ze skanu · XII 2026
+
+79. [Program progimnazjum w Debrznie (Pr. Friedland), 1884](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) · DE  
+   S. 18: tabela egzaminu końcowego, Wielkanoc 1884. — Odczyt ze skanu · XII 2026
+
+80. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
+   S. 88–89: 5, 6 i 7 VIII 1887: Springsee, Feldsee, nadleśnictwo Lindenberg. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
