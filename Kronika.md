@@ -68,6 +68,24 @@ Tak powstało dzisiejsze Kołdowo, wieś wyciągnięta wzdłuż szosy. [46](http
 
 Na gruntach folwarku wyrosło też nowe przedmieście, Neu Schlochau, czyli Nowy Człuchów. Miało własnego sołtysa i własną pieczęć. Nie było na niej żadnego obrazka, tylko napis. [16](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
+### Stolarz traci działkę
+
+Nie każdy, kto kupił kawałek dawnego folwarku, zdołał go utrzymać. Mistrz stolarski Gottlieb König nie spłacił na czas swojej działki w Kaldau. Ziemia wróciła do państwa. [71](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23)
+
+![Działka stolarza](assets/koenig1839.webp)
+
+Pierwsze ogłoszenie w pierwszym numerze z 1839 roku: licytacja działki stolarza Königa. [71](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23)
+
+Urząd ogłosił nową licytację dwa razy, w grudniu 1838 i w styczniu 1839 roku. [72](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=887) [71](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23) Odbyć się miała 16 stycznia o dziesiątej rano, w urzędzie w Człuchowie. Działkę miał dostać ten, kto da najwięcej. [71](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23) Kto ją wziął i co stało się ze stolarzem, nie wiemy.
+
+### Ułan, który seplenił
+
+28 lutego 1843 roku z garnizonu w Gryficach uciekł ułan Franz Steindorf. Do wojska wzięto go w Kaldau. Służył dopiero cztery miesiące. [73](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
+
+Pułk rozesłał opis zbiega. Miał 23 lata, jasne włosy, niebieskie oczy, spiczasty podbródek i duży, zakrzywiony nos. Mówił po niemiecku i trochę seplenił. Uciekł w starej wojskowej kurtce, w spodniach do jazdy obszytych skórą i w długich butach z ostrogami. [73](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
+
+Nie zgadzało się nawet, skąd pochodził. Sam podawał Schönebeck w powiecie Saatzig. Na liście poborowych stało Schönau w powiecie człuchowskim. [73](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) Czy go złapano, nie wiemy.
+
 ### Jesień 1848
 
 Jesienią 1848 roku przyszła zaraza, najpewniej cholera. W Człuchowie zachorowało 59 osób i 29 zmarło. W Kaldau zachorowało pięć, zmarła jedna. [18](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
@@ -97,6 +115,16 @@ W maju 1886 roku znaleziono martwego robotnika Gregora z Kaldau. Leżał obok
 Dwie wiadomości z tej samej rubryki. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_121_139450/page/n2/mode/1up)
 
 11 czerwca 1889 roku burza połamała w Kołdowie wiele drzew owocowych i mocno uszkodziła dachy. [27](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690741)
+
+### Poszedł na jagody
+
+Na początku sierpnia 1887 roku trzynastoletni syn ogrodnika Seydla z Kaldau poszedł do lasu Lindenberg zbierać jagody. Dwa tygodnie później gazeta z Torunia napisała: „Do dziś chłopiec nie wrócił”. [74](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
+
+![„Do dziś chłopiec nie wrócił”](assets/jagody1887.webp)
+
+Wiadomość z Torunia, sierpień 1887. Nazwisko ogrodnika jest przy zagięciu karty. [74](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
+
+Imienia chłopca nie podała. Późniejszej wiadomości nie znaleźliśmy. Nie wiemy, czy się odnalazł.
 
 ### Otwarty grób
 
@@ -162,6 +190,18 @@ Dwa fragmenty tej samej szpalty książki telefonicznej. [40](https://archive.or
 
 Po pierwszej wojnie światowej Kaldau przyłączono do Człuchowa. [46](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) Dokładnej daty nie znaleźliśmy. W kalendarzu na 1927 rok urząd stanu cywilnego nazywa się już „Schlochau mit Kaldau”. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) Wieś zachowała szkołę. W 1927 roku uczyło się w niej 124 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
 
+### Bracia ze strzelbami
+
+W 1927 roku w lesie Lindenberg ktoś kłusował. Nieraz słychać było strzały. Pewnego wieczoru sekretarz leśny Sauerbrey i syn leśniczego, Horst Lehmann, poszli czatować. O wpół do ósmej stanęli na polach Kaldau. [75](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
+
+Koło ósmej Sauerbrey zobaczył w krzakach Roberta Kujawskiego ze strzelbą. Za nim szedł brat Franz, też z bronią gotową do strzału. Sauerbrey zawołał trzy razy. Robert próbował się schować, a Franz wyglądał, jakby składał się do strzału. Wtedy Sauerbrey strzelił i trafił Roberta w pośladek. Franz uciekał, ale Lehmann go dogonił i rozbroił. Znaleziono przy nim nóż z sierścią sarny i krwią. [75](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
+
+![Bracia ze strzelbami](assets/klusownicy1927.webp)
+
+Pismo leśników o braciach Kujawskich. Notatka była na dwóch stronach, tu złożono je razem. [75](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
+
+Policja przeszukała potem dom i aresztowała jeszcze jednego brata. Rannego odwieziono do szpitala. [75](https://archive.org/details/deutsche-forst-zeitung-422/page/n76) Tak opisało to pismo leśników. Wersji braci nie znamy.
+
 ### Diabeł na świni
 
 Nauczyciel E. Boenigk zapisał opowieści swoich uczniów. Wydrukowano je w 1928 roku. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
@@ -197,6 +237,14 @@ Po wojnie Kałdowo zostało najpierw przy mieście. Spis nazw z 1948 roku poda
 ### Lina
 
 W 1973 roku krowa Lina z tutejszego gospodarstwa zajęła trzecie miejsce w województwie. Miała szesnaście lat i dała do tej pory 66 tysięcy kilogramów mleka. Przeciętna krowa dawała wtedy w całym życiu od 12 do 15 tysięcy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
+
+### „Czy za lojalność?”
+
+Rolnicy z Kołdowa, [Krępska](https://adamzorib.github.io/krepsk/) i [Stołczna](https://adamzorib.github.io/stolczno/#ziemniaki) od lat wozili ziemniaki do gorzelni w [Biskupnicy](https://adamzorib.github.io/biskupnica/). Należała ona do PGR-u [Wyczechy](https://adamzorib.github.io/wyczechy/), czyli państwowego gospodarstwa. Zasada była prosta: kto przywiózł wcześniej, dostawał więcej. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
+
+Jesienią 1988 roku stało się odwrotnie. Lepiej zapłacono tym, którzy zwlekali. W dwa tygodnie cena wzrosła o połowę. Niektórzy mówili, że stracili po dwieście, trzysta tysięcy złotych i więcej. „Za co zostaliśmy skrzywdzeni?”, pytali w styczniu 1989 roku w gazecie. „Czy za lojalność względem partnera?” [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
+
+Urząd odpowiedział, że zakład mógł zmienić cenę, a spór może rozstrzygnąć tylko sąd. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) Jak się skończył, nie wiemy.
 
 ### Dwadzieścia godzin
 
@@ -244,6 +292,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1838** — Nowy Człuchów ma własną pieczęć. [16](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
+**16 I 1839** — Termin licytacji działki stolarza Königa. [71](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23)
+
+**28 II 1843** — Z Gryfic ucieka ułan wzięty do wojska w Kaldau. [73](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
+
 **1846** — 37 domów i 305 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=520)
 
 **X 1848** — Zaraza, w Kaldau pięć osób chorych. [18](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
@@ -255,6 +307,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1886** — Śmierć przy gospodzie i tyfus plamisty. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_121_139450/page/n2/mode/1up)
 
 **1887** — 275 uczniów i trzech nauczycieli. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+
+**VIII 1887** — Syn ogrodnika Seydla idzie na jagody i nie wraca. [74](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
 
 **IX 1890** — Ktoś otwiera grób na cmentarzu. [28](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
 
@@ -274,6 +328,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1927** — Kaldau jest częścią miasta. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/)
 
+**1927** — Sekretarz leśny strzela do kłusownika. [75](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
+
 **1928** — Podania zapisane od dzieci. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
 
 **9 VIII 1932** — Leśniczy strzela do robotników. [44](https://www.digitale-sammlungen.de/de/view/bsb00001170?page=1738)
@@ -287,6 +343,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 XII 1972** — Uchwała: Kołdowo wchodzi do nowej gminy Chrząstowo. [51](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536)
 
 **1973** — Krowa Lina jest trzecia w województwie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
+
+**I 1989** — Spór z PGR-em o cenę ziemniaków. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
 
 **VI 2000** — Strażacy chłodzą butlę ponad dwadzieścia godzin. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59868)
 
@@ -656,6 +714,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 70. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+71. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego w Kwidzynie, nr 1, 4 I 1839](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23) · DE  
+   S. 1, poz. 1: działka mistrza stolarskiego Gottlieba Königa w Kaldau, odebrana za zaległe raty, idzie na licytację 16 I 1839 o dziesiątej. — Odczyt ze skanu · XII 2026
+
+72. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego w Kwidzynie, 28 XII 1838](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=887) · DE  
+   To samo ogłoszenie z 11 XII 1838, pierwszy druk. — Odczyt ze skanu · XII 2026
+
+73. [Amtsblatt für den Regierungsbezirk Marienwerder, 1843](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) · DE  
+   S. 68: pułk ułanów szuka zbiega Franza Steindorfa, wziętego do wojska w Kaldau. Opis wyglądu i ubrania. — Odczyt ze skanu · XII 2026
+
+74. [Thorner Presse nr 193, 1887](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1) · DE  
+   Wiadomość z 16 VIII: trzynastoletni syn ogrodnika Seydla z Kaldau poszedł na jagody i nie wrócił. — Odczyt ze skanu · XII 2026
+
+75. [Deutsche Forst-Zeitung, t. 42, nr 29, 1927](https://archive.org/details/deutsche-forst-zeitung-422/page/n76) · DE  
+   S. 808–809: leśnicy z Lindenbergu i bracia Kujawscy z Kaldau. — Odczyt ze skanu · XII 2026
+
+76. [Głos Pomorza, styczeń 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) · PL  
+   Spór rolników z Krępska, Kołdowa i Stołczna z PGR-em Wyczechy o cenę ziemniaków dla gorzelni. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
