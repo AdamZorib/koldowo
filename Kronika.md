@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Folwark, który żywił zamek
 
-Kołdowo zaczyna się tuż za [Człuchowem](https://adamzorib.github.io/czluchow/) i ciągnie wzdłuż szosy na północny zachód, aż do małego jeziora. Do 1945 roku nazywało się Kaldau. Uwaga: Kałdowo i Kaldau leżą też pod Malborkiem. To zupełnie inna miejscowość. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
+Kołdowo zaczyna się tuż za Człuchowem i ciągnie wzdłuż szosy na północny zachód, aż do małego jeziora. Do 1945 roku nazywało się Kaldau. Uwaga: Kałdowo i Kaldau leżą też pod Malborkiem. To zupełnie inna miejscowość. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
 
 ### Groby z płyt
 
@@ -91,6 +91,12 @@ Nie zgadzało się nawet, skąd pochodził. Sam podawał Schönebeck w powiecie
 Jesienią 1848 roku przyszła zaraza, najpewniej cholera. W Człuchowie zachorowało 59 osób i 29 zmarło. W Kaldau zachorowało pięć, zmarła jedna. [18](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
 
 ## 1871–1918 · Wojna o drogę i balon z Berlina
+
+### Landrat na liście
+
+Jesienią 1875 roku w okręgu Kołdowo elektorem został sam landrat von Tepper-Laski. Elektorzy mieli wybrać dwóch nowych posłów do pruskiego sejmu. Zebrali się w Chojnicach 4 listopada o jedenastej rano i siedzieli do ósmej wieczorem. Do głosowania na posłów w ogóle nie doszło. Cały dzień sprawdzano, kto jest ważnie wybrany. Wybór landrata unieważniono. [81](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) Dlaczego, sprawozdanie nie mówi.
+
+Landrat złożył potem mandat elektora. 19 listopada w Kołdowie wybrano na jego miejsce Müllera, urzędnika od map i podatku gruntowego. [81](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) [Skąd wzięły się te wybory](https://adamzorib.github.io/czluchow/#rentmistrz1873), opowiada kronika Człuchowa.
 
 ### Znak krzyża
 
@@ -309,6 +315,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1848** — Zaraza, w Kaldau pięć osób chorych. [18](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
 
 **1867** — Cała gmina ma już 1115 mieszkańców. [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+**4 XI 1875** — Unieważniony wybór landrata von Tepper-Laskiego. [81](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38)
 
 **1884** — Do Kaldau przenoszą nauczyciela Wagnera. [23](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=302)
 
@@ -752,6 +760,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
    S. 88–89: 5, 6 i 7 VIII 1887: Springsee, Feldsee, nadleśnictwo Lindenberg. — Odczyt ze skanu · XII 2026
+
+81. [Haus der Abgeordneten, sesja 1876, druk nr 109, s. 720](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) · DE  
+   Wybory uzupełniające w okręgu Chojnice–Tuchola–Człuchów w listopadzie 1875 roku: unieważniony wybór landrata von Tepper-Laskiego w Kaldau, na jego miejsce Müller. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
