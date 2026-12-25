@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Folwark, który żywił zamek
 
-Kołdowo zaczyna się tuż za Człuchowem i ciągnie wzdłuż szosy na północny zachód, aż do małego jeziora. Do 1945 roku nazywało się Kaldau. Uwaga: Kałdowo i Kaldau leżą też pod Malborkiem. To zupełnie inna miejscowość. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
+Kołdowo zaczyna się tuż za [Człuchowem](https://adamzorib.github.io/czluchow/) i ciągnie wzdłuż szosy na północny zachód, aż do małego jeziora. Do 1945 roku nazywało się Kaldau. Uwaga: Kałdowo i Kaldau leżą też pod Malborkiem. To zupełnie inna miejscowość. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
 
 ### Groby z płyt
 
@@ -164,7 +164,7 @@ Rosina Wollschläger opowiedziała o skarbie. Zakopali go pod starą gruszą fr
 
 Gerhard Maser opowiedział o człowieku, który przyjechał z Ameryki z pieniędzmi odwiedzić krewnych. Gdy wracał, przy moście Zillnitz pękł dyszel wozu. Poszli do lasu wybrać drzewo na nowy. Woźnica wiedział o pieniądzach. Zabił go siekierą. „Od tego czasu przy moście Zillnitz straszy”. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
 
-Sam strumyk ma bardzo starą nazwę. Już w 1351 roku komtur wymienił w dokumencie młyna w [Krępsku](https://adamzorib.github.io/krepsk/) strumyk „Czilnitz”. [64](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej ten sam. Dziś to Silnica. Płynie przez Kołdowo i wpada do jeziora w Krępsku. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
+Sam strumyk ma bardzo starą nazwę. Już w 1351 roku komtur wymienił w dokumencie młyna w [Krępsku](https://adamzorib.github.io/krepsk/) strumyk „Czilnitz”. [65](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej ten sam. Dziś to Silnica. Płynie przez Kołdowo i wpada do jeziora w Krępsku. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
 
 W trzeciej opowieści chłop z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) spotyka na drodze nagiego, owłosionego człowieka. Ten prosi: gdy będziesz wracał, przywieź mi ubranie. Chłop odmawia. W domu padają mu konie. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
 
@@ -180,7 +180,7 @@ W sierpniu 1932 roku, w czasie walk między partiami, siedemdziesięcioletni 
 
 20 lutego 1945 roku samolot sfotografował Człuchów. Niecały kilometr na północny zachód od miasta, przy szosie do Kaldau, widać baraki ustawione w półkole wokół placu apelowego. Badacze zdjęć lotniczych zauważyli, że obozu nie ma ani na planie miasta, ani na mapie z 1943 roku. Czyj był, nie piszą. [44](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146)
 
-Tydzień później, 27 lutego, Człuchów zajęła radziecka 19. Armia. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+Tydzień później Człuchów zajęła radziecka 19. Armia. Radziecka historia tej bitwy podaje 26 lutego, a kalendarz w polskiej gazecie 27 lutego. [63](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## Od 1945 · Przedmieście, które znów jest wsią
 
@@ -274,7 +274,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 II 1945** — Zdjęcie lotnicze z nieznanym obozem. [44](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146)
 
-**27 II 1945** — Armia radziecka zajmuje Człuchów. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**26 albo 27 II 1945** — Armia radziecka zajmuje Człuchów. [63](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **1948** — „Przedmieście rolnicze” Człuchowa. [46](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
@@ -351,7 +351,7 @@ Szukaj zestawu *Kaldau, Kreis Schlochau*. Samo *Kaldau* albo *Kałdowo* to w wy
 
 Od 1874 roku wieś miała własny urząd stanu cywilnego (*Standesamt Kaldau*). [21](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=101) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) W 1927 roku był już wspólny z miastem. [39](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) Ewangelicy i katolicy należeli do parafii w Człuchowie. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n215/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [66](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -397,7 +397,7 @@ Sąsiednia wieś po drugiej stronie jeziora. [43](http://maps.mapywig.org/m/Germ
 
 Wieś na południe od miasta. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
-**Kroniki okolicy** [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Człuchów](https://adamzorib.github.io/czluchow/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od folwarku pod miastem do jeziora
 
@@ -627,13 +627,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 62. [Thorner Ostdeutsche Zeitung nr 224, 25 IX 1890](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72213088) · DE  
    Ten sam grób w Kaldau: pochówek sprzed około 12 lat, sprawca nieznany, we wsi plotki o rabunku, zemście i zabobonie. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 XII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589) · PL  
+63. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-pomieranskaja nastupatielnaja opieracija, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
+   Rozdz. 4: walki o rejon Schlochau 24–26 II 1945. — Sprawdzono ze źródłem · XII 2026
+
+64. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 XII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589) · PL  
    Rzeczka Silnica płynie przez Kołdowo i wpada do jeziora Krępsk. — Tekst rozpoznany maszynowo · XII 2026
 
-64. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 34](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+65. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 34](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
    S. 49: przywilej komtura Ludolfa Hakego dla młynarza Bernharda, 5 VI 1351. — Odczyt ze skanu · XII 2026
 
-65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+66. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
