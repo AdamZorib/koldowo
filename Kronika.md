@@ -156,6 +156,14 @@ Miejscowy urzędnik nic nie wskórał. Sprowadzono żandarma Böckera z miasta.
 
 Gazeta z Grudziądza, wiadomość z 19 czerwca. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
 
+### Siedemdziesiąt siedem punktów
+
+Latem 1895 roku komisja jeździła po powiecie i oceniała gospodarstwa. Taki konkurs był tu pierwszy raz. Mogli się zgłosić właściciele, którzy mieli najwyżej pięćdziesiąt hektarów. Zgłosiło się dwudziestu czterech, oceniono czternastu. Patrzono na pola, łąki, bydło, budynki i na gnój. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+
+Najlepiej wypadł Klatte z Kołdowa. Dostał 77 punktów i komisja zaproponowała dla niego pierwszą nagrodę. Miała wynosić trzysta marek. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+
+Najgorzej było z gnojem. Komisja chciała widzieć bruk, obok dół na gnojówkę i pompę. Miał to tylko jeden gospodarz. U innych gnojówka płynęła, „gdzie akurat znalazła ujście”. Pięciu ludzi z Kołdowa, Pöplau, Schulz, Kleier, Hellwig i Jahnke, miało dostać od dwudziestu do trzydziestu marek, żeby to poprawić. Razem z Klattem z Kołdowa było sześć z czternastu ocenionych gospodarstw. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+
 ### Tuż przed odjazdem
 
 W marcu 1896 roku zatrzymano wczesnym rankiem małżeństwo Weilandtów, chałupników z Kaldau. Za chwilę mieli wyjechać do Ameryki. Dom i meble już sprzedali. Mieli do odsiedzenia trzy miesiące za udział w zbiorowej przemocy i chcieli uciec przed karą. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up) Najpewniej chodziło o tamtą drogę, ale gazeta tego nie mówi.
@@ -329,6 +337,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1890** — Ktoś otwiera grób na cmentarzu. [28](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
 
 **VI 1894** — Wojna o drogę nad jeziorem. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
+
+**VIII 1895** — Klatte wygrywa konkurs gospodarstw. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 **III 1896** — Zatrzymano Weilandtów tuż przed wyjazdem do Ameryki. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up)
 
@@ -763,6 +773,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [Haus der Abgeordneten, sesja 1876, druk nr 109, s. 720](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) · DE  
    Wybory uzupełniające w okręgu Chojnice–Tuchola–Człuchów w listopadzie 1875 roku: unieważniony wybór landrata von Tepper-Laskiego w Kaldau, na jego miejsce Müller. — Odczyt ze skanu · XII 2026
+
+82. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
+   Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
