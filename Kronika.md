@@ -110,7 +110,7 @@ Koniec listu władz szkolnych w berlińskiej gazecie „Germania”. [23](https
 
 ### Dziewięćdziesięcioro na jednego
 
-W 1887 roku do szkoły chodziło 275 dzieci, ewangelickich i katolickich razem. Uczyło ich trzech nauczycieli: Eduard Gohr, Peter Arndt i Edwin Weidemann. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+W 1887 roku do szkoły chodziło 275 dzieci, ewangelickich i katolickich razem. Uczyło ich trzech nauczycieli: Eduard Gohr, Peter Arndt i Edwin Weidemann. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) 7 października 1893 roku Gohr świętował dwadzieścia pięć lat pracy. Nauczyciele z okolic Człuchowa dali mu piękny zegar ścienny, a zarząd szkoły i gmina kosztowny żyrandol. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_240_246314/page/n1)
 
 ### Dwa dni w maju
 
@@ -145,6 +145,10 @@ We wrześniu 1890 roku ktoś otworzył grób na cmentarzu ewangelickim i okale
 Notatka w piśmie dla lekarzy. [28](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
 
 Jesienią 1893 roku wybierano elektorów. Wszyscy katolicy z Kołdowa wstrzymali się od głosu. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_258_246333)
+
+### Nieproszeni goście
+
+18 października 1893 roku stolarz S. z zagrody pod Kołdowem pojechał z żoną na targ. Dwaj wędrowni czeladnicy wyłamali okno, weszli do domu i ze smakiem zjedli to, co tam było. Działo się to przed południem. Żandarm złapał ich w pobliskiej wsi. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2)
 
 ### Pantofle na drodze
 
@@ -335,6 +339,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1887** — Syn ogrodnika Seydla idzie na jagody i nie wraca. [74](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
 
 **IX 1890** — Ktoś otwiera grób na cmentarzu. [28](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
+
+**18 X 1893** — Dwaj czeladnicy włamują się i zjadają jedzenie stolarza. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2)
 
 **VI 1894** — Wojna o drogę nad jeziorem. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
 
@@ -776,6 +782,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
    Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
+
+83. [„Der Gesellige”, Grudziądz, nr 240, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_240_246314/page/n1) · DE  
+   Wiadomość z Człuchowa z 10 października: jubileusz nauczyciela Gohra — Odczyt ze skanu · XII 2026
+
+84. [„Der Gesellige”, Grudziądz, nr 248, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2) · DE  
+   Wiadomość z Człuchowa z 19 października: włamanie w Kaldau — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
