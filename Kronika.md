@@ -310,7 +310,7 @@ W 1892 roku mówiono już o przyłączeniu Kaldau do Człuchowa. Sejmik powia
 
 Wiadomość z Człuchowa z 4 września 1901 roku. Wymienia starostwo, pocztę, kasę leśną, browar i wille. Złożona z dwóch szpalt gazety. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4)
 
-30 września 1921 roku mieszkańcy uchwalili statut spółdzielni, która miała sprowadzać do Kaldau prąd i rozdzielać go między członków. W zarządzie byli Gustav Dennin, Robert Rosenkranz i Paul Schlaak. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31) We wrześniu 1925 roku berlińska gazeta pisała już o „dzielnicy Kaldau”. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
+30 września 1921 roku mieszkańcy uchwalili statut spółdzielni, która miała sprowadzać do Kaldau prąd i rozdzielać go między członków. W zarządzie byli Gustav Dennin, Max Krämer, Robert Rosenkranz i Paul Schlaak. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31) We wrześniu 1925 roku berlińska gazeta pisała już o „dzielnicy Kaldau”. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
 
 ### Nowe nazwisko
 
