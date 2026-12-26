@@ -310,7 +310,13 @@ Tydzień później Człuchów zajęła radziecka 19. Armia. Radziecka historia t
 
 ### Przedmieście rolnicze
 
-Po wojnie Kałdowo zostało najpierw przy mieście. Spis nazw z 1948 roku podaje: „Kałdowo – przedm. roln.”. [48](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W 1970 roku liczono je już do wiejskiej gromady [Chrząstowo](https://adamzorib.github.io/chrzastowo/). [50](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Kiedy dokładnie wyszło z miasta, nie wiemy. W grudniu 1972 roku zapisano je do nowej gminy Chrząstowo z siedzibą w Człuchowie. [51](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536) Nazwę zapisywano różnie, raz Kałdowo, raz Kołdowo. [49](https://polona.pl/preview/006e8dc1-4970-4417-b9f1-fbfce0f74f8a) [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
+Po wojnie Kałdowo zostało najpierw przy mieście. Spis nazw z 1948 roku podaje: „Kałdowo – przedm. roln.”. [48](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W listopadzie 1958 roku 768 hektarów „osiedla Kałdowo” leżało jeszcze w granicach Człuchowa. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958) Pod koniec 1966 roku wieś chyba też była w mieście, bo w urzędowym wykazie droga z Kałdowa do Płaszczycy zaczyna się w Człuchowie. [97](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341) W 1970 roku liczono je już do wiejskiej gromady [Chrząstowo](https://adamzorib.github.io/chrzastowo/). [50](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Jeśli tak, wyszło z miasta między 1967 a 1970 rokiem. W grudniu 1972 roku zapisano je do nowej gminy Chrząstowo z siedzibą w Człuchowie. [51](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536) Nazwę zapisywano różnie, raz Kałdowo, raz Kołdowo. [49](https://polona.pl/preview/006e8dc1-4970-4417-b9f1-fbfce0f74f8a) [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
+
+### Siano i len
+
+Jesienią 1965 roku gazeta chwaliła zespół, który uprawiał łąki w Kałdowie. Zebrał dużo siana. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66067)
+
+Był tu też punkt skupu słomy lnianej. Należał do koszalińskich zakładów lniarskich „Płytolen”. W sierpniu 1967 roku kierownik punktu miał przyjmować robotników na czas skupu. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66705) Trzy lata później zakłady szukały kogoś, kto będzie woził len na trasie Kałdowo – [Biały Bór](https://adamzorib.github.io/bialy-bor/). To czterdzieści kilometrów. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70591)
 
 ### Lina
 
@@ -324,9 +330,17 @@ Jesienią 1988 roku stało się odwrotnie. Lepiej zapłacono tym, którzy zwlek
 
 Urząd odpowiedział, że zakład mógł zmienić cenę, a spór może rozstrzygnąć tylko sąd. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) Jak się skończył, nie wiemy.
 
+### Zuchy śpiewają
+
+W kwietniu 1989 roku w Człuchowie śpiewały zuchy, najmłodsi harcerze. Było ich prawie sto, z siedmiu miejscowości. Przyjechały też dzieci ze szkoły w Kołdowie. Wygrało [Ględowo](https://adamzorib.github.io/gledowo/). [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978)
+
+Szkoła w Kołdowie wtedy więc jeszcze działała. W 2008 roku już jej nie było. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82578) Kiedy ją zamknięto, nie wiemy.
+
 ### Dwadzieścia godzin
 
 W czerwcu 2000 roku przy budowie gazociągu płomień cofnął się do butli z acetylenem. Mogła wybuchnąć, a odłamki poleciałyby na 150 metrów. Spawacze sami pojechali po strażaków. Ci polewali butlę wodą ponad dwadzieścia godzin. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59868)
+
+W październiku 2000 roku uroczyście puszczono gaz w Człuchowie i Ględowie. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) W Kołdowie zbudowano stację, która zmniejsza ciśnienie, i przyłącza do budynków. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) Rok później wójt powiedział: „Dwie wsie: Ględowo oraz Kołdowo mają już gaz”. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611)
 
 ### „Tak, żeby nie wygrać”
 
@@ -347,6 +361,10 @@ W lipcu w środku wsi paliła się obora z siedemdziesięcioma tonami słomy.
 ### Zielona Dolina
 
 We wrześniu 2008 roku mieszkańcy dostali pieniądze na miejsce spotkań nad jeziorem. Miały tam być boisko do siatkówki, ławki i ognisko. „Ani szkoły u nas nie ma, ani przedszkola, wieś rozciągnięta i blisko miasta”, tłumaczył jeden z nich. Grupa nazwała się Kwiaty Kołdowa, a jej projekt Zielona Dolina. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82578)
+
+### Strumień i rury
+
+W 2009 roku w Kołdowie, Piaskowie, Dąbkach i Nowosiółkach budowano kanalizację. Miała ponad osiemnaście kilometrów. Wójt mówił, że strumień, który płynie przez wieś, jest mocno zanieczyszczony, a wpada do jeziora Krępsk. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) W czerwcu 2010 roku gmina podała, że kończy budowę. Z nowych rur miało korzystać siedemset osób. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
 
 ### Dziś
 
@@ -438,19 +456,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1948** — „Przedmieście rolnicze” Człuchowa. [48](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
+**27 XI 1958** — Pola Kałdowa są jeszcze w granicach miasta. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958)
+
+**VIII 1967** — Punkt skupu lnu ma przyjmować robotników. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66705)
+
 **9 XII 1972** — Uchwała: Kołdowo wchodzi do nowej gminy Chrząstowo. [51](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536)
 
 **1973** — Krowa Lina jest trzecia w województwie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
 
 **I 1989** — Spór z PGR-em o cenę ziemniaków. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
 
+**IV 1989** — Dzieci ze szkoły w Kołdowie śpiewają w Człuchowie. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978)
+
 **VI 2000** — Strażacy chłodzą butlę ponad dwadzieścia godzin. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59868)
+
+**X 2000** — W Człuchowie i Ględowie uroczyście puszczają gaz. Kołdowo ma stację i przyłącza. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
 
 **III 2003** — Odchodzi sołtys Józef Mikołajczyk. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540)
 
 **VI 2008** — Zebranie w sprawie obwodnicy. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516)
 
 **IX 2008** — Pieniądze na miejsce spotkań nad jeziorem. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82578)
+
+**VI 2010** — Gmina kończy budowę kanalizacji. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
 
 ## Liczby, nazwy, osoby
 
@@ -889,6 +917,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [„Der Gesellige”, Grudziądz, nr 224, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4) · DE  
    Wiadomość z Człuchowa z 21 września: od 1 października trzy kasy leśne zamiast dwóch — Odczyt ze skanu · XII 2026
+
+96. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1958, nr 10, 5 XII 1958](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958) · PL  
+   S. 4, poz. 43, orzeczenie z 27 XI 1958: grunty „położone w granicach administracyjnych miasta Człuchowa”, w tym „osiedle Kałdowo”, 768,47 ha. — Odczyt ze skanu · XII 2026
+
+97. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1968, nr 2, 15 II 1968](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341) · PL  
+   S. 9, wykaz dróg według stanu na 31 XII 1966. Droga nr 472 Kałdowo–Dąbki–Płaszczyca: „m. Człuchów, gromada Człuchów (Wieś), Sąpolno”. — Odczyt ze skanu · XII 2026
+
+98. [Głos Koszaliński / Głos Słupski, 19 X 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66067) · PL  
+   S. 4: konkurs łąkowy, wysokie zbiory siana zespołu z Kałdowa. — Tekst rozpoznany maszynowo · XII 2026
+
+99. [Głos Koszaliński / Głos Słupski, 11 VIII 1967, nr 192 (4610)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66705) · PL  
+   S. 4: ogłoszenie zakładów „Płytolen”, punkty skupu słomy lnianej, wśród nich Kałdowo, pow. Człuchów. — Tekst rozpoznany maszynowo · XII 2026
+
+100. [Głos Koszaliński / Głos Słupski, 10 IX 1970, nr 253 (5648)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70591) · PL  
+   S. 4: przetarg na przewóz lnu, trasa Kałdowo – Biały Bór, 40 km. — Tekst rozpoznany maszynowo · XII 2026
+
+101. [Głos Pomorza, 27 IV 1989, nr 99 (11439)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978) · PL  
+   S. 7: przegląd śpiewających szóstek zuchowych w Człuchowie, uczestnicy ze szkół podstawowych, także z Kołdowa. — Tekst rozpoznany maszynowo · XII 2026
+
+102. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) · PL  
+   S. 2: stacje redukcyjne w Kołdowie i Ględowie, sieć z przyłączami do budynków, gaz z kierunku Chojnic. — Tekst rozpoznany maszynowo · XII 2026
+
+103. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) · PL  
+   S. 3: „Popłynął gaz”, uroczystość w Człuchowie i Ględowie, 146 przyłączy w gminie. — Tekst rozpoznany maszynowo · XII 2026
+
+104. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 X 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611) · PL  
+   S. 3: „Dwie wsie: Ględowo oraz Kołdowo mają już gaz”, mówi wójt. — Odczyt ze skanu · XII 2026
+
+105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
+   S. 5: 18,3 km kanalizacji dla Kołdowa, Piaskowa, Dąbek i Nowosiółek, zanieczyszczony strumień i jezioro Krępsk. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630) · PL  
+   S. 5: gmina Człuchów kończy budowę, 700 mieszkańców czterech miejscowości. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
