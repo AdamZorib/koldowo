@@ -266,7 +266,7 @@ Emil Wenk z 21. rezerwowego pułku piechoty był ranny na dwóch listach, w st
 
 ### Część miasta
 
-Po pierwszej wojnie światowej Kaldau przyłączono do Człuchowa. [46](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) Dokładnej daty nie znaleźliśmy. W kalendarzu na 1927 rok urząd stanu cywilnego nazywa się już „Schlochau mit Kaldau”. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) Wieś zachowała szkołę. W 1927 roku uczyło się w niej 124 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
+W 1892 roku mówiono już o przyłączeniu Kaldau do Człuchowa. Sejmik powiatowy miał się tym zająć 1 października. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) Gazeta opisała potem jego uchwały, ale o Kaldau nie wspomniała. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Wieś weszła do miasta dopiero po pierwszej wojnie światowej. [46](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) Niemiecka Wikipedia podaje rok 1923. [109](https://de.wikipedia.org/wiki/Kreis_Schlochau) W kalendarzu na 1927 rok urząd stanu cywilnego nazywa się już „Schlochau mit Kaldau”. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) Wieś zachowała szkołę. W 1927 roku uczyło się w niej 124 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
 
 ### Bracia ze strzelbami
 
@@ -950,6 +950,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630) · PL  
    S. 5: gmina Człuchów kończy budowę, 700 mieszkańców czterech miejscowości. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [„Der Gesellige”, Grudziądz, nr 217, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) · DE  
+   Wiadomość z 14 września: sejmik ma mówić o przyłączeniu Kaldau do miasta — Odczyt ze skanu · XII 2026
+
+108. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
+   Wiadomość z 23 października: co uchwalił sejmik powiatowy. O Kaldau nie ma tam mowy — Odczyt ze skanu · XII 2026
+
+109. [Wikipedia niemiecka, hasło Kreis Schlochau](https://de.wikipedia.org/wiki/Kreis_Schlochau) · DE  
+   Lista gmin: „Kaldau, 1923 zur Stadt Schlochau” — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
