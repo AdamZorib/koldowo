@@ -122,6 +122,10 @@ Dwie wiadomości z tej samej rubryki. [25](https://archive.org/details/kpbc.umk
 
 11 czerwca 1889 roku burza połamała w Kołdowie wiele drzew owocowych i mocno uszkodziła dachy. [27](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690741)
 
+### Sto dwadzieścia sześć tysięcy drzewek
+
+W 1886 roku powiat założył w Kołdowie szkółkę drzew. Jesienią zaczęto z niej sprzedawać drzewa owocowe. W styczniu 1887 roku rosło tam 126 tysięcy młodych drzewek. Liczono, że jedno będzie kosztować powiat najwyżej dziesięć fenigów. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_008_152460/page/n2) Gdzie dokładnie była szkółka i jak długo działała, nie wiemy.
+
 ### Łąki pod wodą
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 5 i 6 sierpnia przyjechał nad jezioro w Kołdowie, po niemiecku Springsee. Pod wodą rosły tam ramienice, rośliny, które tworzą na dnie gęste łąki. Na polach wsi zapisał skrzyp łąkowy. 7 sierpnia był już przy nadleśnictwie Lindenberg. [80](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
@@ -176,6 +180,14 @@ W marcu 1896 roku zatrzymano wczesnym rankiem małżeństwo Weilandtów, chał
 
 Gazeta z marca 1896 roku. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up)
 
+### Dzikie róże i motyl
+
+Latem 1896 roku w Grudziądzu była duża wystawa rzemiosła. Agnes Markert z Kołdowa pokazała tam parawany, które stawiało się przed piecem. Wzory wypalała w drewnie i malowała farbami olejnymi. Były wśród nich „ładne dzikie róże” i motyl. Zdaniem gazety „każdemu trudno będzie wybrać”. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4)
+
+![„Agnes Markert-Kaldau”](assets/u_markert1896.webp)
+
+Gazeta o parawanach z dzikimi różami i motylem. „Kaldau bei Schlochau” to Kołdowo koło Człuchowa. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4)
+
 ### Listonosz
 
 13 października 1898 roku na czteroletnim synku robotnika Lüdtkego zapaliło się ubranie. Listonosz usłyszał krzyk, przybiegł i zgasił ogień. Chłopiec był tak poparzony, że gazeta wątpiła, czy przeżyje. Co było dalej, nie wiemy. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_243_259304)
@@ -184,9 +196,23 @@ Gazeta z marca 1896 roku. [31](https://archive.org/details/jbc.bj.uj.edu.pl.ND
 
 W 1899 roku robotnik Joseph Nehring zeznawał w sądzie w Chojnicach. Umiał po niemiecku, ale uparcie nie chciał w tym języku mówić. Dostał dobę aresztu. Odprowadzono go od razu. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77462971/page/n1/mode/1up) W jakim języku chciał zeznawać, gazeta nie pisze. Najpewniej po polsku.
 
+### Pasterz jedzie do Berlina
+
+W lipcu 1899 roku gazeta napisała o gospodarzu spod Kołdowa, któremu wściekł się pies. Na polu pogryzł bydło swojego pana i młodego pasterza. Cztery krowy trzeba było zastrzelić, a psa zabito. Pasterza wysłano do „zakładu” w Berlinie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) Najpewniej na szczepienie przeciw wściekliźnie. Czy wyzdrowiał, nie wiemy. Wiadomość przyszła z sąsiedniego powiatu chojnickiego. W którym powiecie leży wieś, gazeta nie napisała. To najpewniej nasze Kołdowo, bo drugie Kaldau leżało daleko, pod Malborkiem. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
+
 ### Panna i gwoździe
 
 W 1894 roku kapitanowa Leistikow szukała wychowawczyni dla dwóch dziewczynek, sześć i osiem lat. Miała znać się na muzyce. Na początek dawano 300 marek. [29](https://www.digitale-sammlungen.de/de/view/bsb11464132?page=598) W 1910 roku Adolf Splettstößer zgłosił w urzędzie patentowym narzędzie do wyciągania dużych gwoździ. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_193_165320/page/n4/mode/1up)
+
+### Pies Lux
+
+Jesienią 1912 roku ktoś co noc kradł owoce gospodarzowi Sch. z Kołdowa. Pewnego wieczoru gospodarz strzelał, żeby odstraszyć złodziei. Potem, któregoś ranka, zobaczył, że wszystkie jego drzewa owocowe są spiłowane. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5)
+
+Policja sprowadziła psa z Tucholi. Nazywał się Lux i pomógł już wyjaśnić wiele kradzieży. Pobiegł przez pola do zagrody gospodarza Krämera i tam obszczekał parobka. Parobek długo zaprzeczał, ale podobno w końcu się przyznał. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5) Jaką dostał karę, nie wiemy.
+
+![„Lux” na tropie](assets/u_lux1912.webp)
+
+Wiadomość o spiłowanych drzewach i psie z Tucholi. Kaldau to Kołdowo. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5)
 
 ### Czterysta metrów od celu
 
@@ -203,6 +229,8 @@ Sprawozdanie w wiedeńskim piśmie lotniczym. Na liście wyników pierwsza jest
 Dwaj synowie nauczyciela Gohra skończyli progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/), Gustav w 1896, a Reinhold w 1902 roku. Reinhold miał osiemnaście lat, a jego ojciec już nie żył. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [78](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) Wcześniej, w 1884 roku, uczył się tam Richard Meifert, urodzony w Kołdowie. Chciał pracować w urzędzie podatkowym. [79](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17)
 
 ### Halo, numer 1
+
+W 1898 roku można już było zadzwonić z Kołdowa do ponad trzydziestu miejscowości. Trzy minuty kosztowały 25 fenigów, jeśli było do nich najwyżej 50 kilometrów. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 W książce telefonicznej z 1914 roku numer 1 w Człuchowie ma browar R. Leya w Kaldau. Dopiero numer 2 ma landratura, czyli urząd powiatowy, również „Kaldau”. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up) Miasto i wieś były już wtedy zrośnięte.
 
@@ -342,6 +370,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1886** — Śmierć przy gospodzie i tyfus plamisty. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_121_139450/page/n2/mode/1up)
 
+**I 1887** — W powiatowej szkółce rośnie 126 tysięcy drzewek. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_008_152460/page/n2)
+
 **1887** — 275 uczniów i trzech nauczycieli. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
 **VIII 1887** — Syn ogrodnika Seydla idzie na jagody i nie wraca. [74](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
@@ -356,11 +386,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1896** — Zatrzymano Weilandtów tuż przed wyjazdem do Ameryki. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up)
 
+**lato 1896** — Parawany Agnes Markert na wystawie w Grudziądzu. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4)
+
 **13 X 1898** — Listonosz gasi ubranie na dziecku. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_243_259304)
 
 **1899** — Doba aresztu dla świadka Nehringa. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77462971/page/n1/mode/1up)
 
+**VII 1899** — Wściekły pies gryzie bydło i pasterza, najpewniej koło naszego Kołdowa. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1)
+
 **1910** — Narzędzie do wyciągania gwoździ. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_193_165320/page/n4/mode/1up)
+
+**X 1912** — Pies policyjny Lux szuka sprawcy spiłowania drzew. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5)
 
 **7 VI 1913** — Balon z Berlina ląduje 400 metrów od celu. [39](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up)
 
@@ -801,6 +837,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 85. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 165 wpisów z miejscem Kaldau, Kreis Schlochau, 140 różnych nazwisk z imieniem, 31 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kladau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+86. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+87. [„Thorner Presse”, Toruń, nr 8, 1887](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_008_152460/page/n2) · DE  
+   Wiadomość z Człuchowa z 6 stycznia: powiatowa szkółka drzew w Kaldau — Odczyt ze skanu · XII 2026
+
+88. [„Der Gesellige”, Grudziądz, nr 179, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4) · DE  
+   Opis robót ręcznych na wystawie w Grudziądzu: Agnes Markert z Kaldau — Odczyt ze skanu · XII 2026
+
+89. [„Der Gesellige”, Grudziądz, nr 167, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) · DE  
+   Wiadomość z powiatu chojnickiego z 17 lipca: wścieklizna w pobliżu Kaldau — Odczyt ze skanu · XII 2026
+
+90. [„Die Presse”, Toruń, nr 240, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5) · DE  
+   Wiadomość z Człuchowa z 10 października: ścięte drzewa owocowe i pies policyjny — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
