@@ -470,6 +470,10 @@ Sylwester Kudźma z Kołdowa badał w Irlandii lasery. W lutym 2006 roku o 
 
 W tym samym roku na Zielone Świątki kilkanaście kół gospodyń gotowało tu potrawy z makaronu. Drwale mieli swój konkurs, a sołtysi z przewodniczącymi kół gospodyń ścigali się w piłowaniu. Ksiądz, który był w jury, przyznał: „Nie pamiętam, kiedy tak dobrze jadłem”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81586)
 
+### „Grzymałówka”
+
+W marcu 2007 roku gazeta pokazała wielki głaz na leśnym parkingu. Stał przy asfaltowej drodze, która przecina las między trasami z Człuchowa do [Polnicy](https://adamzorib.github.io/polnica/) i z Kołdowa do [Przechlewa](https://adamzorib.github.io/przechlewo/). O jej budowę zabiegał Tadeusz Grzymała, nadleśniczy w latach 1950–1981. Dlatego przylgnęła do niej nazwa „grzymałówka”. Po jego śmierci leśnicy z Człuchowa postawili tu kamień z tablicą. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044)
+
 ### Obwodnica na podwórku
 
 W czerwcu 2008 roku miasto narysowało obwodnicę, która miała przejść przez Kołdowo. „Sołtys: nie chcę obwodnicy na podwórku”, napisała gazeta. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515) Na zebranie przyszło tyle ludzi, ile sołtys jeszcze nie widział. Jeden z mieszkańców znalazł w tym coś dobrego: „poznałem sąsiadów”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516)
@@ -479,6 +483,16 @@ W lipcu w środku wsi paliła się obora z siedemdziesięcioma tonami słomy.
 ### Zielona Dolina
 
 We wrześniu 2008 roku mieszkańcy dostali pieniądze na miejsce spotkań nad jeziorem. Miały tam być boisko do siatkówki, ławki i ognisko. „Ani szkoły u nas nie ma, ani przedszkola, wieś rozciągnięta i blisko miasta”, tłumaczył jeden z nich. Grupa nazwała się Kwiaty Kołdowa, a jej projekt Zielona Dolina. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82578)
+
+### Babcia sąsiadka
+
+W 2009 roku siedemnaścioro dzieci z Dąbek dostało na Dzień Dziecka paczki. Były w nich zabawki, książki i słodycze. Rzeczy do paczek zebrała od ludzi i sponsorów kobieta, która pracowała dawniej w przedszkolu w Kołdowie. Nazywano ją „babcią sąsiadką”. „To dzieci moich wychowanków”, mówiła. Gazeta zapytała, co byłoby najlepszym prezentem. Dzieci odpowiedziały chórem, że plac zabaw. „Do Kołdowa mamy za daleko”, wyjaśniły. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357)
+
+Rok później gazeta pisała o mieszkance Dąbek, która skończyła sto lat. Miała dwie córki, dwanaścioro wnucząt, 25 prawnucząt i 17 praprawnucząt. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
+
+### Truskawki z wołowiną
+
+W lutym 2010 roku gazeta wydrukowała przepis gospodyni z Kołdowa na sałatkę z truskawek z wołowiną. Truskawki trudno było wtedy kupić, więc radziła poczekać, aż pojawią się w sprzedaży. Kiedy panie z koła zrobiły tę sałatkę pierwszy raz, bardzo im smakowała. „Musiałyśmy ją same przed sobą chować, by nie została zjedzona przed pokazem”, opowiadała. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) Tydzień później inna gospodyni z Kołdowa polecała na Wielkanoc pasztet z królika i jaskółcze gniazda. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82616)
 
 ### Strumień i rury
 
@@ -638,9 +652,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 2005** — Dożynki i loteria w Kołdowie. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
 
+**III 2007** — Gazeta pokazuje kamień ku pamięci nadleśniczego Grzymały. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044)
+
 **VI 2008** — Zebranie w sprawie obwodnicy. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516)
 
 **IX 2008** — Pieniądze na miejsce spotkań nad jeziorem. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82578)
+
+**VI 2009** — Dzieci z Dąbek dostają paczki od „babci sąsiadki”. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357)
+
+**II 2010** — Gazeta drukuje przepis z Kołdowa na truskawki z wołowiną. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 **VI 2010** — Gmina kończy budowę kanalizacji. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
 
@@ -1246,6 +1266,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 148. [Dziennik Ustaw 1968, nr 45, poz. 331](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) · PL  
    S. 511–513: rozporządzenie z 10 grudnia 1968 roku o zmianie granic miast, punkt 2 o Człuchowie. Obowiązywało od 1 stycznia 1969 roku. — Odczyt ze skanu · XII 2026
+
+149. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) · PL  
+   S. 13: „Pamiętają o prekursorze”, głaz przy leśnej drodze. — Tekst rozpoznany maszynowo · XII 2026
+
+150. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 VI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357) · PL  
+   S. 8: „W prezencie od »babci sąsiadki«”, Dzień Dziecka w Dąbkach. — Tekst rozpoznany maszynowo · XII 2026
+
+151. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
+   S. 2: „Truskawki z wołowiną”, przepis z Kołdowa. — Tekst rozpoznany maszynowo · XII 2026
+
+152. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 III 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82616) · PL  
+   S. 2: przepisy z Kołdowa na pasztet z królika i jaskółcze gniazda. — Tekst rozpoznany maszynowo · XII 2026
+
+153. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) · PL  
+   S. 2: setne urodziny mieszkanki Dąbek. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
