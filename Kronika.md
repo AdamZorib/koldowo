@@ -240,9 +240,9 @@ Dwa fragmenty tej samej szpalty książki telefonicznej. [40](https://archive.or
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 165 wpisów z miejscem Kaldau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Kladau. To 140 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 31 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 168 wpisów z miejscem Kaldau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Kladau. To 143 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 33 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Wilhelm Voß. Z 1915 roku: Paul Fritz, Karl Krack, Theod. Wenzel, Ignatz Erdmanzyk, Wilhelm Fahr, Walter Markert, Franz Schreiber, Wilhelm Krause. Z 1916 roku: Franz Rahmel, Wilhelm Bartmann, Wilhelm Giese II, Gustav Kraemer, Georg Schramm. Z 1917 roku: Albert Bree, Paul Köllen, August Semrau, Otto Splett, Gustav Dobrindt, Johann Rehwinkel, Gustav Schmidt. Z 1918 roku: Karl Balkau, Otto Jahnke, Karl Heinke, Theodor Schmidt, Paul Fedtke, Josef Erdmanczyk, Paul Schmelter, Aloys Zander, Wilhelm Körn. Z 1919 roku: Rolf Scheffer. [85](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1914 roku: Wilhelm Voß. Z 1915 roku: Paul Fritz, Karl Krack, Theod. Wenzel, Ignatz Erdmanzyk, Wilhelm Fahr, Walter Markert, Franz Schreiber, Wilhelm Krause. Z 1916 roku: Rudolf Fahr, Franz Rahmel, Wilhelm Bartmann, Wilhelm Giese II, Gustav Kraemer, Georg Schramm. Z 1917 roku: Albert Bree, Paul Köllen, August Semrau, Otto Splett, Gustav Dobrindt, Johann Rehwinkel, Gustav Schmidt. Z 1918 roku: Karl Balkau, Otto Jahnke, Karl Heinke, Theodor Schmidt, Paul Fedtke, Josef Erdmanczyk, Paul Schmelter, Aloys Zander, Albert Gerschke, Wilhelm Körn. Z 1919 roku: Rolf Scheffer. [85](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Emil Wenk z 21. rezerwowego pułku piechoty był ranny na dwóch listach, w styczniu i w kwietniu 1915 roku. W listopadzie 1917 roku to nazwisko jest wśród rannych trzeci raz. [85](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -402,7 +402,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914** — Telefon numer 1 ma browar w Kaldau. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up)
 
-**1914–1919** — Listy strat z wojny. Przy 31 nazwiskach słowo „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
 
 **1927** — Kaldau jest częścią miasta. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/)
 
@@ -836,7 +836,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z Człuchowa z 19 października: włamanie w Kaldau — Odczyt ze skanu · XII 2026
 
 85. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks niemieckich list strat: 165 wpisów z miejscem Kaldau, Kreis Schlochau, 140 różnych nazwisk z imieniem, 31 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kladau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 168 wpisów z miejscem Kaldau, Kreis Schlochau, 143 różne nazwiska z imieniem, 33 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kladau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 86. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
