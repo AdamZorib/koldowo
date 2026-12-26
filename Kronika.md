@@ -52,6 +52,14 @@ Po rozbiorze folwark przejął król pruski. Urzędnik Schulemann, który dzier�
 
 Mapa Schröttera. Folwark stoi na północny zachód od miasta, przy górnym końcu małego jeziora. [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Do wzięcia na osiemnaście lat
+
+Latem 1823 roku rząd szukał dzierżawcy obu folwarków, Schlochau i Kaldau. Umowa miała się zacząć w czerwcu 1824 roku i trwać osiemnaście lat. Dzierżawca miał też prowadzić urząd, który zarządzał ziemią króla. Dostawałby za to 200 talarów rocznie. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15)
+
+Folwark Kaldau miał 1267 mórg pól, 312 mórg łąk i 620 mórg pastwisk. Do tego dochodziły ogrody, wody i nieużytki. Za sam ten folwark chciano prawie 1906 talarów rocznie. Za Schlochau mniej, 1240 talarów. Ziemia nadawała się do hodowli owiec o cienkiej wełnie i taka owczarnia już tam była. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15)
+
+Razem z ziemią wydzierżawiano prawo do warzenia piwa i pędzenia wódki. Trunki musiało stąd brać 36 karczm. Osobno liczono ryby z szesnastu jezior. Za wszystko trzeba było dać co najmniej 4046 talarów rocznie. Zapieczętowane oferty miano otworzyć 1 października o dziesiątej rano. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15) Kto wygrał, nie wiemy.
+
 ### Mróz przerywa sprzedaż
 
 W 1829 roku rząd ogłosił, że chce się pozbyć obu folwarków, Schlochau i Kaldau. Razem miały 5306 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) pól, łąk, pastwisk i jezior, tuż przy mieście i przy szosie z Berlina do Królewca. Były dwie możliwości: sprzedać wszystko naraz, najmniej za 18 328 talarów i stałe opłaty, albo pociąć na działki. Na 47 gospodarstw i 37 małych działek dla chałupników i ogrodników. [13](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=681)
@@ -89,6 +97,16 @@ Nie zgadzało się nawet, skąd pochodził. Sam podawał Schönebeck w powiecie
 ### Jesień 1848
 
 Jesienią 1848 roku przyszła zaraza, najpewniej cholera. W Człuchowie zachorowało 59 osób i 29 zmarło. W Kaldau zachorowało pięć, zmarła jedna. [18](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
+
+### Złote gody leśniczego
+
+W środę 15 lipca 1868 roku Gottlieb Bork z Kaldau i Marie Elisabeth Schmidt świętowali pięćdziesięciolecie ślubu. On miał 91 lat i był emerytowanym leśniczym króla. Ona miała 80 lat. Kościół w [Człuchowie](https://adamzorib.github.io/czluchow/) był odświętnie ozdobiony. Przyszło bardzo dużo ludzi. Pastor mówił o psalmie 103, a na koniec wręczył parze Biblię od królowej Elżbiety. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5)
+
+Gazeta policzyła, że Bork żył za pięciu królów Prus. O dziewiątej wieczorem, po uroczystości u zięcia, wrócił do domu pieszo, choć mieszkał kawałek dalej. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5)
+
+![Złote gody w Człuchowie](assets/u_gody1868.webp)
+
+Wiadomość o Gottliebie Borku i jego żonie w berlińskiej gazecie, 19 lipca 1868 roku. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5)
 
 ## 1871–1918 · Wojna o drogę i balon z Berlina
 
@@ -180,6 +198,10 @@ Miejscowy urzędnik nic nie wskórał. Sprowadzono żandarma Böckera z miasta.
 
 Gazeta z Grudziądza, wiadomość z 19 czerwca. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
 
+### Niezapłacony welocyped
+
+M. Rosenthal, kupiec z Człuchowa, twierdził, że latem 1894 roku sprzedał rolnikowi z Kaldau welocyped, czyli rower. Pieniędzy nie dostał. Zażądał w sądzie 75 marek z odsetkami, ale rolnika już nie było. „Podobno wyemigrował do Ameryki”, napisano. Wezwanie na 21 czerwca 1895 roku wydrukowano więc w urzędowej gazecie w Berlinie. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKNOJS6KTXIK2P42LVRYFSKKLHOMTAN6?issuepage=11) Wyroku nie znamy.
+
 ### Siedemdziesiąt siedem punktów
 
 Latem 1895 roku komisja jeździła po powiecie i oceniała gospodarstwa. Taki konkurs był tu pierwszy raz. Mogli się zgłosić właściciele, którzy mieli najwyżej pięćdziesiąt hektarów. Zgłosiło się dwudziestu czterech, oceniono czternastu. Patrzono na pola, łąki, bydło, budynki i na gnój. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
@@ -208,6 +230,14 @@ Gazeta o parawanach z dzikimi różami i motylem. „Kaldau bei Schlochau” 
 
 13 października 1898 roku na czteroletnim synku robotnika Lüdtkego zapaliło się ubranie. Listonosz usłyszał krzyk, przybiegł i zgasił ogień. Chłopiec był tak poparzony, że gazeta wątpiła, czy przeżyje. Co było dalej, nie wiemy. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_243_259304)
 
+### Kupiec przeciw posłowi
+
+Rudolph Weinberg mieszkał w Kaldau, a firmę miał w sąsiednim [Ględowie](https://adamzorib.github.io/gledowo/). [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NOD655YNAWZQW5HWKCULJUGG3CVEO2JF?issuepage=14) Był w zarządzie narodowych liberałów w Chojnicach. Jesienią 1898 roku napisał list do gazety „Der Gesellige”. Oburzał się na posła Hilgendorffa. Przy wyborach do pruskiego sejmu Hilgendorff i około trzydziestu jego elektorów, czyli ludzi, którzy głosowali na posła w imieniu innych, dogadali się z katolicką partią Centrum i z Polakami. Chcieli pokonać dwóch niemieckich kandydatów. W pierwszym głosowaniu to się udało i wygrał Hilgendorff. Przed drugim jeden z tych dwóch wycofał się. Drugi, Kersten, który kierował powiatem człuchowskim, pokonał wtedy katolickiego księdza Gehrta. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/67RSRYJM2CDCYV25GCNEZLQLNACYMHFY?issuepage=2)
+
+Wiosną 1903 roku Weinberg, właściciel młyna parowego, przemawiał do tłumu wyborców. Tłumaczył, dlaczego Hilgendorff nie może być wspólnym kandydatem Niemców. Wystawiono przeciw niemu Wagnera, szefa związku, który zwalczał polskość na wschodzie Prus. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNGPEOBUH4KRPYI55WTGGJQNHUAP7C2K?issuepage=2) W maju Weinberga zaatakowała berlińska gazeta antysemicka. Nazwała go przywódcą „żydowskich liberałów”. Tak wyzywała przeciwników. Weinberg mieszkał już wtedy w Ględowie. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) Czy był Żydem, nie wiemy.
+
+27 grudnia 1913 roku sąd ogłosił upadłość kupca Rudolfa Weinberga w Człuchowie. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIQX2QB3Q6XUOQDYNRWCQQRDCKNBAMUM?issuepage=20) To najpewniej ciągle ten sam człowiek.
+
 ### Świadek, który nie chciał mówić
 
 W 1899 roku robotnik Joseph Nehring zeznawał w sądzie w Chojnicach. Umiał po niemiecku, ale uparcie nie chciał w tym języku mówić. Dostał dobę aresztu. Odprowadzono go od razu. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77462971/page/n1/mode/1up) W jakim języku chciał zeznawać, gazeta nie pisze. Najpewniej po polsku.
@@ -215,6 +245,14 @@ W 1899 roku robotnik Joseph Nehring zeznawał w sądzie w Chojnicach. Umiał
 ### Pasterz jedzie do Berlina
 
 W lipcu 1899 roku gazeta napisała o gospodarzu spod Kołdowa, któremu wściekł się pies. Na polu pogryzł bydło swojego pana i młodego pasterza. Cztery krowy trzeba było zastrzelić, a psa zabito. Pasterza wysłano do „zakładu” w Berlinie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) Najpewniej na szczepienie przeciw wściekliźnie. Czy wyzdrowiał, nie wiemy. Wiadomość przyszła z sąsiedniego powiatu chojnickiego. W którym powiecie leży wieś, gazeta nie napisała. To najpewniej nasze Kołdowo, bo drugie Kaldau leżało daleko, pod Malborkiem. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
+
+### Dla emeryta albo oficera
+
+W marcu 1904 roku P. Plath z [Przechlewa](https://adamzorib.github.io/przechlewo/) dał ogłoszenie do gazety dla rolników. Sprzedawał „mój mały majątek Kaldau”, tuż przy mieście i dworcu. Miał 200 mórg bardzo dobrej, pszennej ziemi, 23 morgi łąk z torfem, dom z dziewięcioma pokojami i ładny ogród. Plath polecał go komuś, kto żyje z oszczędności, albo oficerowi, który odszedł z wojska. Na początek chciał od 12 do 15 tysięcy marek. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15) Kto kupił, nie wiemy.
+
+### Cegły z piasku
+
+1 października 1906 roku zaczęła działać firma braci Emila i Paula Bergemannów. Nazywała się „Fabryka cegły wapienno-piaskowej Kaldau”. Obu zapisano jako dzierżawców, najpewniej właśnie tej fabryki. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LMKP7F5YXF6K3BL4ZJKF6EYEK5HIZQBC?issuepage=25) Do takiej cegły potrzebny jest piasek, a nie glina. Osada na polach wsi nazywała się właśnie Sandung, czyli Piaskowo. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Czy fabryka stała tam, nie wiemy.
 
 ### Panna i gwoździe
 
@@ -267,6 +305,24 @@ Emil Wenk z 21. rezerwowego pułku piechoty był ranny na dwóch listach, w st
 ### Część miasta
 
 W 1892 roku mówiono już o przyłączeniu Kaldau do Człuchowa. Sejmik powiatowy miał się tym zająć 1 października. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) Gazeta opisała potem jego uchwały, ale o Kaldau nie wspomniała. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Wieś weszła do miasta dopiero po pierwszej wojnie światowej. [46](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) Niemiecka Wikipedia podaje rok 1923. [109](https://de.wikipedia.org/wiki/Kreis_Schlochau) W kalendarzu na 1927 rok urząd stanu cywilnego nazywa się już „Schlochau mit Kaldau”. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) Wieś zachowała szkołę. W 1927 roku uczyło się w niej 124 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
+
+30 września 1921 roku mieszkańcy uchwalili statut spółdzielni, która miała sprowadzać do Kaldau prąd i rozdzielać go między członków. W zarządzie byli Gustav Dennin, Robert Rosenkranz i Paul Schlaak. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31) We wrześniu 1925 roku berlińska gazeta pisała już o „dzielnicy Kaldau”. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
+
+### Nowe nazwisko
+
+Czterej mężczyźni z okolicy nazywali się Schwanz. Po niemiecku to ogon, ale słowo ma też wulgarne znaczenie. Od 19 lipca 1920 roku wolno im było nazywać się Schwanitz. Byli to majster budowlany Julius Eduard z Kaldau, szewc i krawiec z Człuchowa oraz przedsiębiorca budowlany z Ględowa. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8) Dlaczego chcieli zmiany, urząd nie podał. W 1922 roku Julius Schwanitz założył firmę budowlaną ze wspólnikiem z [Dębnicy](https://adamzorib.github.io/debnica/#kasa1921). [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38)
+
+Dwa dni wcześniej nowe nazwisko dostał też porucznik marynarki Schultz z Kilonii. Urodził się w Kaldau 13 stycznia 1896 roku. Odtąd nazywał się Schultz-Kalau. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FNBATQH4TUBSD7QKMGBASZIQSSJOAWYP?issuepage=8) Brzmi to prawie jak nazwa jego wsi. Czy o to chodziło, nie wiemy.
+
+### „Halt!” pod synagogą
+
+W nocy po wyborze Hindenburga na prezydenta, wiosną 1925 roku, nacjonaliści chodzili po Człuchowie i śpiewali o swastyce na hełmie. Część z nich mieszkała w Kaldau. Ci, którzy wracali do Kaldau, przechodzili obok synagogi. Padło „Halt!” i na komendę wybito w niej okna. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
+
+![„Mißbrauch der Amnestie”](assets/u_halt1925.webp)
+
+Po polsku: nadużycie amnestii. Początek artykułu w berlińskiej gazecie z 2 września 1925 roku. Są w nim Kaldau i komenda „Halt!”. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
+
+Pięciu młodych ludzi stanęło przed sądem. W śledztwie mówili, że nie pamiętają, co robili, kiedy brzęczały szyby. Sąd w Pile umorzył sprawę. Uznał, że wybicie okien było częścią walki politycznej i obejmuje je amnestia. Berlińska gazeta nazwała to nadużyciem amnestii. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3) Więcej o tym jest w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#szyby1925).
 
 ### Bracia ze strzelbami
 
@@ -382,6 +438,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1789** — Karczma „na Kałdowie” zwana żydowską. [9](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
+**VIII 1823** — Rząd szuka dzierżawcy folwarków Schlochau i Kaldau na osiemnaście lat. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15)
+
 **1829** — Rząd sprzedaje folwarki pod Człuchowem. [13](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=681)
 
 **12 V 1830** — Drugi termin licytacji, przerwanej przez mróz. [14](https://www.digitale-sammlungen.de/de/view/bsb10014902?page=284)
@@ -397,6 +455,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1848** — Zaraza, w Kaldau pięć osób chorych. [18](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
 
 **1867** — Cała gmina ma już 1115 mieszkańców. [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+**15 VII 1868** — Złote gody leśniczego Borka i Marie Elisabeth Schmidt. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5)
 
 **4 XI 1875** — Unieważniony wybór landrata von Tepper-Laskiego. [81](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38)
 
@@ -418,6 +478,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1894** — Wojna o drogę nad jeziorem. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
 
+**21 III 1895** — Kupiec z Człuchowa pozywa przez gazetę rolnika z Kaldau o niezapłacony welocyped. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKNOJS6KTXIK2P42LVRYFSKKLHOMTAN6?issuepage=11)
+
 **VIII 1895** — Klatte wygrywa konkurs gospodarstw. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 **III 1896** — Zatrzymano Weilandtów tuż przed wyjazdem do Ameryki. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up)
@@ -428,9 +490,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 X 1898** — Listonosz gasi ubranie na dziecku. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_243_259304)
 
+**XI 1898** — Kupiec Weinberg krytykuje w gazecie posła Hilgendorffa. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/67RSRYJM2CDCYV25GCNEZLQLNACYMHFY?issuepage=2)
+
 **1899** — Doba aresztu dla świadka Nehringa. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77462971/page/n1/mode/1up)
 
 **VII 1899** — Wściekły pies gryzie bydło i pasterza, najpewniej koło naszego Kołdowa. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1)
+
+**23 III 1904** — Ogłoszenie: „mój mały majątek Kaldau” na sprzedaż. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15)
+
+**1 X 1906** — Zaczyna działać spółka braci Bergemannów, fabryka cegły z piasku i wapna. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LMKP7F5YXF6K3BL4ZJKF6EYEK5HIZQBC?issuepage=25)
 
 **1910** — Narzędzie do wyciągania gwoździ. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_193_165320/page/n4/mode/1up)
 
@@ -441,6 +509,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914** — Telefon numer 1 ma browar w Kaldau. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up)
 
 **1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
+
+**VII 1920** — Majster Schwanz może się odtąd nazywać Schwanitz. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8)
+
+**30 IX 1921** — Statut spółdzielni, która ma sprowadzać prąd. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31)
+
+**wiosna 1925** — Nacjonaliści w drodze do Kaldau wybijają okna synagogi w Człuchowie. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
 
 **1927** — Kaldau jest częścią miasta. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/)
 
@@ -959,6 +1033,51 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [Wikipedia niemiecka, hasło Kreis Schlochau](https://de.wikipedia.org/wiki/Kreis_Schlochau) · DE  
    Lista gmin: „Kaldau, 1923 zur Stadt Schlochau” — Opracowanie wtórne · odczyt XII 2026
+
+110. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 26 VIII 1823](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15) · DE  
+   S. 15, ogłoszenie rejencji w Kwidzynie z 18 VII 1823: dzierżawa folwarków Schlochau i Kaldau na osiemnaście lat, z browarem, karczmami i rybołówstwem. — Odczyt ze skanu · XII 2026
+
+111. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 19 VII 1868](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5) · DE  
+   S. 5, wiadomość z Człuchowa: złote wesele emerytowanego leśniczego Borka z Kaldau 15 VII. — Odczyt ze skanu · XII 2026
+
+112. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 III 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKNOJS6KTXIK2P42LVRYFSKKLHOMTAN6?issuepage=11) · DE  
+   S. 11: pozew kupca Rosenthala z Człuchowa o 75 marek za welocyped. — Odczyt ze skanu · XII 2026
+
+113. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 X 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NOD655YNAWZQW5HWKCULJUGG3CVEO2JF?issuepage=14) · DE  
+   S. 14: firma R. Weinberg w Ględowie, właściciel kupiec Rudolph Weinberg z Kaldau. — Tekst rozpoznany maszynowo · XII 2026
+
+114. [National-Zeitung, 8 XI 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/67RSRYJM2CDCYV25GCNEZLQLNACYMHFY?issuepage=2) · DE  
+   S. 2: list R. Weinberga z Kaldau do gazety „Der Gesellige” o wyborach w Chojnicach. — Odczyt ze skanu · XII 2026
+
+115. [National-Zeitung, 22 IV 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNGPEOBUH4KRPYI55WTGGJQNHUAP7C2K?issuepage=2) · DE  
+   S. 2: Weinberg przemawia na zebraniu wyborców okręgu człuchowsko-złotowskiego. — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Staatsbürger-Zeitung, 19 V 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) · DE  
+   S. 2: zebranie w Ględowie i wyzwiska pod adresem Weinberga. Gazeta antysemicka. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 30 XII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIQX2QB3Q6XUOQDYNRWCQQRDCKNBAMUM?issuepage=20) · DE  
+   S. 20: upadłość kupca Rudolfa Weinberga w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Deutsche Tageszeitung, 23 III 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15) · DE  
+   S. 15, ogłoszenie P. Platha z Przechlewa: mały majątek Kaldau na sprzedaż. — Odczyt ze skanu · XII 2026
+
+119. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 12 XII 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LMKP7F5YXF6K3BL4ZJKF6EYEK5HIZQBC?issuepage=25) · DE  
+   S. 25: wpis firmy „Gebrüder Bergemann, Kalksandsteinfabrik Kaldau”. — Odczyt ze skanu · XII 2026
+
+120. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 20 VIII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8) · DE  
+   S. 8: cztery osoby o nazwisku Schwanz mogą się nazywać Schwanitz, zgoda z 19 VII 1920. — Odczyt ze skanu · XII 2026
+
+121. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 17 VIII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FNBATQH4TUBSD7QKMGBASZIQSSJOAWYP?issuepage=8) · DE  
+   S. 8: porucznik marynarki Schultz, urodzony w Kaldau, może się nazywać Schultz-Kalau. — Odczyt ze skanu · XII 2026
+
+122. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 3 XI 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31) · DE  
+   S. 31: wpis spółdzielni elektrycznej w Kaldau, statut z 30 IX 1921. — Tekst rozpoznany maszynowo · XII 2026
+
+123. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 11 V 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38) · DE  
+   S. 38: firma „Schwanitz und Giesel” w Kaldau, założona 1 III 1922. — Odczyt ze skanu · XII 2026
+
+124. [Berliner Tageblatt, 2 IX 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3) · DE  
+   S. 3, artykuł „Mißbrauch der Amnestie”: wybicie szyb w synagodze w Człuchowie i umorzenie sprawy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
