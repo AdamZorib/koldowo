@@ -126,19 +126,19 @@ Władze tłumaczyły potem, że samo żegnanie się nie było winą. Przeniosły
 
 Koniec listu władz szkolnych w berlińskiej gazecie „Germania”. [23](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=302)
 
-### Dziewięćdziesięcioro na jednego
-
-W 1887 roku do szkoły chodziło 275 dzieci, ewangelickich i katolickich razem. Uczyło ich trzech nauczycieli: Eduard Gohr, Peter Arndt i Edwin Weidemann. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) 7 października 1893 roku Gohr świętował dwadzieścia pięć lat pracy. Nauczyciele z okolic Człuchowa dali mu piękny zegar ścienny, a zarząd szkoły i gmina kosztowny żyrandol. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_240_246314/page/n1)
-
 ### Dwa dni w maju
 
-W maju 1886 roku znaleziono martwego robotnika Gregora z Kaldau. Leżał obok gospody Dobrindta, z której niedawno wyszedł. Ślady wskazywały, że ktoś go zabił. Dzień później ta sama gazeta podała, że od dwóch tygodni panuje we wsi tyfus plamisty. Zmarło już ponad dziesięć osób. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_121_139450/page/n2/mode/1up)
+W maju 1886 roku znaleziono martwego robotnika Gregora z Kaldau. Leżał obok gospody Dobrindta, z której niedawno wyszedł. Ślady wskazywały, że ktoś go zabił. W tym samym numerze gazeta podała, że od około dwóch tygodni panuje we wsi tyfus plamisty. Zmarło już ponad dziesięć osób. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_121_139450/page/n2/mode/1up)
 
 ![Dwa dni w maju](assets/gospodatyfus1886.webp)
 
 Dwie wiadomości z tej samej rubryki. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_121_139450/page/n2/mode/1up)
 
 11 czerwca 1889 roku burza połamała w Kołdowie wiele drzew owocowych i mocno uszkodziła dachy. [27](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690741)
+
+### Dziewięćdziesięcioro na jednego
+
+W 1887 roku do szkoły chodziło 275 dzieci, ewangelickich i katolickich razem. Uczyło ich trzech nauczycieli: Eduard Gohr, Peter Arndt i Edwin Weidemann. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) 7 października 1893 roku Gohr świętował dwadzieścia pięć lat pracy. Nauczyciele z okolic Człuchowa dali mu piękny zegar ścienny, a zarząd szkoły i gmina kosztowny żyrandol. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_240_246314/page/n1)
 
 ### Sto dwadzieścia sześć tysięcy drzewek
 
@@ -167,6 +167,10 @@ We wrześniu 1890 roku ktoś otworzył grób na cmentarzu ewangelickim i okale
 Notatka w piśmie dla lekarzy. [28](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
 
 Jesienią 1893 roku wybierano elektorów. Wszyscy katolicy z Kołdowa wstrzymali się od głosu. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_258_246333)
+
+### Pod fałszywym nazwiskiem
+
+Latem 1892 roku zniknął syn gospodarza Kannenberga z Kaldau. Szukano go kilka tygodni. W lipcu gazeta podała, że się odnalazł. Najął się do pracy u gospodarza na wybudowaniu, czyli w zagrodzie za wsią, w [Chrząstowie](https://adamzorib.github.io/chrzastowo/). Podał tam fałszywe nazwisko. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) Dlaczego odszedł z domu, gazeta nie napisała.
 
 ### Jeleń i dwa dziki
 
@@ -262,6 +266,10 @@ W 1899 roku robotnik Joseph Nehring zeznawał w sądzie w Chojnicach. Umiał
 
 W lipcu 1899 roku gazeta napisała o gospodarzu spod Kołdowa, któremu wściekł się pies. Na polu pogryzł bydło swojego pana i młodego pasterza. Cztery krowy trzeba było zastrzelić, a psa zabito. Pasterza wysłano do „zakładu” w Berlinie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) Najpewniej na szczepienie przeciw wściekliźnie. Czy wyzdrowiał, nie wiemy. Wiadomość przyszła z sąsiedniego powiatu chojnickiego. W którym powiecie leży wieś, gazeta nie napisała. To najpewniej nasze Kołdowo, bo drugie Kaldau leżało daleko, pod Malborkiem. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
 
+### Nauczyciel muzyki
+
+Wiosną 1900 roku otwarto w Człuchowie [szkołę dla przyszłych nauczycieli](https://adamzorib.github.io/czluchow/#preparanda1900). Muzyki miał tam na razie uczyć Kulerski z Kaldau. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Jak długo uczył, nie wiemy.
+
 ### Synowie nauczyciela Gohra
 
 Dwaj synowie nauczyciela Gohra skończyli progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/), Gustav w 1896, a Reinhold w 1902 roku. Reinhold miał osiemnaście lat, a jego ojciec już nie żył. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [78](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) Wcześniej, w 1884 roku, uczył się tam Richard Meifert, urodzony w Kołdowie. Chciał pracować w urzędzie podatkowym. [79](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17)
@@ -291,6 +299,10 @@ W sierpniu 1931 roku firmę z Kołdowa zapisano na jego żonę, Evę z domu 
 ### Panna i gwoździe
 
 W 1894 roku kapitanowa Leistikow szukała wychowawczyni dla dwóch dziewczynek, sześć i osiem lat. Miała znać się na muzyce. Na początek dawano 300 marek. [29](https://www.digitale-sammlungen.de/de/view/bsb11464132?page=598) W 1910 roku Adolf Splettstößer zgłosił w urzędzie patentowym narzędzie do wyciągania dużych gwoździ. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_193_165320/page/n4/mode/1up)
+
+### Trzydziestu na dwustu
+
+Na początku grudnia 1910 roku w [Człuchowie](https://adamzorib.github.io/czluchow/#bauernbund1910) przemawiał przywódca związku chłopów, po niemiecku Bauernbund. Zwolenników miał na sali około trzydziestu, a przeciwników ponad dwustu. Wśród tych, którzy ostro mu odpowiedzieli, był Schneider z Kaldau. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) Tak opisała to gazeta, która też była przeciw związkowi.
 
 ### Pies Lux
 
@@ -410,7 +422,7 @@ Tydzień później Człuchów zajęła radziecka 19. Armia. Radziecka historia t
 
 ### Przedmieście rolnicze
 
-Po wojnie Kałdowo zostało najpierw przy mieście. Spis nazw z 1948 roku podaje: „Kałdowo – przedm. roln.”. [48](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W listopadzie 1958 roku 768 hektarów „osiedla Kałdowo” leżało jeszcze w granicach Człuchowa. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958) Pod koniec 1966 roku wieś chyba też była w mieście, bo w urzędowym wykazie droga z Kałdowa do Płaszczycy zaczyna się w Człuchowie. [97](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341) W 1970 roku liczono je już do wiejskiej gromady [Chrząstowo](https://adamzorib.github.io/chrzastowo/). [50](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Jeśli tak, wyszło z miasta między 1967 a 1970 rokiem. W grudniu 1972 roku zapisano je do nowej gminy Chrząstowo z siedzibą w Człuchowie. [51](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536) Nazwę zapisywano różnie, raz Kałdowo, raz Kołdowo. [49](https://polona.pl/preview/006e8dc1-4970-4417-b9f1-fbfce0f74f8a) [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
+Po wojnie Kałdowo zostało najpierw przy mieście. Spis nazw z 1948 roku podaje: „Kałdowo – przedm. roln.”. [48](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W listopadzie 1958 roku 768 hektarów „osiedla Kałdowo” leżało jeszcze w granicach Człuchowa. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958) W wykazie dróg z końca 1966 roku droga z Kałdowa do Płaszczycy zaczyna się jeszcze w Człuchowie. [97](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341) 1 stycznia 1969 roku wieś wyłączono z miasta i włączono do gromady Chrząstowo. [148](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) W grudniu 1972 roku zapisano je do nowej gminy Chrząstowo z siedzibą w Człuchowie. [51](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536) Nazwę zapisywano różnie, raz Kałdowo, raz Kołdowo. [49](https://polona.pl/preview/006e8dc1-4970-4417-b9f1-fbfce0f74f8a) [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
 
 ### Siano i len
 
@@ -474,7 +486,7 @@ W 2009 roku w Kołdowie, Piaskowie, Dąbkach i Nowosiółkach budowano kanal
 
 ### Dziś
 
-Pod koniec 2025 roku gmina naliczyła w Kołdowie 586 mieszkańców. [62](https://pl.wikipedia.org/wiki/Ko%C5%82dowo) W spisie z 2021 roku jest ich 1094. [61](https://www.polskawliczbach.pl/wies_Koldowo) Różnica bierze się najpewniej stąd, że spis doliczył osady wokół wsi.
+Pod koniec 2025 roku gmina naliczyła w Kołdowie 586 mieszkańców. [70](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) W spisie z 2021 roku jest ich 1094. [61](https://www.polskawliczbach.pl/wies_Koldowo) Różnica bierze się najpewniej stąd, że spis doliczył osady wokół wsi.
 
 ## Kalendarium
 
@@ -526,6 +538,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1892** — Leśniczy Stenger strzela jelenia i dwa dziki. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
 
+**VII 1892** — Odnajduje się syn gospodarza Kannenberga. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2)
+
 **30 XI 1892** — Polowanie w lesie Mauersin: 45 zajęcy i lis. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_286_246046/page/n5)
 
 **18 X 1893** — Dwaj czeladnicy włamują się i zjadają jedzenie stolarza. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2)
@@ -552,6 +566,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1899** — Wściekły pies gryzie bydło i pasterza, najpewniej koło naszego Kołdowa. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1)
 
+**V 1900** — Kulerski z Kaldau ma uczyć muzyki w Człuchowie. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4)
+
 **IX 1901** — Miasto znowu chce przyłączyć część wsi. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4)
 
 **4 XI 1902** — Pani Markert sprzedaje majątek za 153 000 marek. [144](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4)
@@ -563,6 +579,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 X 1906** — Zaczyna działać spółka braci Bergemannów, fabryka cegły z piasku i wapna. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LMKP7F5YXF6K3BL4ZJKF6EYEK5HIZQBC?issuepage=25)
 
 **1910** — Narzędzie do wyciągania gwoździ. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_193_165320/page/n4/mode/1up)
+
+**XII 1910** — Schneider odpowiada mówcy na zebraniu w Człuchowie. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9)
 
 **X 1912** — Pies policyjny Lux szuka sprawcy spiłowania drzew. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5)
 
@@ -601,6 +619,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **27 XI 1958** — Pola Kałdowa są jeszcze w granicach miasta. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958)
 
 **VIII 1967** — Punkt skupu lnu ma przyjmować robotników. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66705)
+
+**1 I 1969** — Kołdowo przestaje należeć do Człuchowa. [148](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
 
 **9 XII 1972** — Uchwała: Kołdowo wchodzi do nowej gminy Chrząstowo. [51](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536)
 
@@ -1214,6 +1234,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 144. [„Die Presse”, Toruń, nr 264, 9 XI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4) · DE  
    Wiadomość z Człuchowa z 5 listopada: majątek pani Markert kupił Schneider — Odczyt ze skanu · XII 2026
+
+145. [Königsberger Hartungsche Zeitung, 26 VII 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) · DE  
+   S. 2, wiadomość z Człuchowa z 22 lipca: odnalazł się syn gospodarza Kannenberga z Kaldau. — Tekst rozpoznany maszynowo · XII 2026
+
+146. [„Der Gesellige”, Grudziądz, nr 110, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) · DE  
+   Wiadomość z Człuchowa z 10 maja: Kulerski z Kaldau ma na razie uczyć muzyki. — Tekst rozpoznany maszynowo · XII 2026
+
+147. [Deutsche Tageszeitung, 11 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) · DE  
+   S. 9: zebranie związku Bauernbund w Człuchowie. Wśród mówców Schneider z Kaldau. Gazeta stała po stronie przeciwników związku. — Odczyt ze skanu · XII 2026
+
+148. [Dziennik Ustaw 1968, nr 45, poz. 331](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) · PL  
+   S. 511–513: rozporządzenie z 10 grudnia 1968 roku o zmianie granic miast, punkt 2 o Człuchowie. Obowiązywało od 1 stycznia 1969 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
