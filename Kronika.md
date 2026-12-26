@@ -402,6 +402,12 @@ W październiku 2000 roku uroczyście puszczono gaz w Człuchowie i Ględowi
 
 Józef Mikołajczyk przyjechał w okolice Człuchowa w sierpniu 1945 roku. Sołtysem Kołdowa został w 1956 roku. Był nim 47 lat, a gazeta napisała, że 48. W 2003 roku wystartował jeszcze raz, ale jak mówił, „tak, żeby nie wygrać”. Udało się. Zastąpił go Stanisław Dąbrowski. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540)
 
+### Wszystkie losy sprzedane
+
+Na początku września 2005 roku, najpewniej w sobotę 3 września, w Kołdowie były dożynki. Plony, jak napisała gazeta, „nie były najlepsze”. Po mszy polowej goście jedli między innymi smalec ze skwarkami i kiszone ogórki. Koło Gospodyń Wiejskich sprzedało wszystkie losy na loterię. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
+
+Dwa lata wcześniej kołdowianie zrobili na konkurs wieńców w [Dębnicy](https://adamzorib.github.io/debnica/#jubileusz) „stół obfitości”. Wyróżniał się wielkością. Pierwszą nagrodę dostały jednak wszystkie prace. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+
 ### „Nie byłem orłem”
 
 Sylwester Kudźma z Kołdowa badał w Irlandii lasery. W lutym 2006 roku o jego zespole napisał dziennik „The Irish Times”. W sierpniu opowiadał o tym gazecie z Człuchowa. „W szkole podstawowej w Kołdowie nie byłem orłem”, wspominał. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
@@ -547,6 +553,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 2000** — W Człuchowie i Ględowie uroczyście puszczają gaz. Kołdowo ma stację i przyłącza. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
 
 **III 2003** — Odchodzi sołtys Józef Mikołajczyk. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540)
+
+**IX 2005** — Dożynki i loteria w Kołdowie. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
 
 **VI 2008** — Zebranie w sprawie obwodnicy. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516)
 
@@ -1078,6 +1086,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [Berliner Tageblatt, 2 IX 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3) · DE  
    S. 3, artykuł „Mißbrauch der Amnestie”: wybicie szyb w synagodze w Człuchowie i umorzenie sprawy. — Odczyt ze skanu · XII 2026
+
+125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
+   S. 6: wiejskie dożynki w Kołdowie, loteria. — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003, nr 37 (254)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
+   S. 6: konkurs na wieniec na dożynkach gminy Człuchów, „stół obfitości” z Kołdowa. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
