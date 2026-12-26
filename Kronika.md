@@ -342,6 +342,10 @@ Na listach z 1914 roku: Wilhelm Voß. Z 1915 roku: Paul Fritz, Karl Krack, T
 
 Emil Wenk z 21. rezerwowego pułku piechoty był ranny na dwóch listach, w styczniu i w kwietniu 1915 roku. W listopadzie 1917 roku to nazwisko jest wśród rannych trzeci raz. [85](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+### Nadleśniczy z Lindenbergu
+
+W grudniu 1917 roku gazeta podała, że zmarł nadleśniczy Hutterot. Kierował nadleśnictwem Lindenberg, dziś Skórzewo, w lesie niedaleko Kołdowa. Był też majorem artylerii obrony krajowej i miał Krzyż Żelazny. Zmarł na ciężką chorobę, której nabawił się na wojnie. Miał 56 lat. Gazeta napisała, że znano go daleko poza powiatem. [154](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
+
 ## 1918–1945 · Podania i strzały
 
 ### Część miasta
@@ -603,6 +607,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914** — Telefon numer 1 ma browar w Kaldau. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up)
 
 **1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
+
+**XII 1917** — Gazeta podaje, że zmarł nadleśniczy Hutterot z Lindenbergu. [154](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
 
 **VII 1920** — Majster Schwanz może się odtąd nazywać Schwanitz. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8)
 
@@ -1281,6 +1287,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 153. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) · PL  
    S. 2: setne urodziny mieszkanki Dąbek. — Tekst rozpoznany maszynowo · XII 2026
+
+154. [„Die Presse”, Toruń, nr 292, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) · DE  
+   Wiadomość z Człuchowa z 12 grudnia: śmierć nadleśniczego Hutterota. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
