@@ -1070,19 +1070,19 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 11: pozew kupca Rosenthala z Człuchowa o 75 marek za welocyped. — Odczyt ze skanu · XII 2026
 
 113. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 X 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NOD655YNAWZQW5HWKCULJUGG3CVEO2JF?issuepage=14) · DE  
-   S. 14: firma R. Weinberg w Ględowie, właściciel kupiec Rudolph Weinberg z Kaldau. — Tekst rozpoznany maszynowo · XII 2026
+   S. 14: firma R. Weinberg w Ględowie, właściciel kupiec Rudolph Weinberg z Kaldau. — Odczyt ze skanu · XII 2026
 
 114. [National-Zeitung, 8 XI 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/67RSRYJM2CDCYV25GCNEZLQLNACYMHFY?issuepage=2) · DE  
    S. 2: list R. Weinberga z Kaldau do gazety „Der Gesellige” o wyborach w Chojnicach. — Odczyt ze skanu · XII 2026
 
 115. [National-Zeitung, 22 IV 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNGPEOBUH4KRPYI55WTGGJQNHUAP7C2K?issuepage=2) · DE  
-   S. 2: Weinberg przemawia na zebraniu wyborców okręgu człuchowsko-złotowskiego. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2: Weinberg przemawia na zebraniu wyborców okręgu człuchowsko-złotowskiego. — Odczyt ze skanu · XII 2026
 
 116. [Staatsbürger-Zeitung, 19 V 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) · DE  
-   S. 2: zebranie w Ględowie i wyzwiska pod adresem Weinberga. Gazeta antysemicka. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2: zebranie w Ględowie i wyzwiska pod adresem Weinberga. Gazeta antysemicka. — Odczyt ze skanu · XII 2026
 
 117. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 30 XII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIQX2QB3Q6XUOQDYNRWCQQRDCKNBAMUM?issuepage=20) · DE  
-   S. 20: upadłość kupca Rudolfa Weinberga w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+   S. 20: upadłość kupca Rudolfa Weinberga w Człuchowie. — Odczyt ze skanu · XII 2026
 
 118. [Deutsche Tageszeitung, 23 III 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15) · DE  
    S. 15, ogłoszenie P. Platha z Przechlewa: mały majątek Kaldau na sprzedaż. — Odczyt ze skanu · XII 2026
@@ -1097,7 +1097,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 8: porucznik marynarki Schultz, urodzony w Kaldau, może się nazywać Schultz-Kalau. — Odczyt ze skanu · XII 2026
 
 122. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 3 XI 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31) · DE  
-   S. 31: wpis spółdzielni elektrycznej w Kaldau, statut z 30 IX 1921. — Tekst rozpoznany maszynowo · XII 2026
+   S. 31: wpis spółdzielni elektrycznej w Kaldau, statut z 30 IX 1921. — Odczyt ze skanu · XII 2026
 
 123. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 11 V 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38) · DE  
    S. 38: firma „Schwanitz und Giesel” w Kaldau, założona 1 III 1922. — Odczyt ze skanu · XII 2026
