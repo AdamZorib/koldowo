@@ -360,6 +360,12 @@ Opowieści uczniów z Kaldau w kalendarzu powiatowym. [43](https://www.digital
 
 W sierpniu 1932 roku, w czasie walk między partiami, siedemdziesięcioletni leśniczy Roepke strzelił do czterech robotników. Jeden, Spors, zginął, dwaj byli ranni. Według gazety z Coburga grozili mu w gospodzie i próbowali go napaść w drodze do domu. Byli bliscy komunistom, a leśniczy nazistom. [44](https://www.digitale-sammlungen.de/de/view/bsb00001170?page=1738) To relacja tylko jednej strony. Jak skończyło się śledztwo, nie wiemy.
 
+### Szczotki
+
+Alex Sommerfeld urodził się 17 kwietnia 1879 roku w Kaldau. Jeden opis dodaje „koło Człuchowa”, [129](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg) drugi „w Poznańskiem”, najpewniej przez pomyłkę. [128](https://www.stolpersteine-berlin.de/de/prenzlauer-allee/15/alex-sommerfeld) W Berlinie był handlarzem. Był Żydem, więc w czasie wojny kazano mu pracować przymusowo. Trafił do warsztatu dla niewidomych Ottona Weidta. Wciągał tam włosie do szczotek za 22 marki tygodniowo. Weidt zdobywał dla swoich robotników jedzenie i niektórych przez jakiś czas uchronił przed wywózką. [129](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg) 9 grudnia 1942 roku Sommerfelda i jego żonę Rosę wywieziono do Auschwitz i tam zamordowano. Sprzęty z mieszkania wyceniono na 103 marki. Pieniądze wzięło państwo. [128](https://www.stolpersteine-berlin.de/de/prenzlauer-allee/15/alex-sommerfeld)
+
+W Kołdowie urodziły się najpewniej też trzy osoby wywiezione w kwietniu 1942 roku do getta w Warszawie. Listy podają samo „Kaldau”. Isidora Weilego znamy z [kroniki Człuchowa](https://adamzorib.github.io/czluchow/#weile). Recha Leopold z domu Kirsch była wcześniej w obozie pracy leśnej w Treplinie. [130](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) Selma Schwarz z domu Vansburger mieszkała z mężem w Teltow pod Berlinem. Mąż urodził się w Człuchowie. [131](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) Późniejszych wiadomości o Rechy i Selmie nie znaleźliśmy.
+
 ### Obóz, którego nie ma na mapie
 
 20 lutego 1945 roku samolot sfotografował Człuchów. Niecały kilometr na północny zachód od miasta, przy szosie do Kaldau, widać baraki ustawione w półkole wokół placu apelowego. Badacze zdjęć lotniczych zauważyli, że obozu nie ma ani na planie miasta, ani na mapie z 1943 roku. Czyj był, nie piszą. [46](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146)
@@ -536,6 +542,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 VIII 1932** — Leśniczy strzela do robotników. [44](https://www.digitale-sammlungen.de/de/view/bsb00001170?page=1738)
 
+**9 XII 1942** — Z Berlina do Auschwitz wywieziono Alexa Sommerfelda, urodzonego w Kołdowie. [129](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg)
+
 **20 II 1945** — Zdjęcie lotnicze z nieznanym obozem. [46](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146)
 
 **26 albo 27 II 1945** — Armia radziecka zajmuje Człuchów. [65](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
@@ -620,6 +628,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Rosina Wollschläger i Gerhard Maser** — uczniowie, 1928 rok
 
 **Roepke i Spors** — leśniczy i robotnik, 1932 rok
+
+**Alex Sommerfeld** — urodzony w Kołdowie, robotnik przymusowy Ottona Weidta
+
+**Recha Leopold i Selma Schwarz** — urodzone w Kołdowie, wywiezione do getta w Warszawie
 
 **Józef Mikołajczyk** — sołtys od 1956 do 2003 roku
 
@@ -1101,6 +1113,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 127. [„Die Presse”, Toruń, nr 211, 8 IX 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4) · DE  
    Wiadomość z Człuchowa z 4 września: miasto chce przyłączyć część Kołdowa — Odczyt ze skanu · XII 2026
+
+128. [Kamienie pamięci w Berlinie, Alex Sommerfeld](https://www.stolpersteine-berlin.de/de/prenzlauer-allee/15/alex-sommerfeld) · DE  
+   za Muzeum Warsztatu dla Niewidomych Ottona Weidta; Alex i jego żona Rosa zamordowani w Auschwitz — Strona internetowa · XII 2026
+
+129. [Wikipedia, kamienie pamięci w Berlinie-Prenzlauer Berg](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg) · DE  
+   Alex Sommerfeld, ur. 1879 w Kołdowie, „Kaldau koło Człuchowa”, handlarz, robotnik w warsztacie Ottona Weidta — Strona internetowa · XII 2026
+
+130. [Lista wywiezionych do Warszawy, 3 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) · DE  
+   Isidor Weile i Recha Leopold, urodzeni w Kołdowie; lista odtworzona po latach — Odczyt ze skanu · XII 2026
+
+131. [Lista wywiezionych do Warszawy, 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) · DE  
+   Selma Schwarz z domu Vansburger, ur. 1890 w Kołdowie; lista odtworzona po latach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
