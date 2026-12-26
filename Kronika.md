@@ -346,6 +346,18 @@ Emil Wenk z 21. rezerwowego pułku piechoty był ranny na dwóch listach, w st
 
 W grudniu 1917 roku gazeta podała, że zmarł nadleśniczy Hutterot. Kierował nadleśnictwem Lindenberg, dziś Skórzewo, w lesie niedaleko Kołdowa. Był też majorem artylerii obrony krajowej i miał Krzyż Żelazny. Zmarł na ciężką chorobę, której nabawił się na wojnie. Miał 56 lat. Gazeta napisała, że znano go daleko poza powiatem. [154](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
 
+### Cztery puszki konserw
+
+W czerwcu 1918 roku gazeta opisała kradzież w Kołdowie. Sołtysowi Leistikowowi, byłemu kapitanowi, zginęły cztery puszki konserw. Szukał ich sierżant policji Krüger z psem, który nazywał się Puff. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1) W 1896 roku kasjerem leśnym był tu Leistikow, też dawny kapitan. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_038_257479/page/n6) To najpewniej ten sam człowiek.
+
+Ślad prowadził do rodziny Kolatzki. Krüger zrobił tam rewizję razem z żandarmem Pommeranzem z [Ględowa](https://adamzorib.github.io/gledowo/). Znaleźli tyle wojskowych rzeczy, że zapełniłyby cały wóz. Była to głównie tkanina do balonów. Według gazety te rzeczy były kradzione i warte kilka tysięcy marek. Pani Kolatzki powiedziała, że wszystko dostała od syna z frontu. Syn służył w oddziale balonowym. Rzeczy zajęto. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1) Czy znalazły się też konserwy i czy kogoś ukarano, gazeta nie napisała.
+
+![Pies Puff szuka konserw](assets/u_puff1918.webp)
+
+Wiadomość z Chojnic z 23 czerwca 1918 roku. Pies policji szuka czterech puszek z Kołdowa i trafia na skład wojskowych rzeczy. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1)
+
+Puff był psem policji w Chojnicach. W styczniu 1918 roku sam został skradziony. Gazeta uznała, że to smutne i śmieszne zarazem: pies łapie złodziei, a sam dał się ukraść. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_023_170308/page/n1) Musiał się szybko odnaleźć, bo 31 stycznia pojechał z Krügerem aż do Oliwy. Gazeta napisała, że jego sława chyba powoli rozchodzi się po całej prowincji. [157](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_029_170314/page/n1)
+
 ## 1918–1945 · Podania i strzały
 
 ### Część miasta
@@ -593,6 +605,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
 
 **XII 1917** — Gazeta podaje, że zmarł nadleśniczy Hutterot z Lindenbergu. [154](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
+
+**VI 1918** — Pies Puff szuka skradzionych konserw i trafia na skład wojskowych rzeczy. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1)
 
 **VII 1920** — Majster Schwanz może się odtąd nazywać Schwanitz. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8)
 
@@ -1272,6 +1286,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 154. [„Die Presse”, Toruń, nr 292, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) · DE  
    Wiadomość z Człuchowa z 12 grudnia: śmierć nadleśniczego Hutterota. — Odczyt ze skanu · XII 2026
+
+155. [„Die Presse”, Toruń, nr 147, czerwiec 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1) · DE  
+   Wiadomość z Chojnic z 23 czerwca: „Ein großes Diebeslager mit Militärsachen”. — Odczyt ze skanu · XII 2026
+
+156. [„Die Presse”, Toruń, nr 23, styczeń 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_023_170308/page/n1) · DE  
+   Wiadomość z Chojnic z 23 stycznia o kradzieży policyjnego psa. — Odczyt ze skanu · XII 2026
+
+157. [„Die Presse”, Toruń, nr 29, luty 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_029_170314/page/n1) · DE  
+   Wiadomość z Chojnic z 31 stycznia: Puff i sierżant Krüger jadą do Oliwy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
