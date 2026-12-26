@@ -246,6 +246,10 @@ W 1899 roku robotnik Joseph Nehring zeznawał w sądzie w Chojnicach. Umiał
 
 W lipcu 1899 roku gazeta napisała o gospodarzu spod Kołdowa, któremu wściekł się pies. Na polu pogryzł bydło swojego pana i młodego pasterza. Cztery krowy trzeba było zastrzelić, a psa zabito. Pasterza wysłano do „zakładu” w Berlinie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) Najpewniej na szczepienie przeciw wściekliźnie. Czy wyzdrowiał, nie wiemy. Wiadomość przyszła z sąsiedniego powiatu chojnickiego. W którym powiecie leży wieś, gazeta nie napisała. To najpewniej nasze Kołdowo, bo drugie Kaldau leżało daleko, pod Malborkiem. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
 
+### Synowie nauczyciela Gohra
+
+Dwaj synowie nauczyciela Gohra skończyli progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/), Gustav w 1896, a Reinhold w 1902 roku. Reinhold miał osiemnaście lat, a jego ojciec już nie żył. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [78](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) Wcześniej, w 1884 roku, uczył się tam Richard Meifert, urodzony w Kołdowie. Chciał pracować w urzędzie podatkowym. [79](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17)
+
 ### Dla emeryta albo oficera
 
 W marcu 1904 roku P. Plath z [Przechlewa](https://adamzorib.github.io/przechlewo/) dał ogłoszenie do gazety dla rolników. Sprzedawał „mój mały majątek Kaldau”, tuż przy mieście i dworcu. Miał 200 mórg bardzo dobrej, pszennej ziemi, 23 morgi łąk z torfem, dom z dziewięcioma pokojami i ładny ogród. Plath polecał go komuś, kto żyje z oszczędności, albo oficerowi, który odszedł z wojska. Na początek chciał od 12 do 15 tysięcy marek. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15) Kto kupił, nie wiemy.
@@ -267,10 +271,6 @@ Policja sprowadziła psa z Tucholi. Nazywał się Lux i pomógł już wyjaśni
 ![„Lux” na tropie](assets/u_lux1912.webp)
 
 Wiadomość o spiłowanych drzewach i psie z Tucholi. Kaldau to Kołdowo. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5)
-
-### Synowie nauczyciela Gohra
-
-Dwaj synowie nauczyciela Gohra skończyli progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/), Gustav w 1896, a Reinhold w 1902 roku. Reinhold miał osiemnaście lat, a jego ojciec już nie żył. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [78](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) Wcześniej, w 1884 roku, uczył się tam Richard Meifert, urodzony w Kołdowie. Chciał pracować w urzędzie podatkowym. [79](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17)
 
 ### Halo, numer 1
 
