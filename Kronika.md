@@ -268,16 +268,6 @@ Policja sprowadziła psa z Tucholi. Nazywał się Lux i pomógł już wyjaśni
 
 Wiadomość o spiłowanych drzewach i psie z Tucholi. Kaldau to Kołdowo. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5)
 
-### Czterysta metrów od celu
-
-7 czerwca 1913 roku w Berlinie wystartowało dwanaście balonów. Wiał mocny wiatr. Każdy pilot sam wybierał cel, musiał być dalej niż 250 kilometrów. Balon „Atlas” uderzył w komin gazowni i zawisł na nim. Załogę zdjęła straż, powłoka spłonęła. [39](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up)
-
-O zmierzchu ruszył balon „Chemnitz” z lekarzem wojskowym, doktorem Koschelem. Za cel obrał Kaldau, 297 kilometrów od Berlina. Wylądował 400 metrów od celu i wygrał. Drugi pilot też wybrał Kaldau. Chybił o ponad osiem kilometrów i był trzeci. [39](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up) Dlaczego obaj wybrali akurat tę wieś, nie wiemy.
-
-![Wyścig balonów](assets/balon1913.webp)
-
-Sprawozdanie w wiedeńskim piśmie lotniczym. Na liście wyników pierwsza jest „Chemnitz”. [39](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up)
-
 ### Synowie nauczyciela Gohra
 
 Dwaj synowie nauczyciela Gohra skończyli progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/), Gustav w 1896, a Reinhold w 1902 roku. Reinhold miał osiemnaście lat, a jego ojciec już nie żył. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [78](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) Wcześniej, w 1884 roku, uczył się tam Richard Meifert, urodzony w Kołdowie. Chciał pracować w urzędzie podatkowym. [79](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17)
@@ -291,6 +281,16 @@ W książce telefonicznej z 1914 roku numer 1 w Człuchowie ma browar R. Ley
 ![Numer 1: browar](assets/telefony1914.webp)
 
 Dwa fragmenty tej samej szpalty książki telefonicznej. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up)
+
+### Czterysta metrów od celu
+
+7 czerwca 1913 roku w Berlinie wystartowało dwanaście balonów. Wiał mocny wiatr. Każdy pilot sam wybierał cel, musiał być dalej niż 250 kilometrów. Balon „Atlas” uderzył w komin gazowni i zawisł na nim. Załogę zdjęła straż, powłoka spłonęła. [39](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up)
+
+O zmierzchu ruszył balon „Chemnitz” z lekarzem wojskowym, doktorem Koschelem. Za cel obrał Kaldau, 297 kilometrów od Berlina. Wylądował 400 metrów od celu i wygrał. Drugi pilot też wybrał Kaldau. Chybił o ponad osiem kilometrów i był trzeci. [39](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up) Dlaczego obaj wybrali akurat tę wieś, nie wiemy.
+
+![Wyścig balonów](assets/balon1913.webp)
+
+Sprawozdanie w wiedeńskim piśmie lotniczym. Na liście wyników pierwsza jest „Chemnitz”. [39](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up)
 
 ### Listy strat
 
