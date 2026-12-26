@@ -168,6 +168,16 @@ Notatka w piśmie dla lekarzy. [28](https://www.digitale-sammlungen.de/de/view/
 
 Jesienią 1893 roku wybierano elektorów. Wszyscy katolicy z Kołdowa wstrzymali się od głosu. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_258_246333)
 
+### Jeleń i dwa dziki
+
+W 1876 roku pobliski majątek Mauersin miał głosować razem z Kołdowem. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) W tamtejszym lesie pracował leśniczy Stenger. W lipcu 1892 roku gazeta z Grudziądza napisała o jego rzadkim szczęściu. W piątek ustrzelił jelenia z pięknym porożem, a nazajutrz dwa dziki. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
+
+Dziki trafiały się tu wtedy niezwykle rzadko. Jeleni przez lata też prawie nie było. Dopiero od dwóch lat widywano je często. Do nadleśnictwa Lindenberg, dzisiejszego Skórzewa, przyszło w 1891 roku sześć, a w następnym jeszcze kilka. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
+
+![„Ein seltenes Jagdglück”](assets/u_jelenie1892.webp)
+
+Po polsku: rzadkie szczęście na polowaniu. Wiadomość o leśniczym Stengerze, lipiec 1892 roku. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
+
 ### Nieproszeni goście
 
 18 października 1893 roku stolarz S. z zagrody pod Kołdowem pojechał z żoną na targ. Dwaj wędrowni czeladnicy wyłamali okno, weszli do domu i ze smakiem zjedli to, co tam było. Działo się to przed południem. Żandarm złapał ich w pobliskiej wsi. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2)
@@ -356,6 +366,10 @@ W trzeciej opowieści chłop z [Rzeczenicy](https://adamzorib.github.io/rzeczen
 
 Opowieści uczniów z Kaldau w kalendarzu powiatowym. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
 
+### W pasie granicznym
+
+Wzdłuż granicy z Polską ciągnął się pas, w którym obowiązywały osobne przepisy celne. W lipcu 1930 roku urzędowa gazeta opisała na nowo jego skraj. Biegł szosą przez Lisewo i Kaldau do Człuchowa. Przy nazwie Kaldau dopisano: „włącznie”. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) Cała wieś leżała więc w pasie.
+
 ### Strzały po gospodzie
 
 W sierpniu 1932 roku, w czasie walk między partiami, siedemdziesięcioletni leśniczy Roepke strzelił do czterech robotników. Jeden, Spors, zginął, dwaj byli ranni. Według gazety z Coburga grozili mu w gospodzie i próbowali go napaść w drodze do domu. Byli bliscy komunistom, a leśniczy nazistom. [44](https://www.digitale-sammlungen.de/de/view/bsb00001170?page=1738) To relacja tylko jednej strony. Jak skończyło się śledztwo, nie wiemy.
@@ -488,6 +502,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1890** — Ktoś otwiera grób na cmentarzu. [28](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
 
+**VII 1892** — Leśniczy Stenger strzela jelenia i dwa dziki. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
+
 **18 X 1893** — Dwaj czeladnicy włamują się i zjadają jedzenie stolarza. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2)
 
 **15 XI 1893** — Kasjer leśny Egidy świętuje pięćdziesiąt lat służby. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_276_246358/page/n4)
@@ -539,6 +555,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1927** — Sekretarz leśny strzela do kłusownika. [75](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
 
 **1928** — Podania zapisane od dzieci. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
+
+**VII 1930** — Kołdowo w pasie granicznym. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
 
 **9 VIII 1932** — Leśniczy strzela do robotników. [44](https://www.digitale-sammlungen.de/de/view/bsb00001170?page=1738)
 
@@ -1125,6 +1143,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [Lista wywiezionych do Warszawy, 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) · DE  
    Selma Schwarz z domu Vansburger, ur. 1890 w Kołdowie; lista odtworzona po latach — Odczyt ze skanu · XII 2026
+
+132. [„Der Gesellige”, Grudziądz, nr 174, VII 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1) · DE  
+   Wiadomość z Człuchowa: leśniczy Stenger, jeleń i dwa dziki. — Odczyt ze skanu · XII 2026
+
+133. [Gladbacher Volkszeitung, 5 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) · DE  
+   S. 1: skarga na okręgi wyborcze w powiecie. Gazeta katolicka. — Odczyt ze skanu · XII 2026
+
+134. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
+   S. 1: przebieg linii zamykającej celny pas graniczny. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
