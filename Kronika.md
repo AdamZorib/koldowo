@@ -154,6 +154,22 @@ Jesienią 1893 roku wybierano elektorów. Wszyscy katolicy z Kołdowa wstrzyma
 
 18 października 1893 roku stolarz S. z zagrody pod Kołdowem pojechał z żoną na targ. Dwaj wędrowni czeladnicy wyłamali okno, weszli do domu i ze smakiem zjedli to, co tam było. Działo się to przed południem. Żandarm złapał ich w pobliskiej wsi. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2)
 
+### Kasa od lasu
+
+W Kołdowie działała królewska kasa leśna. W takiej kasie płaciło się na przykład za drewno z państwowego lasu. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_016_263986/page/n5) Kasjerem był tu Egidy. W środę 15 listopada 1893 roku świętował pięćdziesiąt lat służby i dostał wiele cennych prezentów. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_276_246358/page/n4) Wiosną następnego roku odszedł na emeryturę. Nadleśniczy z Lindenbergu wręczył mu order. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4)
+
+Najpóźniej na początku 1896 roku kasjerem był już Leistikow, dawny kapitan. Szukał wychowawczyni dla dwóch dziewczynek i dwóch sześcioletnich chłopców. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_038_257479/page/n6) To najpewniej mąż kapitanowej, która dwa lata wcześniej szukała takiej samej pomocy. [29](https://www.digitale-sammlungen.de/de/view/bsb11464132?page=598)
+
+![„Leistikow, Hauptmann a. D. und Forstrendant”](assets/u_leistikow1896.webp)
+
+Po polsku: Leistikow, były kapitan i kasjer leśny. Ogłoszenie o wychowawczyni. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_038_257479/page/n6)
+
+W powiecie były wtedy dwie takie kasy, w Kołdowie i w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Od 1 października 1898 roku trzecia miała działać w [Przechlewie](https://adamzorib.github.io/przechlewo/). Kasę z Rzeczenicy chciano później przenieść do [Czarnego](https://adamzorib.github.io/czarne/miasto/). [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
+
+![„Drei Forstkassen”](assets/u_kasylesne1898.webp)
+
+Po polsku: trzy kasy leśne. Kaldau to dawna nazwa Kołdowa. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
+
 ### Pantofle na drodze
 
 W czerwcu 1894 roku kilku chałupników znad jeziora chciało zabronić gospodarzowi Warnkemu drogi, która biegła wzdłuż brzegu. W niedzielę wieczorem mężczyźni, kobiety i dzieci czekali na jego bydło. Zagrodzili drogę, bili zwierzęta pałkami i grozili, że powalą każdego. Tak było „każdego ranka, południa i wieczora”. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
@@ -380,6 +396,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **18 X 1893** — Dwaj czeladnicy włamują się i zjadają jedzenie stolarza. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2)
 
+**15 XI 1893** — Kasjer leśny Egidy świętuje pięćdziesiąt lat służby. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_276_246358/page/n4)
+
 **VI 1894** — Wojna o drogę nad jeziorem. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
 
 **VIII 1895** — Klatte wygrywa konkurs gospodarstw. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
@@ -387,6 +405,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1896** — Zatrzymano Weilandtów tuż przed wyjazdem do Ameryki. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up)
 
 **lato 1896** — Parawany Agnes Markert na wystawie w Grudziądzu. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4)
+
+**1 X 1898** — Zapowiedziana zmiana: trzy kasy leśne w powiecie zamiast dwóch. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
 
 **13 X 1898** — Listonosz gasi ubranie na dziecku. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_243_259304)
 
@@ -458,6 +478,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Jan Fryderyk Preuss** — kupił resztę folwarku około 1830 roku
 
 **Wagner** — nauczyciel przeniesiony ze Sztumu, 1884 rok
+
+**Egidy i Leistikow** — kasjerzy królewskiej kasy leśnej, 1893 i 1896 rok
 
 **Eduard Gohr, Peter Arndt, Edwin Weidemann** — nauczyciele, 1887 rok
 
@@ -852,6 +874,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [„Die Presse”, Toruń, nr 240, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5) · DE  
    Wiadomość z Człuchowa z 10 października: ścięte drzewa owocowe i pies policyjny — Odczyt ze skanu · XII 2026
+
+91. [„Der Gesellige”, Grudziądz, nr 276, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_276_246358/page/n4) · DE  
+   Wiadomość o jubileuszu 50 lat służby kasjera leśnego Egidy’ego w Kołdowie — Odczyt ze skanu · XII 2026
+
+92. [„Der Gesellige”, Grudziądz, nr 92, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 17 kwietnia: Egidy odchodzi na emeryturę i dostaje order — Odczyt ze skanu · XII 2026
+
+93. [„Der Gesellige”, Grudziądz, nr 38, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_038_257479/page/n6) · DE  
+   Ogłoszenie: Leistikow, kapitan w stanie spoczynku i kasjer leśny w „Kaldau bei Schlochau”, szuka wychowawczyni — Odczyt ze skanu · XII 2026
+
+94. [„Der Gesellige”, Grudziądz, nr 16, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_016_263986/page/n5) · DE  
+   Ogłoszenie nadleśnictwa Pflastermühl: za drewno płaci się w kasie leśnej w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+95. [„Der Gesellige”, Grudziądz, nr 224, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4) · DE  
+   Wiadomość z Człuchowa z 21 września: od 1 października trzy kasy leśne zamiast dwóch — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
