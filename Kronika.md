@@ -304,7 +304,11 @@ Emil Wenk z 21. rezerwowego pułku piechoty był ranny na dwóch listach, w st
 
 ### Część miasta
 
-W 1892 roku mówiono już o przyłączeniu Kaldau do Człuchowa. Sejmik powiatowy miał się tym zająć 1 października. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) Gazeta opisała potem jego uchwały, ale o Kaldau nie wspomniała. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Wieś weszła do miasta dopiero po pierwszej wojnie światowej. [46](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) Niemiecka Wikipedia podaje rok 1923. [109](https://de.wikipedia.org/wiki/Kreis_Schlochau) W kalendarzu na 1927 rok urząd stanu cywilnego nazywa się już „Schlochau mit Kaldau”. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) Wieś zachowała szkołę. W 1927 roku uczyło się w niej 124 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
+W 1892 roku mówiono już o przyłączeniu Kaldau do Człuchowa. Sejmik powiatowy miał się tym zająć 1 października. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) Gazeta opisała potem jego uchwały, ale o Kaldau nie wspomniała. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) We wrześniu 1901 roku miasto wróciło do sprawy. Nie chciało całej wsi, tylko tej części, która stykała się z miastem. Stały tam starostwo, poczta, kasa leśna, browar i kilka willi. Mieszkali w nich sędziowie i urzędnicy, którzy płacili dobre podatki. Wieś chciała za nich odszkodowania. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4) Wieś weszła do miasta dopiero po pierwszej wojnie światowej. [46](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) Niemiecka Wikipedia podaje rok 1923. [109](https://de.wikipedia.org/wiki/Kreis_Schlochau) W kalendarzu na 1927 rok urząd stanu cywilnego nazywa się już „Schlochau mit Kaldau”. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) Wieś zachowała szkołę. W 1927 roku uczyło się w niej 124 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
+
+![Co stało w tej części wsi](assets/u_kaldau1901.webp)
+
+Wiadomość z Człuchowa z 4 września 1901 roku. Wymienia starostwo, pocztę, kasę leśną, browar i wille. Złożona z dwóch szpalt gazety. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4)
 
 30 września 1921 roku mieszkańcy uchwalili statut spółdzielni, która miała sprowadzać do Kaldau prąd i rozdzielać go między członków. W zarządzie byli Gustav Dennin, Robert Rosenkranz i Paul Schlaak. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31) We wrześniu 1925 roku berlińska gazeta pisała już o „dzielnicy Kaldau”. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
 
@@ -501,6 +505,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1899** — Doba aresztu dla świadka Nehringa. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77462971/page/n1/mode/1up)
 
 **VII 1899** — Wściekły pies gryzie bydło i pasterza, najpewniej koło naszego Kołdowa. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1)
+
+**IX 1901** — Miasto znowu chce przyłączyć część wsi. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4)
 
 **23 III 1904** — Ogłoszenie: „mój mały majątek Kaldau” na sprzedaż. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15)
 
@@ -1092,6 +1098,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003, nr 37 (254)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
    S. 6: konkurs na wieniec na dożynkach gminy Człuchów, „stół obfitości” z Kołdowa. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [„Die Presse”, Toruń, nr 211, 8 IX 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4) · DE  
+   Wiadomość z Człuchowa z 4 września: miasto chce przyłączyć część Kołdowa — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
