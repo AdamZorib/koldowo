@@ -170,13 +170,19 @@ Jesienią 1893 roku wybierano elektorów. Wszyscy katolicy z Kołdowa wstrzyma
 
 ### Jeleń i dwa dziki
 
-W 1876 roku pobliski majątek Mauersin miał głosować razem z Kołdowem. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) W tamtejszym lesie pracował leśniczy Stenger. W lipcu 1892 roku gazeta z Grudziądza napisała o jego rzadkim szczęściu. W piątek ustrzelił jelenia z pięknym porożem, a nazajutrz dwa dziki. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
+W 1876 roku pobliski majątek Mauersin, dziś Murzynowo, miał głosować razem z Kołdowem. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) W tamtejszym lesie pracował leśniczy Stenger. W lipcu 1892 roku gazeta z Grudziądza napisała o jego rzadkim szczęściu. W piątek ustrzelił jelenia z pięknym porożem, a nazajutrz dwa dziki. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
 
 Dziki trafiały się tu wtedy niezwykle rzadko. Jeleni przez lata też prawie nie było. Dopiero od dwóch lat widywano je często. Do nadleśnictwa Lindenberg, dzisiejszego Skórzewa, przyszło w 1891 roku sześć, a w następnym jeszcze kilka. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
 
 ![„Ein seltenes Jagdglück”](assets/u_jelenie1892.webp)
 
 Po polsku: rzadkie szczęście na polowaniu. Wiadomość o leśniczym Stengerze, lipiec 1892 roku. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
+
+Jesienią 1892 roku w nadleśnictwie Lindenberg polowano z nagonką, czyli z ludźmi, którzy hałasem wypłaszali zwierzynę. Wyniki były średnie. Najlepiej poszło 30 listopada w lesie Mauersin. Szesnastu strzelców ustrzeliło tam 45 zajęcy i jednego lisa. Królem polowań, czyli najlepszym strzelcem, został właściciel majątku von Herzberg z Klausfelde, dziś Jaromierza. Miał osiem zajęcy i lisa. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_286_246046/page/n5)
+
+![45 zajęcy i lis](assets/u_mauersin1892.webp)
+
+Wiadomość z powiatu człuchowskiego o jesiennych polowaniach, 4 grudnia 1892 roku. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_286_246046/page/n5)
 
 ### Nieproszeni goście
 
@@ -262,7 +268,21 @@ Dwaj synowie nauczyciela Gohra skończyli progimnazjum w [Debrznie](https://adam
 
 ### Dla emeryta albo oficera
 
+4 listopada 1902 roku pani Markert sprzedała majątek w Kołdowie, tuż pod Człuchowem. Kupił go Schneider, za 153 000 marek. [144](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4) Czy to ten sam majątek, o którym niżej, nie wiemy.
+
 W marcu 1904 roku P. Plath z [Przechlewa](https://adamzorib.github.io/przechlewo/) dał ogłoszenie do gazety dla rolników. Sprzedawał „mój mały majątek Kaldau”, tuż przy mieście i dworcu. Miał 200 mórg bardzo dobrej, pszennej ziemi, 23 morgi łąk z torfem, dom z dziewięcioma pokojami i ładny ogród. Plath polecał go komuś, kto żyje z oszczędności, albo oficerowi, który odszedł z wojska. Na początek chciał od 12 do 15 tysięcy marek. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15) Kto kupił, nie wiemy.
+
+### Zakład Blumenthala
+
+7 listopada 1905 roku sąd w Człuchowie wpisał do księgi firmę „Kaldauer Thonwerke, Helmuth Blumenthal”. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRTEJCDPONEC5SWLLLNCKMPQP4V6VTRV?issuepage=30) „Thonwerke” to zakład, który robi rzeczy z gliny. Najpewniej była to cegielnia. Gdzie stała i co dokładnie wyrabiała, nie wiemy. Mogła działać już wcześniej, bo wpis do księgi to nie zawsze początek pracy. Tydzień po Blumenthalu do księgi trafiła jeszcze jedna firma z Kołdowa. Cieśla Hermann Knop budował domy. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NY5RO6SP2ZP25FC3RD2FPGT2FQNTA4IB?issuepage=38)
+
+![„Kaldauer Thonwerke”](assets/u_tonryc1905.webp)
+
+Sąd wpisuje do księgi zakład Helmutha Blumenthala, 7 listopada 1905 roku. Kaldau to Kołdowo. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRTEJCDPONEC5SWLLLNCKMPQP4V6VTRV?issuepage=30)
+
+Helmuth Blumenthal był kupcem w [Człuchowie](https://adamzorib.github.io/czluchow/). W listopadzie 1907 roku sąd wpisał go też jako wspólnika [tartaku Johannamühle](https://adamzorib.github.io/czarne/miasto/#johannamuhle) w Czarnem. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HMPG4SZRPJB2AGGOJJVCZMTPTQGJOEV3?issuepage=27) W Człuchowie miał jeszcze drugą firmę. Zniknęła z księgi w sierpniu 1911 roku. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3FSY27VSDQMHCWIAY6IOH3YWYMWZECPG?issuepage=16) W 1922 roku mieszkał już w Berlinie. Zakładał wtedy z innymi kupcami [spółkę, która chciała wydobywać węgiel](https://adamzorib.github.io/czluchow/#wegiel1922). [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UDCYQOI77IBUHMFPGBJRF4HIBDJCXABF?issuepage=19)
+
+W sierpniu 1931 roku firmę z Kołdowa zapisano na jego żonę, Evę z domu Neumann, z Berlina. Helmuth nadal mógł podpisywać za nią dokumenty. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CMO5TEYQD23IFRVW5BNUY32Y4G722ACY?issuepage=21) 31 grudnia 1937 roku firmę wykreślono. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) Dlaczego, sąd nie podał. Kiedy zakład naprawdę przestał pracować, nie wiemy.
 
 ### Cegły z piasku
 
@@ -286,7 +306,7 @@ Wiadomość o spiłowanych drzewach i psie z Tucholi. Kaldau to Kołdowo. [90
 
 W 1898 roku można już było zadzwonić z Kołdowa do ponad trzydziestu miejscowości. Trzy minuty kosztowały 25 fenigów, jeśli było do nich najwyżej 50 kilometrów. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
-W książce telefonicznej z 1914 roku numer 1 w Człuchowie ma browar R. Leya w Kaldau. Dopiero numer 2 ma landratura, czyli urząd powiatowy, również „Kaldau”. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up) Miasto i wieś były już wtedy zrośnięte.
+W książce telefonicznej z 1914 roku numer 1 w Człuchowie ma browar R. Leya w Kaldau. Dopiero numer 2 ma landratura, czyli urząd powiatowy, również „Kaldau”. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up) Browar był w księdze sądu od marca 1892 roku. Należał wtedy do Rudolpha Leya. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3KAYW563S52XYRZBZR2FYZTA3KCLUQ7Z?issuepage=18) Miasto i wieś były już wtedy zrośnięte.
 
 ![Numer 1: browar](assets/telefony1914.webp)
 
@@ -502,7 +522,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1890** — Ktoś otwiera grób na cmentarzu. [28](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
 
+**22 III 1892** — Browar Rudolpha Leya wpisany do księgi sądu. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3KAYW563S52XYRZBZR2FYZTA3KCLUQ7Z?issuepage=18)
+
 **VII 1892** — Leśniczy Stenger strzela jelenia i dwa dziki. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
+
+**30 XI 1892** — Polowanie w lesie Mauersin: 45 zajęcy i lis. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_286_246046/page/n5)
 
 **18 X 1893** — Dwaj czeladnicy włamują się i zjadają jedzenie stolarza. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2)
 
@@ -530,7 +554,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1901** — Miasto znowu chce przyłączyć część wsi. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4)
 
+**4 XI 1902** — Pani Markert sprzedaje majątek za 153 000 marek. [144](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4)
+
 **23 III 1904** — Ogłoszenie: „mój mały majątek Kaldau” na sprzedaż. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15)
+
+**7 XI 1905** — Sąd wpisuje firmę „Kaldauer Thonwerke” Helmutha Blumenthala. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRTEJCDPONEC5SWLLLNCKMPQP4V6VTRV?issuepage=30)
 
 **1 X 1906** — Zaczyna działać spółka braci Bergemannów, fabryka cegły z piasku i wapna. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LMKP7F5YXF6K3BL4ZJKF6EYEK5HIZQBC?issuepage=25)
 
@@ -559,6 +587,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1930** — Kołdowo w pasie granicznym. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
 
 **9 VIII 1932** — Leśniczy strzela do robotników. [44](https://www.digitale-sammlungen.de/de/view/bsb00001170?page=1738)
+
+**31 XII 1937** — Firma „Kaldauer Tonwerke” wykreślona. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17)
 
 **9 XII 1942** — Z Berlina do Auschwitz wywieziono Alexa Sommerfelda, urodzonego w Kołdowie. [129](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg)
 
@@ -632,6 +662,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Böcker** — żandarm z Człuchowa
 
 **Weilandtowie** — małżeństwo chałupników, 1896 rok
+
+**Helmuth i Eva Blumenthalowie** — właściciele firmy „Kaldauer Tonwerke”, 1905–1937
 
 **Joseph Nehring** — robotnik, świadek w sądzie w 1899 roku
 
@@ -1152,6 +1184,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
    S. 1: przebieg linii zamykającej celny pas graniczny. — Odczyt ze skanu · XII 2026
+
+135. [Deutscher Reichsanzeiger, 20 XI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRTEJCDPONEC5SWLLLNCKMPQP4V6VTRV?issuepage=30) · DE  
+   S. 30: wpis firmy „Kaldauer Thonwerke, Helmuth Blumenthal” z 7 listopada. — Odczyt ze skanu · XII 2026
+
+136. [Deutscher Reichsanzeiger, 18 VIII 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UDCYQOI77IBUHMFPGBJRF4HIBDJCXABF?issuepage=19) · DE  
+   S. 19: wpis spółki „Norddeutsche Bergbau-Aktiengesellschaft” w sądzie w Polanowie, cel, kapitał, założyciele, zarząd i rada. — Odczyt ze skanu · XII 2026
+
+137. [Deutscher Reichsanzeiger, 26 III 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3KAYW563S52XYRZBZR2FYZTA3KCLUQ7Z?issuepage=18) · DE  
+   S. 18: wpis browaru Rudolpha Leya w Kołdowie z 22 marca. — Odczyt ze skanu · XII 2026
+
+138. [Deutscher Reichsanzeiger, 1 XII 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NY5RO6SP2ZP25FC3RD2FPGT2FQNTA4IB?issuepage=38) · DE  
+   S. 38: wpis firmy budowlanej Hermanna Knopa z Kołdowa z 14 listopada. — Odczyt ze skanu · XII 2026
+
+139. [Deutscher Reichsanzeiger, 11 XI 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HMPG4SZRPJB2AGGOJJVCZMTPTQGJOEV3?issuepage=27) · DE  
+   S. 27: wpis spółki „Johannamühle Blumenthal & Co.” z 2 listopada, wspólnicy. — Odczyt ze skanu · XII 2026
+
+140. [Deutscher Reichsanzeiger, 6 IX 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3FSY27VSDQMHCWIAY6IOH3YWYMWZECPG?issuepage=16) · DE  
+   S. 16: druga firma Blumenthala, w Człuchowie, wygasła 25 sierpnia. — Odczyt ze skanu · XII 2026
+
+141. [Deutscher Reichsanzeiger, 26 VIII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CMO5TEYQD23IFRVW5BNUY32Y4G722ACY?issuepage=21) · DE  
+   S. 21: firma z Kołdowa przechodzi na Evę Blumenthal z Berlina, wpis z 14 sierpnia. — Odczyt ze skanu · XII 2026
+
+142. [Deutscher Reichsanzeiger, 16 II 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) · DE  
+   S. 17: firma wykreślona 31 XII 1937. — Odczyt ze skanu · XII 2026
+
+143. [„Der Gesellige”, Grudziądz, nr 286, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_286_246046/page/n5) · DE  
+   Wiadomość z powiatu człuchowskiego z 4 grudnia: polowania w nadleśnictwie Lindenberg. — Odczyt ze skanu · XII 2026
+
+144. [„Die Presse”, Toruń, nr 264, 9 XI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4) · DE  
+   Wiadomość z Człuchowa z 5 listopada: majątek pani Markert kupił Schneider — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
