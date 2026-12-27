@@ -94,9 +94,9 @@ Pułk rozesłał opis zbiega. Miał 23 lata, jasne włosy, niebieskie oczy, spic
 
 Nie zgadzało się nawet, skąd pochodził. Sam podawał Schönebeck w powiecie Saatzig. Na liście poborowych stało Schönau w powiecie człuchowskim. [73](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) Czy go złapano, nie wiemy.
 
-### Zaraza w 1848 roku
+### Cholera w 1848 roku
 
-Jesienią 1848 roku przyszła zaraza, najpewniej cholera. W Człuchowie zachorowało 59 osób i 29 zmarło. W Kaldau zachorowało pięć, zmarła jedna. [18](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
+Jesienią 1848 roku przyszła cholera. Do 10 listopada zachorowało w Człuchowie 59 osób i 29 zmarło. Od 25 października chorowano też w Kaldau. Zachorowało pięć osób, cztery wyzdrowiały, jedna zmarła. [18](https://archive.org/details/pbc.gda.pl.Nr_046_74993) W Człuchowie umierano dalej. Późniejszy wykaz podaje [Kronika Człuchowa](https://adamzorib.github.io/czluchow/#jarmark1866): 76 chorych i 39 zmarłych.
 
 ### Złote gody leśniczego
 
@@ -544,7 +544,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1846** — 37 domów i 305 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=520)
 
-**X 1848** — Zaraza, w Kaldau pięć osób chorych. [18](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
+**X 1848** — Cholera, w Kaldau pięć osób chorych. [18](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
 
 **1867** — Cała gmina ma już 1115 mieszkańców. [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
