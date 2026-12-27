@@ -114,6 +114,8 @@ Wiadomość o Gottliebie Borku i jego żonie w berlińskiej gazecie, 19 lipca
 
 Jesienią 1875 roku w okręgu Kołdowo elektorem został sam landrat von Tepper-Laski. Elektorzy, czyli ludzie, którzy głosowali na posła w imieniu innych, mieli wybrać dwóch nowych posłów do pruskiego sejmu. Zebrali się w Chojnicach 4 listopada o jedenastej rano i siedzieli do ósmej wieczorem. Do głosowania na posłów w ogóle nie doszło. Cały dzień sprawdzano, kto jest ważnie wybrany. Wybór landrata unieważniono. [81](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) Dlaczego, sprawozdanie nie mówi.
 
+Nazajutrz gazeta w Gdańsku dostała z Chojnic telegram. Napisano w nim, że zebranie rozwiązano, bo sfałszowano wybory, a prokurator od razu aresztował jednego „ultramontanina”. Tak przeciwnicy nazywali zwolenników katolickiej partii Centrum. Gazeta też była jej przeciwna. [160](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659831/page/n2) Nazwiska nie podała. Komisja pruskiego sejmu uznała potem, że zebranie zamknięto [bezprawnie](https://adamzorib.github.io/czluchow/#rentmistrz1873). [81](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38)
+
 Landrat złożył potem mandat elektora. 19 listopada w Kołdowie wybrano na jego miejsce Müllera, urzędnika od map i podatku gruntowego. [81](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) [Skąd wzięły się te wybory](https://adamzorib.github.io/czluchow/#rentmistrz1873), opowiada kronika Człuchowa.
 
 Jesienią 1893 roku znowu wybierano elektorów. Wszyscy katolicy z Kołdowa wstrzymali się od głosu. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_258_246333)
@@ -376,7 +378,7 @@ Wiadomość z Człuchowa z 4 września 1901 roku. Wymienia starostwo, pocztę
 
 ### Nowe nazwisko
 
-Czterej mężczyźni z okolicy nazywali się Schwanz. Po niemiecku to ogon, ale słowo ma też wulgarne znaczenie. Od 19 lipca 1920 roku wolno im było nazywać się Schwanitz. Byli to majster budowlany Julius Eduard z Kaldau, szewc i krawiec z Człuchowa oraz przedsiębiorca budowlany z Ględowa. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8) Dlaczego chcieli zmiany, urząd nie podał. W 1922 roku Julius Schwanitz założył firmę budowlaną ze wspólnikiem z [Dębnicy](https://adamzorib.github.io/debnica/#kasa1921). [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38)
+Czterej mężczyźni z okolicy nazywali się Schwanz. Po niemiecku to ogon, ale słowo ma też wulgarne znaczenie. Od 19 lipca 1920 roku wolno im było nazywać się Schwanitz. Byli to majster budowlany Julius Eduard z Kaldau, szewc Karl Wilhelm i krawiec Heinrich Johann z Człuchowa oraz przedsiębiorca budowlany Johann Hermann z Ględowa. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8) Dlaczego chcieli zmiany, urząd nie podał. W 1922 roku Julius Schwanitz założył firmę budowlaną ze wspólnikiem z [Dębnicy](https://adamzorib.github.io/debnica/#kasa1921). [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38)
 
 Dwa dni przed Schwanitzami nowe nazwisko dostał też porucznik marynarki Schultz z Kilonii. Urodził się w Kaldau 13 stycznia 1896 roku. Odtąd nazywał się Schultz-Kalau. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FNBATQH4TUBSD7QKMGBASZIQSSJOAWYP?issuepage=8) Brzmi to prawie jak nazwa jego wsi. Czy o to chodziło, nie wiemy.
 
@@ -1309,6 +1311,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 159. [Program ochrony środowiska dla Gminy Człuchów na lata 2020–2023](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf) · PL  
    Tabela 36 na s. 82: dąb szypułkowy w Skórzewie, leśnictwo Lipie, obwód 480 cm, wysokość 20 m, pomnik przyrody od 29 XI 1980. — Odczyt ze skanu · XII 2026
+
+160. [„Danziger Zeitung”, nr 9416, 5 XI 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659831/page/n2) · DE  
+   Prywatny telegram z Chojnic z 5 listopada: zebranie elektorów rozwiązane, jeden człowiek aresztowany. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
