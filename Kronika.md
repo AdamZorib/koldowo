@@ -92,7 +92,7 @@ Urząd ogłosił nową licytację dwa razy, w grudniu 1838 i w styczniu 1839�
 
 Pułk rozesłał opis zbiega. Miał 23 lata, jasne włosy, niebieskie oczy, spiczasty podbródek i duży, zakrzywiony nos. Mówił po niemiecku i trochę seplenił. Uciekł w starej wojskowej kurtce, w spodniach do jazdy obszytych skórą i w długich butach z ostrogami. [73](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
 
-Nie zgadzało się nawet, skąd pochodził. Sam podawał Schönebeck w powiecie Saatzig. Na liście poborowych stało Schönau w powiecie człuchowskim. [73](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) Czy go złapano, nie wiemy.
+Nie zgadzało się nawet, skąd pochodził. Sam podawał Schönebeck w powiecie Saatzig. Na liście poborowych stało Schönau w powiecie człuchowskim, czyli [Drzonowo](https://adamzorib.github.io/drzonowo/#ulan). [73](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) Czy go złapano, nie wiemy.
 
 ### Cholera w 1848 roku
 
@@ -144,7 +144,7 @@ W 1887 roku do szkoły chodziło 275 dzieci, ewangelickich i katolickich raze
 
 W 1886 roku powiat założył w Kołdowie szkółkę drzew. Jesienią zaczęto z niej sprzedawać drzewa owocowe. W styczniu 1887 roku rosło tam 126 tysięcy młodych drzewek. Liczono, że jedno będzie kosztować powiat najwyżej dziesięć fenigów. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_008_152460/page/n2) Gdzie dokładnie była szkółka i jak długo działała, nie wiemy.
 
-11 czerwca 1889 roku burza połamała w Kołdowie wiele drzew owocowych i mocno uszkodziła dachy. [27](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690741)
+11 czerwca 1889 roku burza połamała w Kołdowie wiele drzew owocowych i mocno uszkodziła dachy. [27](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690741) Tego samego dnia grad zniszczył pola [Koczały i Łękini](https://adamzorib.github.io/koczala/#grad1889). Czy to była ta sama burza, nie wiemy.
 
 ### Łąki pod wodą
 
