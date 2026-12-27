@@ -168,6 +168,10 @@ We wrześniu 1890 roku ktoś otworzył grób na cmentarzu ewangelickim i okale
 
 Notatka w piśmie dla lekarzy. [28](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
 
+### Na saksy
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Kołdowa jeździły 52 osoby na 1248 mieszkańców. [158](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ### Pod fałszywym nazwiskiem
 
 Latem 1892 roku zniknął syn gospodarza Kannenberga z Kaldau. Szukano go kilka tygodni. W lipcu gazeta podała, że się odnalazł. Najął się do pracy u gospodarza na wybudowaniu, czyli w zagrodzie za wsią, w [Chrząstowie](https://adamzorib.github.io/chrzastowo/). Podał tam fałszywe nazwisko. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) Dlaczego odszedł z domu, gazeta nie napisała.
@@ -518,6 +522,8 @@ W 2009 roku w Kołdowie, Piaskowie, Dąbkach i Nowosiółkach budowano kanal
 
 Pod koniec 2025 roku gmina naliczyła w Kołdowie 586 mieszkańców. [70](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) W spisie z 2021 roku jest ich 1094. [61](https://www.polskawliczbach.pl/wies_Koldowo) Różnica bierze się najpewniej stąd, że spis doliczył osady wokół wsi.
 
+W Skórzewie, w lesie niedaleko wsi, nad stawkiem przy osadzie nadleśnictwa rośnie gruby dąb. Stoi na dawnej grobli. Ma 480 centymetrów w obwodzie i od 29 listopada 1980 roku jest pomnikiem przyrody. [159](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf)
+
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
@@ -645,6 +651,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 XII 1972** — Uchwała: Kołdowo wchodzi do nowej gminy Chrząstowo. [51](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536)
 
 **1973** — Krowa Lina jest trzecia w województwie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
+
+**29 XI 1980** — Dąb w Skórzewie zostaje pomnikiem przyrody. [159](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf)
 
 **I 1989** — Spór z PGR-em o cenę ziemniaków. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
 
@@ -1295,6 +1303,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 157. [„Die Presse”, Toruń, nr 29, luty 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_029_170314/page/n1) · DE  
    Wiadomość z Chojnic z 31 stycznia: Puff i sierżant Krüger jadą do Oliwy. — Odczyt ze skanu · XII 2026
+
+158. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Kaldau, 1248 mieszkańców, 52 wyjeżdżających, 4,1 procent. — Odczyt ze skanu · XII 2026
+
+159. [Program ochrony środowiska dla Gminy Człuchów na lata 2020–2023](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf) · PL  
+   Tabela 36 na s. 82: dąb szypułkowy w Skórzewie, leśnictwo Lipie, obwód 480 cm, wysokość 20 m, pomnik przyrody od 29 XI 1980. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
