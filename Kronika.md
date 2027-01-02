@@ -526,6 +526,8 @@ W 2009 roku w Kołdowie, Piaskowie, Dąbkach i Nowosiółkach budowano kanal
 
 Pod koniec 2025 roku gmina naliczyła w Kołdowie 586 mieszkańców. [71](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) W spisie z 2021 roku jest ich 1094. [61](https://www.polskawliczbach.pl/wies_Koldowo) Różnica bierze się najpewniej stąd, że spis doliczył osady wokół wsi.
 
+Własnego kościoła Kołdowo nie miało, ale cmentarz tak. Według atlasu August Blanke pisał w 1926 roku, że chowa się na nim zmarłych obu wyznań. W 1992 roku cmentarz był nieczynny, a nagrobki usunięte. Rosło tam ponad sto starych drzew, głównie świerków. [162](https://poewangelicku.pl/przewodnik/dziedzictwo/koldowo-cmentarz.html)
+
 W Skórzewie, w lesie niedaleko wsi, nad stawkiem przy osadzie nadleśnictwa rośnie gruby dąb. Stoi na dawnej grobli. Ma 480 centymetrów w obwodzie i od 29 listopada 1980 roku jest pomnikiem przyrody. [160](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf)
 
 ## Kalendarium
@@ -1321,6 +1323,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 161. [„Danziger Zeitung”, nr 9416, 5 XI 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659831/page/n2) · DE  
    Prywatny telegram z Chojnic z 5 listopada: zebranie elektorów rozwiązane, jeden człowiek aresztowany. — Odczyt ze skanu · XII 2026
+
+162. [Ł. Sikorra, Kołdowo, cmentarz ewangelicki, atlas poewangelicku.pl](https://poewangelicku.pl/przewodnik/dziedzictwo/koldowo-cmentarz.html) · PL  
+   Omówienie karty cmentarza z 1992 roku i wzmianki Augusta Blankego z 1926 roku. — Opracowanie wtórne · odczyt I 2027
 
 ## O opracowaniu
 
