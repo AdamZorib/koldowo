@@ -146,7 +146,7 @@ W 1887 roku do szkoły chodziło 275 dzieci, ewangelickich i katolickich raze
 
 ### Szkółka drzew i burza
 
-W 1886 roku powiat założył w Kołdowie szkółkę drzew. Jesienią zaczęto z niej sprzedawać drzewa owocowe. W styczniu 1887 roku rosło tam 126 tysięcy młodych drzewek. Liczono, że jedno będzie kosztować powiat najwyżej dziesięć fenigów. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_008_152460/page/n2) Gdzie dokładnie była szkółka i jak długo działała, nie wiemy.
+W 1886 roku powiat założył w Kołdowie szkółkę drzew. Jesienią zaczęto z niej sprzedawać drzewa owocowe. W styczniu 1887 roku rosło tam 126 tysięcy młodych drzewek. Liczono, że jedno będzie kosztować powiat najwyżej dziesięć fenigów. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_008_152460/page/n2) Latem 1888 roku powiat miał już pięć szkółek. Kołdowska była największa i zajmowała cztery morgi, czyli około hektara. Rosło w niej cztery tysiące szczepionych drzewek owocowych i 75 tysięcy liściastych, do sadzenia przy drogach. Pozostałe cztery szkółki były w Czarnem, Białym Borze, Rzeczenicy i [Brzeźnie](https://adamzorib.github.io/brzezno/). [163](https://polona.pl/preview/a6a09362-09e0-48cb-a626-90127684b5a2) Gdzie dokładnie była szkółka i jak długo działała, nie wiemy.
 
 11 czerwca 1889 roku burza połamała w Kołdowie wiele drzew owocowych i mocno uszkodziła dachy. [27](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690741) Tego samego dnia grad zniszczył pola [Koczały i Łękini](https://adamzorib.github.io/koczala/#grad1889). Czy to była ta sama burza, nie wiemy.
 
@@ -382,7 +382,7 @@ Wiadomość z Człuchowa z 4 września 1901 roku. Wymienia starostwo, pocztę
 
 Czterej mężczyźni z okolicy nazywali się Schwanz. Po niemiecku to ogon, ale słowo ma też wulgarne znaczenie. Od 19 lipca 1920 roku wolno im było nazywać się Schwanitz. Byli to majster budowlany Julius Eduard z Kaldau, szewc Karl Wilhelm i krawiec Heinrich Johann z Człuchowa oraz przedsiębiorca budowlany Johann Hermann z Ględowa. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8) Dlaczego chcieli zmiany, urząd nie podał. W 1922 roku Julius Schwanitz założył firmę budowlaną ze wspólnikiem z [Dębnicy](https://adamzorib.github.io/debnica/#kasa1921). [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38)
 
-Dwa dni przed Schwanitzami nowe nazwisko dostał też porucznik marynarki Schultz z Kilonii. Urodził się w Kaldau 13 stycznia 1896 roku. Odtąd nazywał się Schultz-Kalau. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FNBATQH4TUBSD7QKMGBASZIQSSJOAWYP?issuepage=8) Brzmi to prawie jak nazwa jego wsi. Czy o to chodziło, nie wiemy.
+Dwa dni przed Schwanitzami nowe nazwisko dostał też podporucznik marynarki Schultz z Kilonii. Urodził się w Kaldau 13 stycznia 1896 roku. Odtąd nazywał się Schultz-Kalau. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FNBATQH4TUBSD7QKMGBASZIQSSJOAWYP?issuepage=8) Brzmi to prawie jak nazwa jego wsi. Czy o to chodziło, nie wiemy.
 
 ### „Halt!” pod synagogą
 
@@ -575,6 +575,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1887** — 275 uczniów i trzech nauczycieli. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
 **VIII 1887** — Syn ogrodnika Seydla idzie na jagody i nie wraca. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
+
+**VII 1888** — Szkółka w Kołdowie jest największa z pięciu w powiecie. [163](https://polona.pl/preview/a6a09362-09e0-48cb-a626-90127684b5a2)
 
 **IX 1890** — Ktoś otwiera grób na cmentarzu. [28](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
 
@@ -1205,7 +1207,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 8: cztery osoby o nazwisku Schwanz mogą się nazywać Schwanitz, zgoda z 19 VII 1920. — Odczyt ze skanu · XII 2026
 
 122. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 17 VIII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FNBATQH4TUBSD7QKMGBASZIQSSJOAWYP?issuepage=8) · DE  
-   S. 8: porucznik marynarki Schultz, urodzony w Kaldau, może się nazywać Schultz-Kalau. — Odczyt ze skanu · XII 2026
+   S. 8: podporucznik marynarki Schultz, urodzony w Kaldau, może się nazywać Schultz-Kalau. — Odczyt ze skanu · XII 2026
 
 123. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 3 XI 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31) · DE  
    S. 31: wpis spółdzielni elektrycznej w Kaldau, statut z 30 IX 1921. — Odczyt ze skanu · XII 2026
@@ -1326,6 +1328,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 162. [Ł. Sikorra, Kołdowo, cmentarz ewangelicki, atlas poewangelicku.pl](https://poewangelicku.pl/przewodnik/dziedzictwo/koldowo-cmentarz.html) · PL  
    Omówienie karty cmentarza z 1992 roku i wzmianki Augusta Blankego z 1926 roku. — Opracowanie wtórne · odczyt I 2027
+
+163. [„Wielkopolanin”, Poznań, 28 VII 1888](https://polona.pl/preview/a6a09362-09e0-48cb-a626-90127684b5a2) · PL  
+   S. 3: pięć powiatowych szkółek owocowych, największa w Kołdowie. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 
