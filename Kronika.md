@@ -10,11 +10,13 @@ Kołdowo zaczyna się tuż za Człuchowem i ciągnie wzdłuż szosy na północ
 
 Ludzie mieszkali tu dużo wcześniej niż Krzyżacy. W XIX wieku przyrodnik Hugo Conwentz opisał koło Kaldau groby ułożone z kamiennych płyt. [1](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324) [2](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=113) Podobne są w [Mosinach](https://adamzorib.github.io/mosiny/). Gdzie dokładnie leżały i ile ich było, nie podał.
 
-Dziś archeolodzy znają w Kołdowie dwadzieścia dawnych osad. Połowa pochodzi z wczesnego średniowiecza. [69](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+Dziś archeolodzy znają w Kołdowie dwadzieścia dawnych osad. Połowa pochodzi z wczesnego średniowiecza. [70](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ### Zimny dwór
 
 Krzyżacy mieli koło swoich zamków folwarki, czyli wielkie gospodarstwa. W okolicy Człuchowa największy był Kalthof, dosłownie „zimny dwór”. Miał wyżywić cały [konwent](https://adamzorib.github.io/czarne/slownik.html#komtur). [3](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Według starszego opracowania pracowały na nim cztery pługi. [4](https://www.digitale-sammlungen.de/de/view/bsb11370481?page=382)
+
+Najstarszą datę, jaką znamy, podał w 1870 roku historyk Max Toeppen. Folwark „Kaldenhof” pojawia się w 1420 roku. Toeppen nie był pewien, czy to Kaldau pod Człuchowem, i postawił znak zapytania. [65](https://www.digitale-sammlungen.de/de/view/bsb11039364?page=473) Późniejsi badacze już go nie stawiali. [3](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [5](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Z niemieckiego Kaldenhof zrobiło się po niemiecku Kaldau, a po polsku Kałdowo. Tak przynajmniej łączy te nazwy wydawca starych dokumentów, ksiądz Paul Panske. [5](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -54,11 +56,11 @@ Mapa Schröttera. Folwark stoi na północny zachód od miasta, przy górnym ko�
 
 ### Do wzięcia na osiemnaście lat
 
-Latem 1823 roku rząd szukał dzierżawcy obu folwarków, Schlochau i Kaldau. Umowa miała się zacząć w czerwcu 1824 roku i trwać osiemnaście lat. Dzierżawca miał też prowadzić urząd, który zarządzał ziemią króla. Dostawałby za to 200 talarów rocznie. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15)
+Latem 1823 roku rząd szukał dzierżawcy obu folwarków, Schlochau i Kaldau. Umowa miała się zacząć w czerwcu 1824 roku i trwać osiemnaście lat. Dzierżawca miał też prowadzić urząd, który zarządzał ziemią króla. Dostawałby za to 200 talarów rocznie. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15)
 
-Folwark Kaldau miał 1267 mórg pól, 312 mórg łąk i 620 mórg pastwisk. Do tego dochodziły ogrody, wody i nieużytki. Za sam ten folwark chciano prawie 1906 talarów rocznie. Za Schlochau mniej, 1240 talarów. Ziemia nadawała się do hodowli owiec o cienkiej wełnie i taka owczarnia już tam była. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15)
+Folwark Kaldau miał 1267 mórg pól, 312 mórg łąk i 620 mórg pastwisk. Do tego dochodziły ogrody, wody i nieużytki. Za sam ten folwark chciano prawie 1906 talarów rocznie. Za Schlochau mniej, 1240 talarów. Ziemia nadawała się do hodowli owiec o cienkiej wełnie i taka owczarnia już tam była. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15)
 
-Razem z ziemią wydzierżawiano prawo do warzenia piwa i pędzenia wódki. Trunki musiało stąd brać 36 karczm. Osobno liczono ryby z szesnastu jezior. Za wszystko trzeba było dać co najmniej 4046 talarów rocznie. Zapieczętowane oferty miano otworzyć 1 października o dziesiątej rano. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15) Kto wygrał, nie wiemy.
+Razem z ziemią wydzierżawiano prawo do warzenia piwa i pędzenia wódki. Trunki musiało stąd brać 36 karczm. Osobno liczono ryby z szesnastu jezior. Za wszystko trzeba było dać co najmniej 4046 talarów rocznie. Zapieczętowane oferty miano otworzyć 1 października o dziesiątej rano. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15) Kto wygrał, nie wiemy.
 
 ### Mróz przerywa sprzedaż
 
@@ -78,21 +80,21 @@ Na gruntach folwarku wyrosło też nowe przedmieście, Neu Schlochau, czyli Nowy
 
 ### Stolarz traci działkę
 
-Nie każdy, kto kupił kawałek dawnego folwarku, zdołał go utrzymać. Mistrz stolarski Gottlieb König nie spłacił na czas swojej działki w Kaldau. Ziemia wróciła do państwa. [71](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23)
+Nie każdy, kto kupił kawałek dawnego folwarku, zdołał go utrzymać. Mistrz stolarski Gottlieb König nie spłacił na czas swojej działki w Kaldau. Ziemia wróciła do państwa. [72](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23)
 
 ![Działka stolarza](assets/koenig1839.webp)
 
-Pierwsze ogłoszenie w pierwszym numerze z 1839 roku: licytacja działki stolarza Königa. [71](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23)
+Pierwsze ogłoszenie w pierwszym numerze z 1839 roku: licytacja działki stolarza Königa. [72](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23)
 
-Urząd ogłosił nową licytację dwa razy, w grudniu 1838 i w styczniu 1839 roku. [72](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=887) [71](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23) Odbyć się miała 16 stycznia o dziesiątej rano, w urzędzie w Człuchowie. Działkę miał dostać ten, kto da najwięcej. [71](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23) Kto ją wziął i co stało się ze stolarzem, nie wiemy.
+Urząd ogłosił nową licytację dwa razy, w grudniu 1838 i w styczniu 1839 roku. [73](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=887) [72](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23) Odbyć się miała 16 stycznia o dziesiątej rano, w urzędzie w Człuchowie. Działkę miał dostać ten, kto da najwięcej. [72](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23) Kto ją wziął i co stało się ze stolarzem, nie wiemy.
 
 ### Ułan, który seplenił
 
-28 lutego 1843 roku z garnizonu w Gryficach uciekł ułan Franz Steindorf. Do wojska wzięto go w Kaldau. Służył dopiero cztery miesiące. [73](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
+28 lutego 1843 roku z garnizonu w Gryficach uciekł ułan Franz Steindorf. Do wojska wzięto go w Kaldau. Służył dopiero cztery miesiące. [74](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
 
-Pułk rozesłał opis zbiega. Miał 23 lata, jasne włosy, niebieskie oczy, spiczasty podbródek i duży, zakrzywiony nos. Mówił po niemiecku i trochę seplenił. Uciekł w starej wojskowej kurtce, w spodniach do jazdy obszytych skórą i w długich butach z ostrogami. [73](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
+Pułk rozesłał opis zbiega. Miał 23 lata, jasne włosy, niebieskie oczy, spiczasty podbródek i duży, zakrzywiony nos. Mówił po niemiecku i trochę seplenił. Uciekł w starej wojskowej kurtce, w spodniach do jazdy obszytych skórą i w długich butach z ostrogami. [74](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
 
-Nie zgadzało się nawet, skąd pochodził. Sam podawał Schönebeck w powiecie Saatzig. Na liście poborowych stało Schönau w powiecie człuchowskim, czyli [Drzonowo](https://adamzorib.github.io/drzonowo/#ulan). [73](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) Czy go złapano, nie wiemy.
+Nie zgadzało się nawet, skąd pochodził. Sam podawał Schönebeck w powiecie Saatzig. Na liście poborowych stało Schönau w powiecie człuchowskim, czyli [Drzonowo](https://adamzorib.github.io/drzonowo/#ulan). [74](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) Czy go złapano, nie wiemy.
 
 ### Cholera w 1848 roku
 
@@ -100,23 +102,23 @@ Jesienią 1848 roku przyszła cholera. Do 10 listopada zachorowało w Człucho
 
 ### Złote gody leśniczego
 
-W środę 15 lipca 1868 roku Gottlieb Bork z Kaldau i Marie Elisabeth Schmidt świętowali pięćdziesięciolecie ślubu. On miał 91 lat i był emerytowanym leśniczym króla. Ona miała 80 lat. Kościół w [Człuchowie](https://adamzorib.github.io/czluchow/) był odświętnie ozdobiony. Przyszło bardzo dużo ludzi. Pastor mówił o psalmie 103, a na koniec wręczył parze Biblię od królowej Elżbiety. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5)
+W środę 15 lipca 1868 roku Gottlieb Bork z Kaldau i Marie Elisabeth Schmidt świętowali pięćdziesięciolecie ślubu. On miał 91 lat i był emerytowanym leśniczym króla. Ona miała 80 lat. Kościół w [Człuchowie](https://adamzorib.github.io/czluchow/) był odświętnie ozdobiony. Przyszło bardzo dużo ludzi. Pastor mówił o psalmie 103, a na koniec wręczył parze Biblię od królowej Elżbiety. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5)
 
-Gazeta policzyła, że Bork żył za pięciu królów Prus. O dziewiątej wieczorem, po uroczystości u zięcia, wrócił do domu pieszo, choć mieszkał kawałek dalej. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5)
+Gazeta policzyła, że Bork żył za pięciu królów Prus. O dziewiątej wieczorem, po uroczystości u zięcia, wrócił do domu pieszo, choć mieszkał kawałek dalej. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5)
 
 ![Złote gody w Człuchowie](assets/u_gody1868.webp)
 
-Wiadomość o Gottliebie Borku i jego żonie w berlińskiej gazecie, 19 lipca 1868 roku. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5)
+Wiadomość o Gottliebie Borku i jego żonie w berlińskiej gazecie, 19 lipca 1868 roku. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5)
 
 ## 1871–1918 · Wojna o drogę i balon z Berlina
 
 ### Landrat na liście
 
-Jesienią 1875 roku w okręgu Kołdowo elektorem został sam landrat von Tepper-Laski. Elektorzy, czyli ludzie, którzy głosowali na posła w imieniu innych, mieli wybrać dwóch nowych posłów do pruskiego sejmu. Zebrali się w Chojnicach 4 listopada o jedenastej rano i siedzieli do ósmej wieczorem. Do głosowania na posłów w ogóle nie doszło. Cały dzień sprawdzano, kto jest ważnie wybrany. Wybór landrata unieważniono. [81](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) Dlaczego, sprawozdanie nie mówi.
+Jesienią 1875 roku w okręgu Kołdowo elektorem został sam landrat von Tepper-Laski. Elektorzy, czyli ludzie, którzy głosowali na posła w imieniu innych, mieli wybrać dwóch nowych posłów do pruskiego sejmu. Zebrali się w Chojnicach 4 listopada o jedenastej rano i siedzieli do ósmej wieczorem. Do głosowania na posłów w ogóle nie doszło. Cały dzień sprawdzano, kto jest ważnie wybrany. Wybór landrata unieważniono. [82](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) Dlaczego, sprawozdanie nie mówi.
 
-Nazajutrz gazeta w Gdańsku dostała z Chojnic telegram. Napisano w nim, że zebranie rozwiązano, bo sfałszowano wybory, a prokurator od razu aresztował jednego „ultramontanina”. Tak przeciwnicy nazywali zwolenników katolickiej partii Centrum. Gazeta też była jej przeciwna. [160](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659831/page/n2) Nazwiska nie podała. Komisja pruskiego sejmu uznała potem, że zebranie zamknięto [bezprawnie](https://adamzorib.github.io/czluchow/#rentmistrz1873). [81](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38)
+Nazajutrz gazeta w Gdańsku dostała z Chojnic telegram. Napisano w nim, że zebranie rozwiązano, bo sfałszowano wybory, a prokurator od razu aresztował jednego „ultramontanina”. Tak przeciwnicy nazywali zwolenników katolickiej partii Centrum. Gazeta też była jej przeciwna. [161](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659831/page/n2) Nazwiska nie podała. Komisja pruskiego sejmu uznała potem, że zebranie zamknięto [bezprawnie](https://adamzorib.github.io/czluchow/#rentmistrz1873). [82](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38)
 
-Landrat złożył potem mandat elektora. 19 listopada w Kołdowie wybrano na jego miejsce Müllera, urzędnika od map i podatku gruntowego. [81](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) [Skąd wzięły się te wybory](https://adamzorib.github.io/czluchow/#rentmistrz1873), opowiada kronika Człuchowa.
+Landrat złożył potem mandat elektora. 19 listopada w Kołdowie wybrano na jego miejsce Müllera, urzędnika od map i podatku gruntowego. [82](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) [Skąd wzięły się te wybory](https://adamzorib.github.io/czluchow/#rentmistrz1873), opowiada kronika Człuchowa.
 
 Jesienią 1893 roku znowu wybierano elektorów. Wszyscy katolicy z Kołdowa wstrzymali się od głosu. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_258_246333)
 
@@ -140,25 +142,25 @@ Dwie wiadomości z tej samej rubryki. [25](https://archive.org/details/kpbc.umk
 
 ### Dziewięćdziesięcioro na jednego
 
-W 1887 roku do szkoły chodziło 275 dzieci, ewangelickich i katolickich razem. Uczyło ich trzech nauczycieli: Eduard Gohr, Peter Arndt i Edwin Weidemann. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) 7 października 1893 roku Gohr świętował dwadzieścia pięć lat pracy. Nauczyciele z okolic Człuchowa dali mu piękny zegar ścienny, a zarząd szkoły i gmina kosztowny żyrandol. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_240_246314/page/n1)
+W 1887 roku do szkoły chodziło 275 dzieci, ewangelickich i katolickich razem. Uczyło ich trzech nauczycieli: Eduard Gohr, Peter Arndt i Edwin Weidemann. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) 7 października 1893 roku Gohr świętował dwadzieścia pięć lat pracy. Nauczyciele z okolic Człuchowa dali mu piękny zegar ścienny, a zarząd szkoły i gmina kosztowny żyrandol. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_240_246314/page/n1)
 
 ### Szkółka drzew i burza
 
-W 1886 roku powiat założył w Kołdowie szkółkę drzew. Jesienią zaczęto z niej sprzedawać drzewa owocowe. W styczniu 1887 roku rosło tam 126 tysięcy młodych drzewek. Liczono, że jedno będzie kosztować powiat najwyżej dziesięć fenigów. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_008_152460/page/n2) Gdzie dokładnie była szkółka i jak długo działała, nie wiemy.
+W 1886 roku powiat założył w Kołdowie szkółkę drzew. Jesienią zaczęto z niej sprzedawać drzewa owocowe. W styczniu 1887 roku rosło tam 126 tysięcy młodych drzewek. Liczono, że jedno będzie kosztować powiat najwyżej dziesięć fenigów. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_008_152460/page/n2) Gdzie dokładnie była szkółka i jak długo działała, nie wiemy.
 
 11 czerwca 1889 roku burza połamała w Kołdowie wiele drzew owocowych i mocno uszkodziła dachy. [27](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690741) Tego samego dnia grad zniszczył pola [Koczały i Łękini](https://adamzorib.github.io/koczala/#grad1889). Czy to była ta sama burza, nie wiemy.
 
 ### Łąki pod wodą
 
-Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 5 i 6 sierpnia przyjechał nad jezioro w Kołdowie, po niemiecku Springsee. Pod wodą rosły tam ramienice, rośliny, które tworzą na dnie gęste łąki. Na polach wsi zapisał skrzyp łąkowy. 7 sierpnia był już przy nadleśnictwie Lindenberg. [80](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 5 i 6 sierpnia przyjechał nad jezioro w Kołdowie, po niemiecku Springsee. Pod wodą rosły tam ramienice, rośliny, które tworzą na dnie gęste łąki. Na polach wsi zapisał skrzyp łąkowy. 7 sierpnia był już przy nadleśnictwie Lindenberg. [81](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
 ### Poszedł na jagody
 
-Na początku sierpnia 1887 roku trzynastoletni syn ogrodnika Seydla z Kaldau poszedł do lasu Lindenberg zbierać jagody. Dwa tygodnie później gazeta z Torunia napisała: „Do dziś chłopiec nie wrócił”. [74](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
+Na początku sierpnia 1887 roku trzynastoletni syn ogrodnika Seydla z Kaldau poszedł do lasu Lindenberg zbierać jagody. Dwa tygodnie później gazeta z Torunia napisała: „Do dziś chłopiec nie wrócił”. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
 
 ![„Do dziś chłopiec nie wrócił”](assets/jagody1887.webp)
 
-Wiadomość z Torunia, sierpień 1887. Nazwisko ogrodnika jest przy zagięciu karty. [74](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
+Wiadomość z Torunia, sierpień 1887. Nazwisko ogrodnika jest przy zagięciu karty. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
 
 Imienia chłopca nie podała. Późniejszej wiadomości nie znaleźliśmy. Nie wiemy, czy się odnalazł.
 
@@ -172,47 +174,47 @@ Notatka w piśmie dla lekarzy. [28](https://www.digitale-sammlungen.de/de/view/
 
 ### Na saksy
 
-Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Kołdowa jeździły 52 osoby na 1248 mieszkańców. [158](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Kołdowa jeździły 52 osoby na 1248 mieszkańców. [159](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
 
 ### Pod fałszywym nazwiskiem
 
-Latem 1892 roku zniknął syn gospodarza Kannenberga z Kaldau. Szukano go kilka tygodni. W lipcu gazeta podała, że się odnalazł. Najął się do pracy u gospodarza na wybudowaniu, czyli w zagrodzie za wsią, w [Chrząstowie](https://adamzorib.github.io/chrzastowo/). Podał tam fałszywe nazwisko. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) Dlaczego odszedł z domu, gazeta nie napisała.
+Latem 1892 roku zniknął syn gospodarza Kannenberga z Kaldau. Szukano go kilka tygodni. W lipcu gazeta podała, że się odnalazł. Najął się do pracy u gospodarza na wybudowaniu, czyli w zagrodzie za wsią, w [Chrząstowie](https://adamzorib.github.io/chrzastowo/). Podał tam fałszywe nazwisko. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) Dlaczego odszedł z domu, gazeta nie napisała.
 
 ### Jeleń i dwa dziki
 
-W 1876 roku pobliski majątek Mauersin, dziś Murzynowo, miał głosować razem z Kołdowem. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) W tamtejszym lesie pracował leśniczy Stenger. W lipcu 1892 roku gazeta z Grudziądza napisała o jego rzadkim szczęściu. W piątek ustrzelił jelenia z pięknym porożem, a nazajutrz dwa dziki. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
+W 1876 roku pobliski majątek Mauersin, dziś Murzynowo, miał głosować razem z Kołdowem. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) W tamtejszym lesie pracował leśniczy Stenger. W lipcu 1892 roku gazeta z Grudziądza napisała o jego rzadkim szczęściu. W piątek ustrzelił jelenia z pięknym porożem, a nazajutrz dwa dziki. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
 
-Dziki trafiały się tu wtedy niezwykle rzadko. Jeleni przez lata też prawie nie było. Dopiero od dwóch lat widywano je często. Do nadleśnictwa Lindenberg, dzisiejszego Skórzewa, przyszło w 1891 roku sześć, a w następnym jeszcze kilka. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
+Dziki trafiały się tu wtedy niezwykle rzadko. Jeleni przez lata też prawie nie było. Dopiero od dwóch lat widywano je często. Do nadleśnictwa Lindenberg, dzisiejszego Skórzewa, przyszło w 1891 roku sześć, a w następnym jeszcze kilka. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
 
 ![„Ein seltenes Jagdglück”](assets/u_jelenie1892.webp)
 
-Po polsku: rzadkie szczęście na polowaniu. Wiadomość o leśniczym Stengerze, lipiec 1892 roku. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
+Po polsku: rzadkie szczęście na polowaniu. Wiadomość o leśniczym Stengerze, lipiec 1892 roku. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1)
 
-Jesienią 1892 roku w nadleśnictwie Lindenberg polowano z nagonką, czyli z ludźmi, którzy hałasem wypłaszali zwierzynę. Wyniki były średnie. Najlepiej poszło 30 listopada w lesie Mauersin. Szesnastu strzelców ustrzeliło tam 45 zajęcy i jednego lisa. Królem polowań, czyli najlepszym strzelcem, został właściciel majątku von Herzberg z Klausfelde, dziś Jaromierza. Miał osiem zajęcy i lisa. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_286_246046/page/n5)
+Jesienią 1892 roku w nadleśnictwie Lindenberg polowano z nagonką, czyli z ludźmi, którzy hałasem wypłaszali zwierzynę. Wyniki były średnie. Najlepiej poszło 30 listopada w lesie Mauersin. Szesnastu strzelców ustrzeliło tam 45 zajęcy i jednego lisa. Królem polowań, czyli najlepszym strzelcem, został właściciel majątku von Herzberg z Klausfelde, dziś Jaromierza. Miał osiem zajęcy i lisa. [144](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_286_246046/page/n5)
 
 ![45 zajęcy i lis](assets/u_mauersin1892.webp)
 
-Wiadomość z powiatu człuchowskiego o jesiennych polowaniach, 4 grudnia 1892 roku. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_286_246046/page/n5)
+Wiadomość z powiatu człuchowskiego o jesiennych polowaniach, 4 grudnia 1892 roku. [144](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_286_246046/page/n5)
 
 ### Nieproszeni goście
 
-18 października 1893 roku stolarz S. z zagrody pod Kołdowem pojechał z żoną na targ. Dwaj wędrowni czeladnicy wyłamali okno, weszli do domu i ze smakiem zjedli to, co tam było. Działo się to przed południem. Żandarm złapał ich w pobliskiej wsi. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2)
+18 października 1893 roku stolarz S. z zagrody pod Kołdowem pojechał z żoną na targ. Dwaj wędrowni czeladnicy wyłamali okno, weszli do domu i ze smakiem zjedli to, co tam było. Działo się to przed południem. Żandarm złapał ich w pobliskiej wsi. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2)
 
 ### Kasa od lasu
 
-W Kołdowie działała królewska kasa leśna. W takiej kasie płaciło się na przykład za drewno z państwowego lasu. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_016_263986/page/n5) Kasjerem był tu Egidy. W środę 15 listopada 1893 roku świętował pięćdziesiąt lat służby i dostał wiele cennych prezentów. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_276_246358/page/n4) Wiosną następnego roku odszedł na emeryturę. Nadleśniczy z Lindenbergu wręczył mu order. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4)
+W Kołdowie działała królewska kasa leśna. W takiej kasie płaciło się na przykład za drewno z państwowego lasu. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_016_263986/page/n5) Kasjerem był tu Egidy. W środę 15 listopada 1893 roku świętował pięćdziesiąt lat służby i dostał wiele cennych prezentów. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_276_246358/page/n4) Wiosną następnego roku odszedł na emeryturę. Nadleśniczy z Lindenbergu wręczył mu order. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4)
 
-Najpóźniej na początku 1896 roku kasjerem był już Leistikow, dawny kapitan. Szukał wychowawczyni dla dwóch dziewczynek i dwóch sześcioletnich chłopców. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_038_257479/page/n6) To najpewniej mąż kapitanowej Leistikow. Ona szukała w 1894 roku wychowawczyni dla dwóch dziewczynek, sześć i osiem lat. Wychowawczyni miała znać się na muzyce. Na początek dawano 300 marek. [29](https://www.digitale-sammlungen.de/de/view/bsb11464132?page=598)
+Najpóźniej na początku 1896 roku kasjerem był już Leistikow, dawny kapitan. Szukał wychowawczyni dla dwóch dziewczynek i dwóch sześcioletnich chłopców. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_038_257479/page/n6) To najpewniej mąż kapitanowej Leistikow. Ona szukała w 1894 roku wychowawczyni dla dwóch dziewczynek, sześć i osiem lat. Wychowawczyni miała znać się na muzyce. Na początek dawano 300 marek. [29](https://www.digitale-sammlungen.de/de/view/bsb11464132?page=598)
 
 ![„Leistikow, Hauptmann a. D. und Forstrendant”](assets/u_leistikow1896.webp)
 
-Po polsku: Leistikow, były kapitan i kasjer leśny. Ogłoszenie o wychowawczyni. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_038_257479/page/n6)
+Po polsku: Leistikow, były kapitan i kasjer leśny. Ogłoszenie o wychowawczyni. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_038_257479/page/n6)
 
-W powiecie były wtedy dwie takie kasy, w Kołdowie i w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Od 1 października 1898 roku trzecia miała działać w [Przechlewie](https://adamzorib.github.io/przechlewo/). Kasę z Rzeczenicy chciano później przenieść do [Czarnego](https://adamzorib.github.io/czarne/miasto/). [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
+W powiecie były wtedy dwie takie kasy, w Kołdowie i w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Od 1 października 1898 roku trzecia miała działać w [Przechlewie](https://adamzorib.github.io/przechlewo/). Kasę z Rzeczenicy chciano później przenieść do [Czarnego](https://adamzorib.github.io/czarne/miasto/). [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
 
 ![„Drei Forstkassen”](assets/u_kasylesne1898.webp)
 
-Po polsku: trzy kasy leśne. Kaldau to dawna nazwa Kołdowa. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
+Po polsku: trzy kasy leśne. Kaldau to dawna nazwa Kołdowa. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
 
 ### Pantofle na drodze
 
@@ -226,15 +228,15 @@ Gazeta z Grudziądza, wiadomość z 19 czerwca. [30](https://archive.org/detai
 
 ### Niezapłacony welocyped
 
-M. Rosenthal, kupiec z Człuchowa, twierdził, że latem 1894 roku sprzedał rolnikowi z Kaldau welocyped, czyli rower. Pieniędzy nie dostał. Zażądał w sądzie 75 marek z odsetkami, ale rolnika już nie było. „Podobno wyemigrował do Ameryki”, napisano. Wezwanie na 21 czerwca 1895 roku wydrukowano więc w urzędowej gazecie w Berlinie. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKNOJS6KTXIK2P42LVRYFSKKLHOMTAN6?issuepage=11) Wyroku nie znamy.
+M. Rosenthal, kupiec z Człuchowa, twierdził, że latem 1894 roku sprzedał rolnikowi z Kaldau welocyped, czyli rower. Pieniędzy nie dostał. Zażądał w sądzie 75 marek z odsetkami, ale rolnika już nie było. „Podobno wyemigrował do Ameryki”, napisano. Wezwanie na 21 czerwca 1895 roku wydrukowano więc w urzędowej gazecie w Berlinie. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKNOJS6KTXIK2P42LVRYFSKKLHOMTAN6?issuepage=11) Wyroku nie znamy.
 
 ### Siedemdziesiąt siedem punktów
 
-Latem 1895 roku komisja jeździła po powiecie i oceniała gospodarstwa. Taki konkurs był tu pierwszy raz. Mogli się zgłosić właściciele, którzy mieli najwyżej pięćdziesiąt hektarów. Zgłosiło się dwudziestu czterech, oceniono czternastu. Patrzono na pola, łąki, bydło, budynki i na gnój. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+Latem 1895 roku komisja jeździła po powiecie i oceniała gospodarstwa. Taki konkurs był tu pierwszy raz. Mogli się zgłosić właściciele, którzy mieli najwyżej pięćdziesiąt hektarów. Zgłosiło się dwudziestu czterech, oceniono czternastu. Patrzono na pola, łąki, bydło, budynki i na gnój. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
-Najlepiej wypadł Klatte z Kołdowa. Dostał 77 punktów i komisja zaproponowała dla niego pierwszą nagrodę. Miała wynosić trzysta marek. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+Najlepiej wypadł Klatte z Kołdowa. Dostał 77 punktów i komisja zaproponowała dla niego pierwszą nagrodę. Miała wynosić trzysta marek. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
-Najgorzej było z gnojem. Komisja chciała widzieć bruk, obok dół na gnojówkę i pompę. Miał to tylko jeden gospodarz. U innych gnojówka płynęła, „gdzie akurat znalazła ujście”. Pięciu ludzi z Kołdowa, Pöplau, Schulz, Kleier, Hellwig i Jahnke, miało dostać od dwudziestu do trzydziestu marek, żeby to poprawić. Razem z Klattem z Kołdowa było sześć z czternastu ocenionych gospodarstw. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+Najgorzej było z gnojem. Komisja chciała widzieć bruk, obok dół na gnojówkę i pompę. Miał to tylko jeden gospodarz. U innych gnojówka płynęła, „gdzie akurat znalazła ujście”. Pięciu ludzi z Kołdowa, Pöplau, Schulz, Kleier, Hellwig i Jahnke, miało dostać od dwudziestu do trzydziestu marek, żeby to poprawić. Razem z Klattem z Kołdowa było sześć z czternastu ocenionych gospodarstw. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 ### Tuż przed odjazdem
 
@@ -246,11 +248,11 @@ Gazeta z marca 1896 roku. [31](https://archive.org/details/jbc.bj.uj.edu.pl.ND
 
 ### Dzikie róże i motyl
 
-Latem 1896 roku w Grudziądzu była duża wystawa rzemiosła. Agnes Markert z Kołdowa pokazała tam parawany, które stawiało się przed piecem. Wzory wypalała w drewnie i malowała farbami olejnymi. Były wśród nich „ładne dzikie róże” i motyl. Zdaniem gazety „każdemu trudno będzie wybrać”. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4)
+Latem 1896 roku w Grudziądzu była duża wystawa rzemiosła. Agnes Markert z Kołdowa pokazała tam parawany, które stawiało się przed piecem. Wzory wypalała w drewnie i malowała farbami olejnymi. Były wśród nich „ładne dzikie róże” i motyl. Zdaniem gazety „każdemu trudno będzie wybrać”. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4)
 
 ![„Agnes Markert-Kaldau”](assets/u_markert1896.webp)
 
-Gazeta o parawanach z dzikimi różami i motylem. „Kaldau bei Schlochau” to Kołdowo koło Człuchowa. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4)
+Gazeta o parawanach z dzikimi różami i motylem. „Kaldau bei Schlochau” to Kołdowo koło Człuchowa. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4)
 
 ### Listonosz
 
@@ -258,11 +260,11 @@ Gazeta o parawanach z dzikimi różami i motylem. „Kaldau bei Schlochau” 
 
 ### Kupiec przeciw posłowi
 
-Rudolph Weinberg mieszkał w Kaldau, a firmę miał w sąsiednim [Ględowie](https://adamzorib.github.io/gledowo/). [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NOD655YNAWZQW5HWKCULJUGG3CVEO2JF?issuepage=14) Był w zarządzie narodowych liberałów w Chojnicach. Jesienią 1898 roku napisał list do gazety „Der Gesellige”. Oburzał się na posła Hilgendorffa. Przy wyborach do pruskiego sejmu Hilgendorff i około trzydziestu jego elektorów dogadali się z katolicką partią Centrum i z Polakami. Chcieli pokonać dwóch niemieckich kandydatów. W pierwszym głosowaniu to się udało i wygrał Hilgendorff. Przed drugim jeden z tych dwóch wycofał się. Drugi, Kersten, który kierował powiatem człuchowskim, pokonał wtedy katolickiego księdza Gehrta. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/67RSRYJM2CDCYV25GCNEZLQLNACYMHFY?issuepage=2)
+Rudolph Weinberg mieszkał w Kaldau, a firmę miał w sąsiednim [Ględowie](https://adamzorib.github.io/gledowo/). [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NOD655YNAWZQW5HWKCULJUGG3CVEO2JF?issuepage=14) Był w zarządzie narodowych liberałów w Chojnicach. Jesienią 1898 roku napisał list do gazety „Der Gesellige”. Oburzał się na posła Hilgendorffa. Przy wyborach do pruskiego sejmu Hilgendorff i około trzydziestu jego elektorów dogadali się z katolicką partią Centrum i z Polakami. Chcieli pokonać dwóch niemieckich kandydatów. W pierwszym głosowaniu to się udało i wygrał Hilgendorff. Przed drugim jeden z tych dwóch wycofał się. Drugi, Kersten, który kierował powiatem człuchowskim, pokonał wtedy katolickiego księdza Gehrta. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/67RSRYJM2CDCYV25GCNEZLQLNACYMHFY?issuepage=2)
 
-Wiosną 1903 roku Weinberg, właściciel młyna parowego, przemawiał do tłumu wyborców. Tłumaczył, dlaczego Hilgendorff nie może być wspólnym kandydatem Niemców. Wystawiono przeciw niemu Wagnera, szefa związku, który zwalczał polskość na wschodzie Prus. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNGPEOBUH4KRPYI55WTGGJQNHUAP7C2K?issuepage=2) W maju Weinberga zaatakowała berlińska gazeta antysemicka. Nazwała go przywódcą „żydowskich liberałów”. Tak wyzywała przeciwników. Weinberg mieszkał już wtedy w Ględowie. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) Czy był Żydem, nie wiemy.
+Wiosną 1903 roku Weinberg, właściciel młyna parowego, przemawiał do tłumu wyborców. Tłumaczył, dlaczego Hilgendorff nie może być wspólnym kandydatem Niemców. Wystawiono przeciw niemu Wagnera, szefa związku, który zwalczał polskość na wschodzie Prus. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNGPEOBUH4KRPYI55WTGGJQNHUAP7C2K?issuepage=2) W maju Weinberga zaatakowała berlińska gazeta antysemicka. Nazwała go przywódcą „żydowskich liberałów”. Tak wyzywała przeciwników. Weinberg mieszkał już wtedy w Ględowie. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) Czy był Żydem, nie wiemy.
 
-27 grudnia 1913 roku sąd ogłosił upadłość kupca Rudolfa Weinberga w Człuchowie. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIQX2QB3Q6XUOQDYNRWCQQRDCKNBAMUM?issuepage=20) To najpewniej ciągle ten sam człowiek.
+27 grudnia 1913 roku sąd ogłosił upadłość kupca Rudolfa Weinberga w Człuchowie. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIQX2QB3Q6XUOQDYNRWCQQRDCKNBAMUM?issuepage=20) To najpewniej ciągle ten sam człowiek.
 
 ### Świadek, który nie chciał mówić
 
@@ -270,37 +272,37 @@ W 1899 roku robotnik Joseph Nehring zeznawał w sądzie w Chojnicach. Umiał
 
 ### Pasterz jedzie do Berlina
 
-W lipcu 1899 roku gazeta napisała o gospodarzu spod Kołdowa, któremu wściekł się pies. Na polu pogryzł bydło swojego pana i młodego pasterza. Cztery krowy trzeba było zastrzelić, a psa zabito. Pasterza wysłano do „zakładu” w Berlinie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) Najpewniej na szczepienie przeciw wściekliźnie. Czy wyzdrowiał, nie wiemy. Wiadomość przyszła z sąsiedniego powiatu chojnickiego. W którym powiecie leży wieś, gazeta nie napisała. To najpewniej nasze Kołdowo, bo drugie Kaldau leżało daleko, pod Malborkiem. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
+W lipcu 1899 roku gazeta napisała o gospodarzu spod Kołdowa, któremu wściekł się pies. Na polu pogryzł bydło swojego pana i młodego pasterza. Cztery krowy trzeba było zastrzelić, a psa zabito. Pasterza wysłano do „zakładu” w Berlinie. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) Najpewniej na szczepienie przeciw wściekliźnie. Czy wyzdrowiał, nie wiemy. Wiadomość przyszła z sąsiedniego powiatu chojnickiego. W którym powiecie leży wieś, gazeta nie napisała. To najpewniej nasze Kołdowo, bo drugie Kaldau leżało daleko, pod Malborkiem. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) [22](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
 
 ### Nauczyciel muzyki
 
-Wiosną 1900 roku otwarto w Człuchowie [szkołę dla przyszłych nauczycieli](https://adamzorib.github.io/czluchow/#preparanda1900). Muzyki miał tam na razie uczyć Kulerski z Kaldau. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Jak długo uczył, nie wiemy.
+Wiosną 1900 roku otwarto w Człuchowie [szkołę dla przyszłych nauczycieli](https://adamzorib.github.io/czluchow/#preparanda1900). Muzyki miał tam na razie uczyć Kulerski z Kaldau. [147](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Jak długo uczył, nie wiemy.
 
 ### Synowie nauczyciela Gohra
 
-Dwaj synowie nauczyciela Gohra skończyli progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/), Gustav w 1896, a Reinhold w 1902 roku. Reinhold miał osiemnaście lat, a jego ojciec już nie żył. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [78](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) Wcześniej, w 1884 roku, uczył się tam Richard Meifert, urodzony w Kołdowie. Chciał pracować w urzędzie podatkowym. [79](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17)
+Dwaj synowie nauczyciela Gohra skończyli progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/), Gustav w 1896, a Reinhold w 1902 roku. Reinhold miał osiemnaście lat, a jego ojciec już nie żył. [78](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [79](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) Wcześniej, w 1884 roku, uczył się tam Richard Meifert, urodzony w Kołdowie. Chciał pracować w urzędzie podatkowym. [80](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17)
 
 ### Majątek na sprzedaż
 
-4 listopada 1902 roku pani Markert sprzedała majątek w Kołdowie, tuż pod Człuchowem. Kupił go Schneider, za 153 000 marek. [144](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4)
+4 listopada 1902 roku pani Markert sprzedała majątek w Kołdowie, tuż pod Człuchowem. Kupił go Schneider, za 153 000 marek. [145](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4)
 
-W marcu 1904 roku P. Plath z [Przechlewa](https://adamzorib.github.io/przechlewo/) dał ogłoszenie do gazety dla rolników. Sprzedawał „mój mały majątek Kaldau”, tuż przy mieście i dworcu. Miał 200 mórg bardzo dobrej, pszennej ziemi, 23 morgi łąk z torfem, dom z dziewięcioma pokojami i ładny ogród. Plath polecał go komuś, kto żyje z oszczędności, albo oficerowi, który odszedł z wojska. Na początek chciał od 12 do 15 tysięcy marek. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15) Kto kupił, nie wiemy. Nie wiemy też, czy był to ten sam majątek, który miała pani Markert.
+W marcu 1904 roku P. Plath z [Przechlewa](https://adamzorib.github.io/przechlewo/) dał ogłoszenie do gazety dla rolników. Sprzedawał „mój mały majątek Kaldau”, tuż przy mieście i dworcu. Miał 200 mórg bardzo dobrej, pszennej ziemi, 23 morgi łąk z torfem, dom z dziewięcioma pokojami i ładny ogród. Plath polecał go komuś, kto żyje z oszczędności, albo oficerowi, który odszedł z wojska. Na początek chciał od 12 do 15 tysięcy marek. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15) Kto kupił, nie wiemy. Nie wiemy też, czy był to ten sam majątek, który miała pani Markert.
 
 ### Zakład Blumenthala
 
-7 listopada 1905 roku sąd w Człuchowie wpisał do księgi firmę „Kaldauer Thonwerke, Helmuth Blumenthal”. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRTEJCDPONEC5SWLLLNCKMPQP4V6VTRV?issuepage=30) „Thonwerke” to zakład, który robi rzeczy z gliny. Najpewniej była to cegielnia. Gdzie stała i co dokładnie wyrabiała, nie wiemy. Mogła działać już wcześniej, bo wpis do księgi to nie zawsze początek pracy. Tydzień po Blumenthalu do księgi trafiła jeszcze jedna firma z Kołdowa. Cieśla Hermann Knop budował domy. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NY5RO6SP2ZP25FC3RD2FPGT2FQNTA4IB?issuepage=38)
+7 listopada 1905 roku sąd w Człuchowie wpisał do księgi firmę „Kaldauer Thonwerke, Helmuth Blumenthal”. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRTEJCDPONEC5SWLLLNCKMPQP4V6VTRV?issuepage=30) „Thonwerke” to zakład, który robi rzeczy z gliny. Najpewniej była to cegielnia. Gdzie stała i co dokładnie wyrabiała, nie wiemy. Mogła działać już wcześniej, bo wpis do księgi to nie zawsze początek pracy. Tydzień po Blumenthalu do księgi trafiła jeszcze jedna firma z Kołdowa. Cieśla Hermann Knop budował domy. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NY5RO6SP2ZP25FC3RD2FPGT2FQNTA4IB?issuepage=38)
 
 ![„Kaldauer Thonwerke”](assets/u_tonryc1905.webp)
 
-Sąd wpisuje do księgi zakład Helmutha Blumenthala, 7 listopada 1905 roku. Kaldau to Kołdowo. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRTEJCDPONEC5SWLLLNCKMPQP4V6VTRV?issuepage=30)
+Sąd wpisuje do księgi zakład Helmutha Blumenthala, 7 listopada 1905 roku. Kaldau to Kołdowo. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRTEJCDPONEC5SWLLLNCKMPQP4V6VTRV?issuepage=30)
 
-Helmuth Blumenthal był kupcem w [Człuchowie](https://adamzorib.github.io/czluchow/). W listopadzie 1907 roku sąd wpisał go też jako wspólnika [tartaku Johannamühle](https://adamzorib.github.io/czarne/miasto/#johannamuhle) w Czarnem. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HMPG4SZRPJB2AGGOJJVCZMTPTQGJOEV3?issuepage=27) W Człuchowie miał jeszcze drugą firmę. Zniknęła z księgi w sierpniu 1911 roku. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3FSY27VSDQMHCWIAY6IOH3YWYMWZECPG?issuepage=16) W 1922 roku mieszkał już w Berlinie. Zakładał wtedy z innymi kupcami [spółkę, która chciała wydobywać węgiel](https://adamzorib.github.io/czluchow/#wegiel1922). [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UDCYQOI77IBUHMFPGBJRF4HIBDJCXABF?issuepage=19)
+Helmuth Blumenthal był kupcem w [Człuchowie](https://adamzorib.github.io/czluchow/). W listopadzie 1907 roku sąd wpisał go też jako wspólnika [tartaku Johannamühle](https://adamzorib.github.io/czarne/miasto/#johannamuhle) w Czarnem. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HMPG4SZRPJB2AGGOJJVCZMTPTQGJOEV3?issuepage=27) W Człuchowie miał jeszcze drugą firmę. Zniknęła z księgi w sierpniu 1911 roku. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3FSY27VSDQMHCWIAY6IOH3YWYMWZECPG?issuepage=16) W 1922 roku mieszkał już w Berlinie. Zakładał wtedy z innymi kupcami [spółkę, która chciała wydobywać węgiel](https://adamzorib.github.io/czluchow/#wegiel1922). [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UDCYQOI77IBUHMFPGBJRF4HIBDJCXABF?issuepage=19)
 
-W sierpniu 1931 roku firmę z Kołdowa zapisano na jego żonę, Evę z domu Neumann, z Berlina. Helmuth nadal mógł podpisywać za nią dokumenty. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CMO5TEYQD23IFRVW5BNUY32Y4G722ACY?issuepage=21) 31 grudnia 1937 roku firmę wykreślono. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) Dlaczego, sąd nie podał. Kiedy zakład naprawdę przestał pracować, nie wiemy.
+W sierpniu 1931 roku firmę z Kołdowa zapisano na jego żonę, Evę z domu Neumann, z Berlina. Helmuth nadal mógł podpisywać za nią dokumenty. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CMO5TEYQD23IFRVW5BNUY32Y4G722ACY?issuepage=21) 31 grudnia 1937 roku firmę wykreślono. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) Dlaczego, sąd nie podał. Kiedy zakład naprawdę przestał pracować, nie wiemy.
 
 ### Cegły z piasku
 
-1 października 1906 roku zaczęła działać firma braci Emila i Paula Bergemannów. Nazywała się „Fabryka cegły wapienno-piaskowej Kaldau”. Obu zapisano jako dzierżawców, najpewniej właśnie tej fabryki. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LMKP7F5YXF6K3BL4ZJKF6EYEK5HIZQBC?issuepage=25) Do takiej cegły potrzebny jest piasek, a nie glina. Osada na polach wsi nazywała się właśnie Sandung, czyli Piaskowo. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Czy fabryka stała tam, nie wiemy.
+1 października 1906 roku zaczęła działać firma braci Emila i Paula Bergemannów. Nazywała się „Fabryka cegły wapienno-piaskowej Kaldau”. Obu zapisano jako dzierżawców, najpewniej właśnie tej fabryki. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LMKP7F5YXF6K3BL4ZJKF6EYEK5HIZQBC?issuepage=25) Do takiej cegły potrzebny jest piasek, a nie glina. Osada na polach wsi nazywała się właśnie Sandung, czyli Piaskowo. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Czy fabryka stała tam, nie wiemy.
 
 ### Narzędzie do gwoździ
 
@@ -308,17 +310,17 @@ W 1910 roku Adolf Splettstößer zgłosił w urzędzie patentowym narzędzie 
 
 ### Trzydziestu na dwustu
 
-Na początku grudnia 1910 roku w [Człuchowie](https://adamzorib.github.io/czluchow/#bauernbund1910) przemawiał przywódca związku chłopów, po niemiecku Bauernbund. Zwolenników miał na sali około trzydziestu, a przeciwników ponad dwustu. Wśród tych, którzy ostro mu odpowiedzieli, był Schneider z Kaldau. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) Tak opisała to gazeta, która też była przeciw związkowi.
+Na początku grudnia 1910 roku w [Człuchowie](https://adamzorib.github.io/czluchow/#bauernbund1910) przemawiał przywódca związku chłopów, po niemiecku Bauernbund. Zwolenników miał na sali około trzydziestu, a przeciwników ponad dwustu. Wśród tych, którzy ostro mu odpowiedzieli, był Schneider z Kaldau. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) Tak opisała to gazeta, która też była przeciw związkowi.
 
 ### Pies Lux
 
-Jesienią 1912 roku ktoś co noc kradł owoce gospodarzowi Sch. z Kołdowa. Pewnego wieczoru gospodarz strzelał, żeby odstraszyć złodziei. Potem, któregoś ranka, zobaczył, że wszystkie jego drzewa owocowe są spiłowane. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5)
+Jesienią 1912 roku ktoś co noc kradł owoce gospodarzowi Sch. z Kołdowa. Pewnego wieczoru gospodarz strzelał, żeby odstraszyć złodziei. Potem, któregoś ranka, zobaczył, że wszystkie jego drzewa owocowe są spiłowane. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5)
 
-Policja sprowadziła psa z Tucholi. Nazywał się Lux i pomógł już wyjaśnić wiele kradzieży. Pobiegł przez pola do zagrody gospodarza Krämera i tam obszczekał parobka. Parobek długo zaprzeczał, ale podobno w końcu się przyznał. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5) Jaką dostał karę, nie wiemy.
+Policja sprowadziła psa z Tucholi. Nazywał się Lux i pomógł już wyjaśnić wiele kradzieży. Pobiegł przez pola do zagrody gospodarza Krämera i tam obszczekał parobka. Parobek długo zaprzeczał, ale podobno w końcu się przyznał. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5) Jaką dostał karę, nie wiemy.
 
 ![„Lux” na tropie](assets/u_lux1912.webp)
 
-Wiadomość o spiłowanych drzewach i psie z Tucholi. Kaldau to Kołdowo. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5)
+Wiadomość o spiłowanych drzewach i psie z Tucholi. Kaldau to Kołdowo. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5)
 
 ### Czterysta metrów od celu
 
@@ -332,9 +334,9 @@ Sprawozdanie w wiedeńskim piśmie lotniczym. Na liście wyników pierwsza jest
 
 ### Halo, numer 1
 
-W 1898 roku można już było zadzwonić z Kołdowa do ponad trzydziestu miejscowości. Trzy minuty kosztowały 25 fenigów, jeśli było do nich najwyżej 50 kilometrów. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+W 1898 roku można już było zadzwonić z Kołdowa do ponad trzydziestu miejscowości. Trzy minuty kosztowały 25 fenigów, jeśli było do nich najwyżej 50 kilometrów. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
-W książce telefonicznej z 1914 roku numer 1 w Człuchowie ma browar R. Leya w Kaldau. Dopiero numer 2 ma landratura, czyli urząd powiatowy, również „Kaldau”. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up) Browar był w księdze sądu od marca 1892 roku. Należał wtedy do Rudolpha Leya. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3KAYW563S52XYRZBZR2FYZTA3KCLUQ7Z?issuepage=18) W 1914 roku miasto i wieś były już zrośnięte.
+W książce telefonicznej z 1914 roku numer 1 w Człuchowie ma browar R. Leya w Kaldau. Dopiero numer 2 ma landratura, czyli urząd powiatowy, również „Kaldau”. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up) Browar był w księdze sądu od marca 1892 roku. Należał wtedy do Rudolpha Leya. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3KAYW563S52XYRZBZR2FYZTA3KCLUQ7Z?issuepage=18) W 1914 roku miasto i wieś były już zrośnięte.
 
 ![Numer 1: browar](assets/telefony1914.webp)
 
@@ -342,67 +344,67 @@ Dwa fragmenty tej samej szpalty książki telefonicznej. [40](https://archive.or
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 168 wpisów z miejscem Kaldau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Kladau. To 143 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 33 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 168 wpisów z miejscem Kaldau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Kladau. To 143 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 33 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [86](https://doi.org/10.5281/zenodo.18330751)
 
-Oto te nazwiska. Na listach z 1914 roku: Wilhelm Voß. Z 1915 roku: Paul Fritz, Karl Krack, Theod. Wenzel, Ignatz Erdmanzyk, Wilhelm Fahr, Walter Markert, Franz Schreiber, Wilhelm Krause. Z 1916 roku: Rudolf Fahr, Franz Rahmel, Wilhelm Bartmann, Wilhelm Giese II, Gustav Kraemer, Georg Schramm. Z 1917 roku: Albert Bree, Paul Köllen, August Semrau, Otto Splett, Gustav Dobrindt, Johann Rehwinkel, Gustav Schmidt. Z 1918 roku: Karl Balkau, Otto Jahnke, Karl Heinke, Theodor Schmidt, Paul Fedtke, Josef Erdmanczyk, Paul Schmelter, Aloys Zander, Albert Gerschke, Wilhelm Körn. Z 1919 roku: Rolf Scheffer. [85](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1914 roku: Wilhelm Voß. Z 1915 roku: Paul Fritz, Karl Krack, Theod. Wenzel, Ignatz Erdmanzyk, Wilhelm Fahr, Walter Markert, Franz Schreiber, Wilhelm Krause. Z 1916 roku: Rudolf Fahr, Franz Rahmel, Wilhelm Bartmann, Wilhelm Giese II, Gustav Kraemer, Georg Schramm. Z 1917 roku: Albert Bree, Paul Köllen, August Semrau, Otto Splett, Gustav Dobrindt, Johann Rehwinkel, Gustav Schmidt. Z 1918 roku: Karl Balkau, Otto Jahnke, Karl Heinke, Theodor Schmidt, Paul Fedtke, Josef Erdmanczyk, Paul Schmelter, Aloys Zander, Albert Gerschke, Wilhelm Körn. Z 1919 roku: Rolf Scheffer. [86](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
-Emil Wenk z 21. rezerwowego pułku piechoty był ranny na dwóch listach, w styczniu i w kwietniu 1915 roku. W listopadzie 1917 roku to nazwisko jest wśród rannych trzeci raz. [85](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+Emil Wenk z 21. rezerwowego pułku piechoty był ranny na dwóch listach, w styczniu i w kwietniu 1915 roku. W listopadzie 1917 roku to nazwisko jest wśród rannych trzeci raz. [86](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ### Nadleśniczy z Lindenbergu
 
-W grudniu 1917 roku gazeta podała, że zmarł nadleśniczy Hutterot. Kierował nadleśnictwem Lindenberg, dziś Skórzewo, w lesie niedaleko Kołdowa. Był też majorem artylerii obrony krajowej i miał Krzyż Żelazny. Zmarł na ciężką chorobę, której nabawił się na wojnie. Miał 56 lat. Gazeta napisała, że znano go daleko poza powiatem. [154](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
+W grudniu 1917 roku gazeta podała, że zmarł nadleśniczy Hutterot. Kierował nadleśnictwem Lindenberg, dziś Skórzewo, w lesie niedaleko Kołdowa. Był też majorem artylerii obrony krajowej i miał Krzyż Żelazny. Zmarł na ciężką chorobę, której nabawił się na wojnie. Miał 56 lat. Gazeta napisała, że znano go daleko poza powiatem. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
 
 ### Cztery puszki konserw
 
-W czerwcu 1918 roku gazeta opisała kradzież w Kołdowie. Sołtysowi Leistikowowi, byłemu kapitanowi, zginęły cztery puszki konserw. Szukał ich sierżant policji Krüger z psem, który nazywał się Puff. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1) W 1896 roku kasjerem leśnym był tu Leistikow, też dawny kapitan. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_038_257479/page/n6) To najpewniej ten sam człowiek.
+W czerwcu 1918 roku gazeta opisała kradzież w Kołdowie. Sołtysowi Leistikowowi, byłemu kapitanowi, zginęły cztery puszki konserw. Szukał ich sierżant policji Krüger z psem, który nazywał się Puff. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1) W 1896 roku kasjerem leśnym był tu Leistikow, też dawny kapitan. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_038_257479/page/n6) To najpewniej ten sam człowiek.
 
-Ślad prowadził do rodziny Kolatzki. Krüger zrobił tam rewizję razem z żandarmem Pommeranzem z [Ględowa](https://adamzorib.github.io/gledowo/). Znaleźli tyle wojskowych rzeczy, że zapełniłyby cały wóz. Była to głównie tkanina do balonów. Według gazety te rzeczy były kradzione i warte kilka tysięcy marek. Pani Kolatzki powiedziała, że wszystko dostała od syna z frontu. Syn służył w oddziale balonowym. Rzeczy zajęto. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1) Czy znalazły się też konserwy i czy kogoś ukarano, gazeta nie napisała.
+Ślad prowadził do rodziny Kolatzki. Krüger zrobił tam rewizję razem z żandarmem Pommeranzem z [Ględowa](https://adamzorib.github.io/gledowo/). Znaleźli tyle wojskowych rzeczy, że zapełniłyby cały wóz. Była to głównie tkanina do balonów. Według gazety te rzeczy były kradzione i warte kilka tysięcy marek. Pani Kolatzki powiedziała, że wszystko dostała od syna z frontu. Syn służył w oddziale balonowym. Rzeczy zajęto. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1) Czy znalazły się też konserwy i czy kogoś ukarano, gazeta nie napisała.
 
 ![Pies Puff szuka konserw](assets/u_puff1918.webp)
 
-Wiadomość z Chojnic z 23 czerwca 1918 roku. Pies policji szuka czterech puszek z Kołdowa i trafia na skład wojskowych rzeczy. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1)
+Wiadomość z Chojnic z 23 czerwca 1918 roku. Pies policji szuka czterech puszek z Kołdowa i trafia na skład wojskowych rzeczy. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1)
 
-Puff był psem policji w Chojnicach. W styczniu 1918 roku sam został skradziony. Gazeta uznała, że to smutne i śmieszne zarazem: pies łapie złodziei, a sam dał się ukraść. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_023_170308/page/n1) Musiał się szybko odnaleźć, bo 31 stycznia pojechał z Krügerem aż do Oliwy. Gazeta napisała, że jego sława chyba powoli rozchodzi się po całej prowincji. [157](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_029_170314/page/n1)
+Puff był psem policji w Chojnicach. W styczniu 1918 roku sam został skradziony. Gazeta uznała, że to smutne i śmieszne zarazem: pies łapie złodziei, a sam dał się ukraść. [157](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_023_170308/page/n1) Musiał się szybko odnaleźć, bo 31 stycznia pojechał z Krügerem aż do Oliwy. Gazeta napisała, że jego sława chyba powoli rozchodzi się po całej prowincji. [158](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_029_170314/page/n1)
 
 ## 1918–1945 · Podania i strzały
 
 ### Część miasta
 
-W 1892 roku mówiono już o przyłączeniu Kaldau do Człuchowa. Sejmik powiatowy miał się tym zająć 1 października. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) Gazeta opisała potem jego uchwały, ale o Kaldau nie wspomniała. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) We wrześniu 1901 roku miasto wróciło do sprawy. Nie chciało całej wsi, tylko tej części, która stykała się z miastem. Stały tam starostwo, poczta, kasa leśna, browar i kilka willi. Mieszkali w nich sędziowie i urzędnicy, którzy płacili dobre podatki. Wieś chciała za nich odszkodowania. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4) Wieś weszła do miasta dopiero po pierwszej wojnie światowej. [46](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) Niemiecka Wikipedia podaje rok 1923. [109](https://de.wikipedia.org/wiki/Kreis_Schlochau) W kalendarzu na 1927 rok urząd stanu cywilnego nazywa się już „Schlochau mit Kaldau”. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) Wieś zachowała szkołę. W 1927 roku uczyło się w niej 124 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
+W 1892 roku mówiono już o przyłączeniu Kaldau do Człuchowa. Sejmik powiatowy miał się tym zająć 1 października. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) Gazeta opisała potem jego uchwały, ale o Kaldau nie wspomniała. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) We wrześniu 1901 roku miasto wróciło do sprawy. Nie chciało całej wsi, tylko tej części, która stykała się z miastem. Stały tam starostwo, poczta, kasa leśna, browar i kilka willi. Mieszkali w nich sędziowie i urzędnicy, którzy płacili dobre podatki. Wieś chciała za nich odszkodowania. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4) Wieś weszła do miasta dopiero po pierwszej wojnie światowej. [46](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146) Niemiecka Wikipedia podaje rok 1923. [110](https://de.wikipedia.org/wiki/Kreis_Schlochau) W kalendarzu na 1927 rok urząd stanu cywilnego nazywa się już „Schlochau mit Kaldau”. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) Wieś zachowała szkołę. W 1927 roku uczyło się w niej 124 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
 
 ![Co stało w tej części wsi](assets/u_kaldau1901.webp)
 
-Wiadomość z Człuchowa z 4 września 1901 roku. Wymienia starostwo, pocztę, kasę leśną, browar i wille. Złożona z dwóch szpalt gazety. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4)
+Wiadomość z Człuchowa z 4 września 1901 roku. Wymienia starostwo, pocztę, kasę leśną, browar i wille. Złożona z dwóch szpalt gazety. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4)
 
-30 września 1921 roku mieszkańcy uchwalili statut spółdzielni, która miała sprowadzać do Kaldau prąd i rozdzielać go między członków. W zarządzie byli Gustav Dennin, Max Krämer, Robert Rosenkranz i Paul Schlaak. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31) We wrześniu 1925 roku berlińska gazeta pisała już o „dzielnicy Kaldau”. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
+30 września 1921 roku mieszkańcy uchwalili statut spółdzielni, która miała sprowadzać do Kaldau prąd i rozdzielać go między członków. W zarządzie byli Gustav Dennin, Max Krämer, Robert Rosenkranz i Paul Schlaak. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31) We wrześniu 1925 roku berlińska gazeta pisała już o „dzielnicy Kaldau”. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
 
 ### Nowe nazwisko
 
-Czterej mężczyźni z okolicy nazywali się Schwanz. Po niemiecku to ogon, ale słowo ma też wulgarne znaczenie. Od 19 lipca 1920 roku wolno im było nazywać się Schwanitz. Byli to majster budowlany Julius Eduard z Kaldau, szewc Karl Wilhelm i krawiec Heinrich Johann z Człuchowa oraz przedsiębiorca budowlany Johann Hermann z Ględowa. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8) Dlaczego chcieli zmiany, urząd nie podał. W 1922 roku Julius Schwanitz założył firmę budowlaną ze wspólnikiem z [Dębnicy](https://adamzorib.github.io/debnica/#kasa1921). [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38)
+Czterej mężczyźni z okolicy nazywali się Schwanz. Po niemiecku to ogon, ale słowo ma też wulgarne znaczenie. Od 19 lipca 1920 roku wolno im było nazywać się Schwanitz. Byli to majster budowlany Julius Eduard z Kaldau, szewc Karl Wilhelm i krawiec Heinrich Johann z Człuchowa oraz przedsiębiorca budowlany Johann Hermann z Ględowa. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8) Dlaczego chcieli zmiany, urząd nie podał. W 1922 roku Julius Schwanitz założył firmę budowlaną ze wspólnikiem z [Dębnicy](https://adamzorib.github.io/debnica/#kasa1921). [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38)
 
-Dwa dni przed Schwanitzami nowe nazwisko dostał też porucznik marynarki Schultz z Kilonii. Urodził się w Kaldau 13 stycznia 1896 roku. Odtąd nazywał się Schultz-Kalau. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FNBATQH4TUBSD7QKMGBASZIQSSJOAWYP?issuepage=8) Brzmi to prawie jak nazwa jego wsi. Czy o to chodziło, nie wiemy.
+Dwa dni przed Schwanitzami nowe nazwisko dostał też porucznik marynarki Schultz z Kilonii. Urodził się w Kaldau 13 stycznia 1896 roku. Odtąd nazywał się Schultz-Kalau. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FNBATQH4TUBSD7QKMGBASZIQSSJOAWYP?issuepage=8) Brzmi to prawie jak nazwa jego wsi. Czy o to chodziło, nie wiemy.
 
 ### „Halt!” pod synagogą
 
-W nocy po wyborze Hindenburga na prezydenta, wiosną 1925 roku, nacjonaliści chodzili po Człuchowie i śpiewali o swastyce na hełmie. Część z nich mieszkała w Kaldau. Ci, którzy wracali do Kaldau, przechodzili obok synagogi. Padło „Halt!” i na komendę wybito w niej okna. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
+W nocy po wyborze Hindenburga na prezydenta, wiosną 1925 roku, nacjonaliści chodzili po Człuchowie i śpiewali o swastyce na hełmie. Część z nich mieszkała w Kaldau. Ci, którzy wracali do Kaldau, przechodzili obok synagogi. Padło „Halt!” i na komendę wybito w niej okna. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
 
 ![„Mißbrauch der Amnestie”](assets/u_halt1925.webp)
 
-Po polsku: nadużycie amnestii. Początek artykułu w berlińskiej gazecie z 2 września 1925 roku. Są w nim Kaldau i komenda „Halt!”. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
+Po polsku: nadużycie amnestii. Początek artykułu w berlińskiej gazecie z 2 września 1925 roku. Są w nim Kaldau i komenda „Halt!”. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
 
-Pięciu młodych ludzi stanęło przed sądem. W śledztwie mówili, że nie pamiętają, co robili, kiedy brzęczały szyby. Sąd w Pile umorzył sprawę. Uznał, że wybicie okien było częścią walki politycznej i obejmuje je amnestia. Berlińska gazeta nazwała to nadużyciem amnestii. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3) Więcej o tym jest w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#szyby1925).
+Pięciu młodych ludzi stanęło przed sądem. W śledztwie mówili, że nie pamiętają, co robili, kiedy brzęczały szyby. Sąd w Pile umorzył sprawę. Uznał, że wybicie okien było częścią walki politycznej i obejmuje je amnestia. Berlińska gazeta nazwała to nadużyciem amnestii. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3) Więcej o tym jest w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#szyby1925).
 
 ### Bracia ze strzelbami
 
-W 1927 roku w lesie Lindenberg ktoś kłusował. Nieraz słychać było strzały. Pewnego wieczoru sekretarz leśny Sauerbrey i syn leśniczego, Horst Lehmann, poszli czatować. O wpół do ósmej stanęli na polach Kaldau. [75](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
+W 1927 roku w lesie Lindenberg ktoś kłusował. Nieraz słychać było strzały. Pewnego wieczoru sekretarz leśny Sauerbrey i syn leśniczego, Horst Lehmann, poszli czatować. O wpół do ósmej stanęli na polach Kaldau. [76](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
 
-Koło ósmej Sauerbrey zobaczył w krzakach Roberta Kujawskiego ze strzelbą. Za nim szedł brat Franz, też z bronią gotową do strzału. Sauerbrey zawołał trzy razy. Robert próbował się schować, a Franz wyglądał, jakby składał się do strzału. Wtedy Sauerbrey strzelił i trafił Roberta w pośladek. Franz uciekał, ale Lehmann go dogonił i rozbroił. Znaleziono przy nim nóż z sierścią sarny i krwią. [75](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
+Koło ósmej Sauerbrey zobaczył w krzakach Roberta Kujawskiego ze strzelbą. Za nim szedł brat Franz, też z bronią gotową do strzału. Sauerbrey zawołał trzy razy. Robert próbował się schować, a Franz wyglądał, jakby składał się do strzału. Wtedy Sauerbrey strzelił i trafił Roberta w pośladek. Franz uciekał, ale Lehmann go dogonił i rozbroił. Znaleziono przy nim nóż z sierścią sarny i krwią. [76](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
 
 ![Bracia ze strzelbami](assets/klusownicy1927.webp)
 
-Pismo leśników o braciach Kujawskich. Notatka była na dwóch stronach, tu złożono je razem. [75](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
+Pismo leśników o braciach Kujawskich. Notatka była na dwóch stronach, tu złożono je razem. [76](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
 
-Policja przeszukała potem dom i aresztowała jeszcze jednego brata. Rannego odwieziono do szpitala. [75](https://archive.org/details/deutsche-forst-zeitung-422/page/n76) Tak opisało to pismo leśników. Wersji braci nie znamy.
+Policja przeszukała potem dom i aresztowała jeszcze jednego brata. Rannego odwieziono do szpitala. [76](https://archive.org/details/deutsche-forst-zeitung-422/page/n76) Tak opisało to pismo leśników. Wersji braci nie znamy.
 
 ### Diabeł na świni
 
@@ -412,7 +414,7 @@ Rosina Wollschläger opowiedziała o skarbie. Zakopali go pod starą gruszą fr
 
 Gerhard Maser opowiedział o człowieku, który przyjechał z Ameryki z pieniędzmi odwiedzić krewnych. Gdy wracał, przy moście Zillnitz pękł dyszel wozu. Poszli do lasu wybrać drzewo na nowy. Woźnica wiedział o pieniądzach. Zabił go siekierą. „Od tego czasu przy moście Zillnitz straszy”. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
 
-Strumyk, nad którym stał ten most, ma bardzo starą nazwę. Już w 1351 roku komtur wymienił w dokumencie młyna w [Krępsku](https://adamzorib.github.io/krepsk/) strumyk „Czilnitz”. [67](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej ten sam. Dziś to Silnica. Płynie przez Kołdowo i wpada do jeziora w Krępsku. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
+Strumyk, nad którym stał ten most, ma bardzo starą nazwę. Już w 1351 roku komtur wymienił w dokumencie młyna w [Krępsku](https://adamzorib.github.io/krepsk/) strumyk „Czilnitz”. [68](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej ten sam. Dziś to Silnica. Płynie przez Kołdowo i wpada do jeziora w Krępsku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
 
 W trzeciej opowieści chłop z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) spotyka na drodze nagiego, owłosionego człowieka. Ten prosi: gdy będziesz wracał, przywieź mi ubranie. Chłop odmawia. W domu padają mu konie. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
 
@@ -422,7 +424,7 @@ Opowieści uczniów z Kaldau w kalendarzu powiatowym. [43](https://www.digital
 
 ### W pasie granicznym
 
-Wzdłuż granicy z Polską ciągnął się pas, w którym obowiązywały osobne przepisy celne. W lipcu 1930 roku urzędowa gazeta opisała na nowo jego skraj. Biegł szosą przez Lisewo i Kaldau do Człuchowa. Przy nazwie Kaldau dopisano: „włącznie”. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) Cała wieś leżała więc w pasie.
+Wzdłuż granicy z Polską ciągnął się pas, w którym obowiązywały osobne przepisy celne. W lipcu 1930 roku urzędowa gazeta opisała na nowo jego skraj. Biegł szosą przez Lisewo i Kaldau do Człuchowa. Przy nazwie Kaldau dopisano: „włącznie”. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) Cała wieś leżała więc w pasie.
 
 ### Strzały po gospodzie
 
@@ -430,27 +432,27 @@ W sierpniu 1932 roku, w czasie walk między partiami, siedemdziesięcioletni 
 
 ### Wywiezieni do Auschwitz i Warszawy
 
-Alex Sommerfeld urodził się 17 kwietnia 1879 roku w Kaldau. Jeden opis dodaje „koło Człuchowa”, [129](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg) drugi „w Poznańskiem”, najpewniej przez pomyłkę. [128](https://www.stolpersteine-berlin.de/de/prenzlauer-allee/15/alex-sommerfeld) W Berlinie był handlarzem. Był Żydem, więc w czasie wojny kazano mu pracować przymusowo. Trafił do warsztatu dla niewidomych Ottona Weidta. Wciągał tam włosie do szczotek za 22 marki tygodniowo. Weidt zdobywał dla swoich robotników jedzenie i niektórych przez jakiś czas uchronił przed wywózką. [129](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg) 9 grudnia 1942 roku Sommerfelda i jego żonę Rosę wywieziono do Auschwitz i tam zamordowano. Sprzęty z mieszkania wyceniono na 103 marki. Pieniądze wzięło państwo. [128](https://www.stolpersteine-berlin.de/de/prenzlauer-allee/15/alex-sommerfeld)
+Alex Sommerfeld urodził się 17 kwietnia 1879 roku w Kaldau. Jeden opis dodaje „koło Człuchowa”, [130](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg) drugi „w Poznańskiem”, najpewniej przez pomyłkę. [129](https://www.stolpersteine-berlin.de/de/prenzlauer-allee/15/alex-sommerfeld) W Berlinie był handlarzem. Był Żydem, więc w czasie wojny kazano mu pracować przymusowo. Trafił do warsztatu dla niewidomych Ottona Weidta. Wciągał tam włosie do szczotek za 22 marki tygodniowo. Weidt zdobywał dla swoich robotników jedzenie i niektórych przez jakiś czas uchronił przed wywózką. [130](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg) 9 grudnia 1942 roku Sommerfelda i jego żonę Rosę wywieziono do Auschwitz i tam zamordowano. Sprzęty z mieszkania wyceniono na 103 marki. Pieniądze wzięło państwo. [129](https://www.stolpersteine-berlin.de/de/prenzlauer-allee/15/alex-sommerfeld)
 
-W Kołdowie urodziły się najpewniej też trzy osoby wywiezione w kwietniu 1942 roku do getta w Warszawie. Listy podają samo „Kaldau”. Isidora Weilego znamy z [kroniki Człuchowa](https://adamzorib.github.io/czluchow/#weile). Recha Leopold z domu Kirsch była wcześniej w obozie pracy leśnej w Treplinie. [130](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) Selma Schwarz z domu Vansburger mieszkała z mężem w Teltow pod Berlinem. Mąż urodził się w Człuchowie. [131](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) Późniejszych wiadomości o Resze i Selmie nie znaleźliśmy.
+W Kołdowie urodziły się najpewniej też trzy osoby wywiezione w kwietniu 1942 roku do getta w Warszawie. Listy podają samo „Kaldau”. Isidora Weilego znamy z [kroniki Człuchowa](https://adamzorib.github.io/czluchow/#weile). Recha Leopold z domu Kirsch była wcześniej w obozie pracy leśnej w Treplinie. [131](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) Selma Schwarz z domu Vansburger mieszkała z mężem w Teltow pod Berlinem. Mąż urodził się w Człuchowie. [132](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) Późniejszych wiadomości o Resze i Selmie nie znaleźliśmy.
 
 ### Obóz, którego nie ma na mapie
 
 20 lutego 1945 roku samolot sfotografował Człuchów. Niecały kilometr na północny zachód od miasta, przy szosie do Kaldau, widać baraki ustawione w półkole wokół placu apelowego. Badacze zdjęć lotniczych zauważyli, że obozu nie ma ani na planie miasta, ani na mapie z 1943 roku. Czyj był, nie piszą. [46](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146)
 
-Tydzień później Człuchów zajęła radziecka 19. Armia. Radziecka historia tej bitwy podaje 26 lutego, a kalendarz w polskiej gazecie 27 lutego. [65](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+Tydzień później Człuchów zajęła radziecka 19. Armia. Radziecka historia tej bitwy podaje 26 lutego, a kalendarz w polskiej gazecie 27 lutego. [66](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## Od 1945 · Przedmieście, które znów jest wsią
 
 ### Przedmieście rolnicze
 
-Po wojnie Kałdowo zostało najpierw przy mieście. Spis nazw z 1948 roku podaje: „Kałdowo – przedm. roln.”. [48](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W listopadzie 1958 roku 768 hektarów „osiedla Kałdowo” leżało jeszcze w granicach Człuchowa. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958) W wykazie dróg z końca 1966 roku droga z Kałdowa do Płaszczycy zaczyna się jeszcze w Człuchowie. [97](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341) 1 stycznia 1969 roku wieś wyłączono z miasta i włączono do gromady Chrząstowo. [148](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) W grudniu 1972 roku zapisano Kołdowo do nowej gminy Chrząstowo z siedzibą w Człuchowie. [51](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536) Nazwę zapisywano różnie, raz Kałdowo, raz Kołdowo. [49](https://polona.pl/preview/006e8dc1-4970-4417-b9f1-fbfce0f74f8a) [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
+Po wojnie Kałdowo zostało najpierw przy mieście. Spis nazw z 1948 roku podaje: „Kałdowo – przedm. roln.”. [48](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W listopadzie 1958 roku 768 hektarów „osiedla Kałdowo” leżało jeszcze w granicach Człuchowa. [97](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958) W wykazie dróg z końca 1966 roku droga z Kałdowa do Płaszczycy zaczyna się jeszcze w Człuchowie. [98](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341) 1 stycznia 1969 roku wieś wyłączono z miasta i włączono do gromady Chrząstowo. [149](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) W grudniu 1972 roku zapisano Kołdowo do nowej gminy Chrząstowo z siedzibą w Człuchowie. [51](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536) Nazwę zapisywano różnie, raz Kałdowo, raz Kołdowo. [49](https://polona.pl/preview/006e8dc1-4970-4417-b9f1-fbfce0f74f8a) [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
 
 ### Siano i len
 
-Jesienią 1965 roku gazeta chwaliła zespół, który uprawiał łąki w Kałdowie. Zebrał dużo siana. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66067)
+Jesienią 1965 roku gazeta chwaliła zespół, który uprawiał łąki w Kałdowie. Zebrał dużo siana. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66067)
 
-Był tu też punkt skupu słomy lnianej. Należał do koszalińskich zakładów lniarskich „Płytolen”. W sierpniu 1967 roku kierownik punktu miał przyjmować robotników na czas skupu. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66705) Trzy lata później zakłady szukały kogoś, kto będzie woził len na trasie Kałdowo – [Biały Bór](https://adamzorib.github.io/bialy-bor/). To czterdzieści kilometrów. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70591)
+Był tu też punkt skupu słomy lnianej. Należał do koszalińskich zakładów lniarskich „Płytolen”. W sierpniu 1967 roku kierownik punktu miał przyjmować robotników na czas skupu. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66705) Trzy lata później zakłady szukały kogoś, kto będzie woził len na trasie Kałdowo – [Biały Bór](https://adamzorib.github.io/bialy-bor/). To czterdzieści kilometrów. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70591)
 
 ### Lina
 
@@ -458,15 +460,15 @@ W 1973 roku krowa Lina z tutejszego gospodarstwa zajęła trzecie miejsce w 
 
 ### Spór o cenę ziemniaków
 
-Rolnicy z Kołdowa, [Krępska](https://adamzorib.github.io/krepsk/) i [Stołczna](https://adamzorib.github.io/stolczno/#ziemniaki) od lat wozili ziemniaki do gorzelni w [Biskupnicy](https://adamzorib.github.io/biskupnica/). Należała ona do PGR-u [Wyczechy](https://adamzorib.github.io/wyczechy/), czyli państwowego gospodarstwa. Zasada była prosta: kto przywiózł wcześniej, dostawał więcej. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
+Rolnicy z Kołdowa, [Krępska](https://adamzorib.github.io/krepsk/) i [Stołczna](https://adamzorib.github.io/stolczno/#ziemniaki) od lat wozili ziemniaki do gorzelni w [Biskupnicy](https://adamzorib.github.io/biskupnica/). Należała ona do PGR-u [Wyczechy](https://adamzorib.github.io/wyczechy/), czyli państwowego gospodarstwa. Zasada była prosta: kto przywiózł wcześniej, dostawał więcej. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
 
-Jesienią 1988 roku stało się odwrotnie. Lepiej zapłacono tym, którzy zwlekali. W dwa tygodnie cena wzrosła o połowę. Niektórzy mówili, że stracili po dwieście, trzysta tysięcy złotych i więcej. „Za co zostaliśmy skrzywdzeni?”, pytali w styczniu 1989 roku w gazecie. „Czy za lojalność względem partnera?” [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
+Jesienią 1988 roku stało się odwrotnie. Lepiej zapłacono tym, którzy zwlekali. W dwa tygodnie cena wzrosła o połowę. Niektórzy mówili, że stracili po dwieście, trzysta tysięcy złotych i więcej. „Za co zostaliśmy skrzywdzeni?”, pytali w styczniu 1989 roku w gazecie. „Czy za lojalność względem partnera?” [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
 
-Urząd odpowiedział, że zakład mógł zmienić cenę, a spór może rozstrzygnąć tylko sąd. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) Jak się skończył, nie wiemy.
+Urząd odpowiedział, że zakład mógł zmienić cenę, a spór może rozstrzygnąć tylko sąd. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) Jak się skończył, nie wiemy.
 
 ### Zuchy śpiewają
 
-W kwietniu 1989 roku w Człuchowie śpiewały zuchy, najmłodsi harcerze. Było ich prawie sto, z siedmiu miejscowości. Przyjechały też dzieci ze szkoły w Kołdowie. Wygrało [Ględowo](https://adamzorib.github.io/gledowo/). [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978)
+W kwietniu 1989 roku w Człuchowie śpiewały zuchy, najmłodsi harcerze. Było ich prawie sto, z siedmiu miejscowości. Przyjechały też dzieci ze szkoły w Kołdowie. Wygrało [Ględowo](https://adamzorib.github.io/gledowo/). [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978)
 
 Szkoła w Kołdowie wtedy więc jeszcze działała. W 2008 roku już jej nie było. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82578) Kiedy ją zamknięto, nie wiemy.
 
@@ -474,7 +476,7 @@ Szkoła w Kołdowie wtedy więc jeszcze działała. W 2008 roku już jej nie 
 
 W czerwcu 2000 roku przy budowie gazociągu płomień cofnął się do butli z acetylenem. Mogła wybuchnąć, a odłamki poleciałyby na 150 metrów. Spawacze sami pojechali po strażaków. Ci polewali butlę wodą ponad dwadzieścia godzin. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59868)
 
-W październiku 2000 roku uroczyście puszczono gaz w Człuchowie i Ględowie. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) W Kołdowie zbudowano stację, która zmniejsza ciśnienie, i przyłącza do budynków. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) Rok później wójt powiedział: „Dwie wsie: Ględowo oraz Kołdowo mają już gaz”. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611)
+W październiku 2000 roku uroczyście puszczono gaz w Człuchowie i Ględowie. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) W Kołdowie zbudowano stację, która zmniejsza ciśnienie, i przyłącza do budynków. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) Rok później wójt powiedział: „Dwie wsie: Ględowo oraz Kołdowo mają już gaz”. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611)
 
 ### „Tak, żeby nie wygrać”
 
@@ -482,9 +484,9 @@ Józef Mikołajczyk przyjechał w okolice Człuchowa w sierpniu 1945 roku. So
 
 ### Dożynki i Zielone Świątki
 
-Na początku września 2005 roku, najpewniej w sobotę 3 września, w Kołdowie były dożynki. Plony, jak napisała gazeta, „nie były najlepsze”. Po mszy polowej goście jedli między innymi smalec ze skwarkami i kiszone ogórki. Koło Gospodyń Wiejskich sprzedało wszystkie losy na loterię. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
+Na początku września 2005 roku, najpewniej w sobotę 3 września, w Kołdowie były dożynki. Plony, jak napisała gazeta, „nie były najlepsze”. Po mszy polowej goście jedli między innymi smalec ze skwarkami i kiszone ogórki. Koło Gospodyń Wiejskich sprzedało wszystkie losy na loterię. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
 
-Dwa lata wcześniej kołdowianie zrobili na konkurs wieńców w [Dębnicy](https://adamzorib.github.io/debnica/#jubileusz) „stół obfitości”. Wyróżniał się wielkością. Pierwszą nagrodę dostały jednak wszystkie prace. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+Dwa lata wcześniej kołdowianie zrobili na konkurs wieńców w [Dębnicy](https://adamzorib.github.io/debnica/#jubileusz) „stół obfitości”. Wyróżniał się wielkością. Pierwszą nagrodę dostały jednak wszystkie prace. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
 
 W 2006 roku na Zielone Świątki kilkanaście kół gospodyń gotowało tu potrawy z makaronu. Drwale mieli swój konkurs, a sołtysi z przewodniczącymi kół gospodyń ścigali się w piłowaniu. Ksiądz, który był w jury, przyznał: „Nie pamiętam, kiedy tak dobrze jadłem”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81586)
 
@@ -494,7 +496,7 @@ Sylwester Kudźma z Kołdowa badał w Irlandii lasery. W lutym 2006 roku o 
 
 ### „Grzymałówka”
 
-W marcu 2007 roku gazeta pokazała wielki głaz na leśnym parkingu. Stał przy asfaltowej drodze, która przecina las między trasami z Człuchowa do [Polnicy](https://adamzorib.github.io/polnica/) i z Kołdowa do [Przechlewa](https://adamzorib.github.io/przechlewo/). O jej budowę zabiegał Tadeusz Grzymała, nadleśniczy w latach 1950–1981. Dlatego przylgnęła do niej nazwa „grzymałówka”. Po jego śmierci leśnicy z Człuchowa postawili tu kamień z tablicą. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044)
+W marcu 2007 roku gazeta pokazała wielki głaz na leśnym parkingu. Stał przy asfaltowej drodze, która przecina las między trasami z Człuchowa do [Polnicy](https://adamzorib.github.io/polnica/) i z Kołdowa do [Przechlewa](https://adamzorib.github.io/przechlewo/). O jej budowę zabiegał Tadeusz Grzymała, nadleśniczy w latach 1950–1981. Dlatego przylgnęła do niej nazwa „grzymałówka”. Po jego śmierci leśnicy z Człuchowa postawili tu kamień z tablicą. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044)
 
 ### Obwodnica i pożar obory
 
@@ -508,27 +510,29 @@ We wrześniu 2008 roku mieszkańcy dostali pieniądze na miejsce spotkań nad j
 
 ### Babcia sąsiadka
 
-W 2009 roku siedemnaścioro dzieci z Dąbek dostało na Dzień Dziecka paczki. Były w nich zabawki, książki i słodycze. Rzeczy do paczek zebrała od ludzi i sponsorów kobieta, która pracowała dawniej w przedszkolu w Kołdowie. Nazywano ją „babcią sąsiadką”. „To dzieci moich wychowanków”, mówiła. Gazeta zapytała, co byłoby najlepszym prezentem. Dzieci odpowiedziały chórem, że plac zabaw. „Do Kołdowa mamy za daleko”, wyjaśniły. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357)
+W 2009 roku siedemnaścioro dzieci z Dąbek dostało na Dzień Dziecka paczki. Były w nich zabawki, książki i słodycze. Rzeczy do paczek zebrała od ludzi i sponsorów kobieta, która pracowała dawniej w przedszkolu w Kołdowie. Nazywano ją „babcią sąsiadką”. „To dzieci moich wychowanków”, mówiła. Gazeta zapytała, co byłoby najlepszym prezentem. Dzieci odpowiedziały chórem, że plac zabaw. „Do Kołdowa mamy za daleko”, wyjaśniły. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357)
 
-Rok później gazeta pisała o mieszkance Dąbek, która skończyła sto lat. Miała dwie córki, dwanaścioro wnucząt, 25 prawnucząt i 17 praprawnucząt. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
+Rok później gazeta pisała o mieszkance Dąbek, która skończyła sto lat. Miała dwie córki, dwanaścioro wnucząt, 25 prawnucząt i 17 praprawnucząt. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
 
 ### Truskawki z wołowiną
 
-W lutym 2010 roku gazeta wydrukowała przepis gospodyni z Kołdowa na sałatkę z truskawek z wołowiną. Truskawki trudno było wtedy kupić, więc radziła poczekać, aż pojawią się w sprzedaży. Kiedy panie z koła zrobiły tę sałatkę pierwszy raz, bardzo im smakowała. „Musiałyśmy ją same przed sobą chować, by nie została zjedzona przed pokazem”, opowiadała. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) Tydzień później inna gospodyni z Kołdowa polecała na Wielkanoc pasztet z królika i jaskółcze gniazda. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82616)
+W lutym 2010 roku gazeta wydrukowała przepis gospodyni z Kołdowa na sałatkę z truskawek z wołowiną. Truskawki trudno było wtedy kupić, więc radziła poczekać, aż pojawią się w sprzedaży. Kiedy panie z koła zrobiły tę sałatkę pierwszy raz, bardzo im smakowała. „Musiałyśmy ją same przed sobą chować, by nie została zjedzona przed pokazem”, opowiadała. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) Tydzień później inna gospodyni z Kołdowa polecała na Wielkanoc pasztet z królika i jaskółcze gniazda. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82616)
 
 ### Strumień i rury
 
-W 2009 roku w Kołdowie, Piaskowie, Dąbkach i Nowosiółkach budowano kanalizację. Miała ponad osiemnaście kilometrów. Wójt mówił, że strumień, który płynie przez wieś, jest mocno zanieczyszczony, a wpada do jeziora Krępsk. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) W czerwcu 2010 roku gmina podała, że kończy budowę. Z nowych rur miało korzystać siedemset osób. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
+W 2009 roku w Kołdowie, Piaskowie, Dąbkach i Nowosiółkach budowano kanalizację. Miała ponad osiemnaście kilometrów. Wójt mówił, że strumień, który płynie przez wieś, jest mocno zanieczyszczony, a wpada do jeziora Krępsk. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) W czerwcu 2010 roku gmina podała, że kończy budowę. Z nowych rur miało korzystać siedemset osób. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
 
 ### Dziś
 
-Pod koniec 2025 roku gmina naliczyła w Kołdowie 586 mieszkańców. [70](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) W spisie z 2021 roku jest ich 1094. [61](https://www.polskawliczbach.pl/wies_Koldowo) Różnica bierze się najpewniej stąd, że spis doliczył osady wokół wsi.
+Pod koniec 2025 roku gmina naliczyła w Kołdowie 586 mieszkańców. [71](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) W spisie z 2021 roku jest ich 1094. [61](https://www.polskawliczbach.pl/wies_Koldowo) Różnica bierze się najpewniej stąd, że spis doliczył osady wokół wsi.
 
-W Skórzewie, w lesie niedaleko wsi, nad stawkiem przy osadzie nadleśnictwa rośnie gruby dąb. Stoi na dawnej grobli. Ma 480 centymetrów w obwodzie i od 29 listopada 1980 roku jest pomnikiem przyrody. [159](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf)
+W Skórzewie, w lesie niedaleko wsi, nad stawkiem przy osadzie nadleśnictwa rośnie gruby dąb. Stoi na dawnej grobli. Ma 480 centymetrów w obwodzie i od 29 listopada 1980 roku jest pomnikiem przyrody. [160](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf)
 
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**1420** — Folwark Kaldenhof, najpewniej dzisiejsze Kołdowo. [65](https://www.digitale-sammlungen.de/de/view/bsb11039364?page=473)
 
 **1565** — Chłopi z Wierzchowa odrabiają tu pańszczyznę. [6](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
@@ -538,7 +542,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1789** — Karczma „na Kałdowie” zwana żydowską. [9](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
-**VIII 1823** — Rząd szuka dzierżawcy folwarków Schlochau i Kaldau na osiemnaście lat. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15)
+**VIII 1823** — Rząd szuka dzierżawcy folwarków Schlochau i Kaldau na osiemnaście lat. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15)
 
 **1829** — Rząd sprzedaje folwarki pod Człuchowem. [13](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=681)
 
@@ -546,9 +550,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1838** — Nowy Człuchów ma własną pieczęć. [16](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
-**16 I 1839** — Termin licytacji działki stolarza Königa. [71](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23)
+**16 I 1839** — Termin licytacji działki stolarza Königa. [72](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23)
 
-**28 II 1843** — Z Gryfic ucieka ułan wzięty do wojska w Kaldau. [73](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
+**28 II 1843** — Z Gryfic ucieka ułan wzięty do wojska w Kaldau. [74](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
 
 **1846** — 37 domów i 305 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=520)
 
@@ -556,125 +560,125 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1867** — Cała gmina ma już 1115 mieszkańców. [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-**15 VII 1868** — Złote gody leśniczego Borka i Marie Elisabeth Schmidt. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5)
+**15 VII 1868** — Złote gody leśniczego Borka i Marie Elisabeth Schmidt. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5)
 
-**4 XI 1875** — Unieważniony wybór landrata von Tepper-Laskiego. [81](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38)
+**4 XI 1875** — Unieważniony wybór landrata von Tepper-Laskiego. [82](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38)
 
 **1884** — Do Kaldau przenoszą nauczyciela Wagnera. [23](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=302)
 
 **V 1886** — Śmierć przy gospodzie i tyfus plamisty. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_121_139450/page/n2/mode/1up)
 
-**I 1887** — W powiatowej szkółce rośnie 126 tysięcy drzewek. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_008_152460/page/n2)
+**I 1887** — W powiatowej szkółce rośnie 126 tysięcy drzewek. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_008_152460/page/n2)
 
 **1887** — 275 uczniów i trzech nauczycieli. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
-**VIII 1887** — Syn ogrodnika Seydla idzie na jagody i nie wraca. [74](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
+**VIII 1887** — Syn ogrodnika Seydla idzie na jagody i nie wraca. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1)
 
 **IX 1890** — Ktoś otwiera grób na cmentarzu. [28](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
 
-**22 III 1892** — Browar Rudolpha Leya wpisany do księgi sądu. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3KAYW563S52XYRZBZR2FYZTA3KCLUQ7Z?issuepage=18)
+**22 III 1892** — Browar Rudolpha Leya wpisany do księgi sądu. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3KAYW563S52XYRZBZR2FYZTA3KCLUQ7Z?issuepage=18)
 
 **VI 1894** — Wojna o drogę nad jeziorem. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_143_246916/page/n4/mode/1up)
 
-**VIII 1895** — Klatte wygrywa konkurs gospodarstw. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+**VIII 1895** — Klatte wygrywa konkurs gospodarstw. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 **III 1896** — Zatrzymano Weilandtów tuż przed wyjazdem do Ameryki. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337755/page/n1/mode/1up)
 
-**lato 1896** — Parawany Agnes Markert na wystawie w Grudziądzu. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4)
+**lato 1896** — Parawany Agnes Markert na wystawie w Grudziądzu. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4)
 
-**1 X 1898** — Zapowiedziana zmiana: trzy kasy leśne w powiecie zamiast dwóch. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
+**1 X 1898** — Zapowiedziana zmiana: trzy kasy leśne w powiecie zamiast dwóch. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
 
 **13 X 1898** — Listonosz gasi ubranie na dziecku. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_243_259304)
 
-**XI 1898** — Kupiec Weinberg krytykuje w gazecie posła Hilgendorffa. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/67RSRYJM2CDCYV25GCNEZLQLNACYMHFY?issuepage=2)
+**XI 1898** — Kupiec Weinberg krytykuje w gazecie posła Hilgendorffa. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/67RSRYJM2CDCYV25GCNEZLQLNACYMHFY?issuepage=2)
 
 **1899** — Doba aresztu dla świadka Nehringa. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77462971/page/n1/mode/1up)
 
-**VII 1899** — Wściekły pies gryzie bydło i pasterza, najpewniej koło naszego Kołdowa. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1)
+**VII 1899** — Wściekły pies gryzie bydło i pasterza, najpewniej koło naszego Kołdowa. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1)
 
-**V 1900** — Kulerski z Kaldau ma uczyć muzyki w Człuchowie. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4)
+**V 1900** — Kulerski z Kaldau ma uczyć muzyki w Człuchowie. [147](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4)
 
-**IX 1901** — Miasto znowu chce przyłączyć część wsi. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4)
+**IX 1901** — Miasto znowu chce przyłączyć część wsi. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4)
 
-**4 XI 1902** — Pani Markert sprzedaje majątek za 153 000 marek. [144](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4)
+**4 XI 1902** — Pani Markert sprzedaje majątek za 153 000 marek. [145](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4)
 
-**23 III 1904** — Ogłoszenie: „mój mały majątek Kaldau” na sprzedaż. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15)
+**23 III 1904** — Ogłoszenie: „mój mały majątek Kaldau” na sprzedaż. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15)
 
-**7 XI 1905** — Sąd wpisuje firmę „Kaldauer Thonwerke” Helmutha Blumenthala. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRTEJCDPONEC5SWLLLNCKMPQP4V6VTRV?issuepage=30)
+**7 XI 1905** — Sąd wpisuje firmę „Kaldauer Thonwerke” Helmutha Blumenthala. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRTEJCDPONEC5SWLLLNCKMPQP4V6VTRV?issuepage=30)
 
-**1 X 1906** — Zaczyna działać spółka braci Bergemannów, fabryka cegły z piasku i wapna. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LMKP7F5YXF6K3BL4ZJKF6EYEK5HIZQBC?issuepage=25)
+**1 X 1906** — Zaczyna działać spółka braci Bergemannów, fabryka cegły z piasku i wapna. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LMKP7F5YXF6K3BL4ZJKF6EYEK5HIZQBC?issuepage=25)
 
-**X 1912** — Pies policyjny Lux szuka sprawcy spiłowania drzew. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5)
+**X 1912** — Pies policyjny Lux szuka sprawcy spiłowania drzew. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5)
 
 **7 VI 1913** — Balon z Berlina ląduje 400 metrów od celu. [39](https://archive.org/details/wienerlsz_jg12/page/n228/mode/1up)
 
 **1914** — Telefon numer 1 ma browar w Kaldau. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up)
 
-**1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [86](https://doi.org/10.5281/zenodo.18330751)
 
-**XII 1917** — Gazeta podaje, że zmarł nadleśniczy Hutterot z Lindenbergu. [154](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
+**XII 1917** — Gazeta podaje, że zmarł nadleśniczy Hutterot z Lindenbergu. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
 
-**VI 1918** — Pies Puff szuka skradzionych konserw i trafia na skład wojskowych rzeczy. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1)
+**VI 1918** — Pies Puff szuka skradzionych konserw i trafia na skład wojskowych rzeczy. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1)
 
-**VII 1920** — Majster Schwanz może się odtąd nazywać Schwanitz. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8)
+**VII 1920** — Majster Schwanz może się odtąd nazywać Schwanitz. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8)
 
-**30 IX 1921** — Statut spółdzielni, która ma sprowadzać prąd. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31)
+**30 IX 1921** — Statut spółdzielni, która ma sprowadzać prąd. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31)
 
-**1923** — Kaldau zostaje częścią Człuchowa, według niemieckiej Wikipedii. [109](https://de.wikipedia.org/wiki/Kreis_Schlochau)
+**1923** — Kaldau zostaje częścią Człuchowa, według niemieckiej Wikipedii. [110](https://de.wikipedia.org/wiki/Kreis_Schlochau)
 
-**wiosna 1925** — Nacjonaliści w drodze do Kaldau wybijają okna synagogi w Człuchowie. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
+**wiosna 1925** — Nacjonaliści w drodze do Kaldau wybijają okna synagogi w Człuchowie. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3)
 
-**1927** — Sekretarz leśny strzela do kłusownika. [75](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
+**1927** — Sekretarz leśny strzela do kłusownika. [76](https://archive.org/details/deutsche-forst-zeitung-422/page/n76)
 
 **1928** — Podania zapisane od dzieci. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/124/)
 
-**VII 1930** — Kołdowo w pasie granicznym. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
+**VII 1930** — Kołdowo w pasie granicznym. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
 
 **9 VIII 1932** — Leśniczy strzela do robotników. [44](https://www.digitale-sammlungen.de/de/view/bsb00001170?page=1738)
 
-**31 XII 1937** — Firma „Kaldauer Tonwerke” wykreślona. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17)
+**31 XII 1937** — Firma „Kaldauer Tonwerke” wykreślona. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17)
 
-**9 XII 1942** — Z Berlina do Auschwitz wywieziono Alexa Sommerfelda, urodzonego w Kołdowie. [129](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg)
+**9 XII 1942** — Z Berlina do Auschwitz wywieziono Alexa Sommerfelda, urodzonego w Kołdowie. [130](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg)
 
 **20 II 1945** — Zdjęcie lotnicze z nieznanym obozem. [46](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=146)
 
-**26 albo 27 II 1945** — Armia radziecka zajmuje Człuchów. [65](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**26 albo 27 II 1945** — Armia radziecka zajmuje Człuchów. [66](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **1948** — „Przedmieście rolnicze” Człuchowa. [48](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 **1956** — Józef Mikołajczyk zostaje sołtysem. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540)
 
-**27 XI 1958** — Pola Kałdowa są jeszcze w granicach miasta. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958)
+**27 XI 1958** — Pola Kałdowa są jeszcze w granicach miasta. [97](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958)
 
-**VIII 1967** — Punkt skupu lnu ma przyjmować robotników. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66705)
+**VIII 1967** — Punkt skupu lnu ma przyjmować robotników. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66705)
 
-**1 I 1969** — Kołdowo przestaje należeć do Człuchowa. [148](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
+**1 I 1969** — Kołdowo przestaje należeć do Człuchowa. [149](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
 
 **9 XII 1972** — Uchwała: Kołdowo wchodzi do nowej gminy Chrząstowo. [51](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536)
 
 **1973** — Krowa Lina jest trzecia w województwie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72616)
 
-**29 XI 1980** — Dąb w Skórzewie zostaje pomnikiem przyrody. [159](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf)
+**29 XI 1980** — Dąb w Skórzewie zostaje pomnikiem przyrody. [160](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf)
 
-**I 1989** — Spór z PGR-em o cenę ziemniaków. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
+**I 1989** — Spór z PGR-em o cenę ziemniaków. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
 
-**IV 1989** — Dzieci ze szkoły w Kołdowie śpiewają w Człuchowie. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978)
+**IV 1989** — Dzieci ze szkoły w Kołdowie śpiewają w Człuchowie. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978)
 
 **VI 2000** — Strażacy chłodzą butlę ponad dwadzieścia godzin. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59868)
 
-**X 2000** — W Człuchowie i Ględowie uroczyście puszczają gaz. Kołdowo ma stację i przyłącza. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+**X 2000** — W Człuchowie i Ględowie uroczyście puszczają gaz. Kołdowo ma stację i przyłącza. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
 
 **III 2003** — Odchodzi sołtys Józef Mikołajczyk. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540)
 
-**IX 2005** — Dożynki i loteria w Kołdowie. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
+**IX 2005** — Dożynki i loteria w Kołdowie. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
 
-**III 2007** — Gazeta pokazuje kamień ku pamięci nadleśniczego Grzymały. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044)
+**III 2007** — Gazeta pokazuje kamień ku pamięci nadleśniczego Grzymały. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044)
 
 **VI 2008** — Zebranie w sprawie obwodnicy. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82516)
 
 **IX 2008** — Pieniądze na miejsce spotkań nad jeziorem. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82578)
 
-**VI 2010** — Gmina kończy budowę kanalizacji. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
+**VI 2010** — Gmina kończy budowę kanalizacji. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
 
 ## Liczby, nazwy, osoby
 
@@ -693,7 +697,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1910 | 1164 | 164 domy. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
 | 2002 | 640 | Spis powszechny. [61](https://www.polskawliczbach.pl/wies_Koldowo) |
 | 2021 | 1094 | Spis powszechny. [61](https://www.polskawliczbach.pl/wies_Koldowo) |
-| 2025 | 586 | Zameldowani na stałe, dane gminy. [70](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
+| 2025 | 586 | Zameldowani na stałe, dane gminy. [71](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -745,7 +749,7 @@ Szukaj zestawu *Kaldau, Kreis Schlochau*. Samo *Kaldau* albo *Kałdowo* to w wy
 
 Od 1874 roku wieś miała własny urząd stanu cywilnego (*Standesamt Kaldau*). [21](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=101) [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) W 1927 roku był już wspólny z miastem. [41](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/143/) Ewangelicy i katolicy należeli do parafii w Człuchowie. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n215/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [69](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -835,7 +839,7 @@ Zur Familienforschung: eigenes Standesamt Kaldau, Pfarreien in Schlochau. Nicht 
 
 Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
 
-1. [Schriften der Naturforschenden Gesellschaft in Danzig, Neue Folge, t. 5 (sprawozdanie za lata osiemdziesiąte XIX w.)](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324) · DE  
+1. [Schriften der Naturforschenden Gesellschaft in Danzig, Neue Folge, t. 7 (sprawozdanie za lata osiemdziesiąte XIX w.)](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324) · DE  
    Groby skrzynkowe w powiecie człuchowskim: Kaldau, Buschwinkel, Damnitzer Mühle, Mossin i Marienfelde. — Odczyt ze skanu · XII 2026
 
 2. [A. Lissauer, Die prähistorischen Denkmäler der Provinz Westpreussen, 1887](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=113) · DE  
@@ -1027,292 +1031,295 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 64. [Thorner Ostdeutsche Zeitung nr 224, 25 IX 1890](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72213088) · DE  
    Ten sam grób w Kaldau: pochówek sprzed około 12 lat, sprawca nieznany, we wsi plotki o rabunku, zemście i zabobonie. — Tekst rozpoznany maszynowo · XII 2026
 
-65. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-pomieranskaja nastupatielnaja opieracija, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
+65. [M. Toeppen o folwarkach zakonu krzyżackiego, „Altpreußische Monatsschrift”, t. 7, 1870](https://www.digitale-sammlungen.de/de/view/bsb11039364?page=473) · DE  
+   S. 461: folwarki w okręgu człuchowskim; w 1420 roku dochodzi Kaldenhof, „etwa Kaldau bei Schlochau?”. — Odczyt ze skanu · I 2027
+
+66. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-pomieranskaja nastupatielnaja opieracija, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
    Rozdz. 4: walki o rejon Schlochau 24–26 II 1945. — Sprawdzono ze źródłem · XII 2026
 
-66. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 XII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589) · PL  
+67. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 XII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589) · PL  
    Rzeczka Silnica płynie przez Kołdowo i wpada do jeziora Krępsk. — Tekst rozpoznany maszynowo · XII 2026
 
-67. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 34](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+68. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 34](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
    S. 49: przywilej komtura Ludolfa Hakego dla młynarza Bernharda, 5 VI 1351. — Odczyt ze skanu · XII 2026
 
-68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-69. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+70. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
    Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
 
-70. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+71. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
-71. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego w Kwidzynie, nr 1, 4 I 1839](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23) · DE  
+72. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego w Kwidzynie, nr 1, 4 I 1839](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=23) · DE  
    S. 1, poz. 1: działka mistrza stolarskiego Gottlieba Königa w Kaldau, odebrana za zaległe raty, idzie na licytację 16 I 1839 o dziesiątej. — Odczyt ze skanu · XII 2026
 
-72. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego w Kwidzynie, 28 XII 1838](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=887) · DE  
+73. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego w Kwidzynie, 28 XII 1838](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=887) · DE  
    To samo ogłoszenie z 11 XII 1838, pierwszy druk. — Odczyt ze skanu · XII 2026
 
-73. [Amtsblatt für den Regierungsbezirk Marienwerder, 1843](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) · DE  
+74. [Amtsblatt für den Regierungsbezirk Marienwerder, 1843](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) · DE  
    S. 68: pułk ułanów szuka zbiega Franza Steindorfa, wziętego do wojska w Kaldau. Opis wyglądu i ubrania. — Odczyt ze skanu · XII 2026
 
-74. [Thorner Presse nr 193, 1887](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1) · DE  
+75. [Thorner Presse nr 193, 1887](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_193_152668/page/n1) · DE  
    Wiadomość z 16 VIII: trzynastoletni syn ogrodnika Seydla z Kaldau poszedł na jagody i nie wrócił. — Odczyt ze skanu · XII 2026
 
-75. [Deutsche Forst-Zeitung, t. 42, nr 29, 1927](https://archive.org/details/deutsche-forst-zeitung-422/page/n76) · DE  
+76. [Deutsche Forst-Zeitung, t. 42, nr 29, 1927](https://archive.org/details/deutsche-forst-zeitung-422/page/n76) · DE  
    S. 808–809: leśnicy z Lindenbergu i bracia Kujawscy z Kaldau. — Odczyt ze skanu · XII 2026
 
-76. [Głos Pomorza, styczeń 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) · PL  
+77. [Głos Pomorza, styczeń 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) · PL  
    Spór rolników z Krępska, Kołdowa i Stołczna z PGR-em Wyczechy o cenę ziemniaków dla gorzelni. — Tekst rozpoznany maszynowo · XII 2026
 
-77. [Program progimnazjum w Debrznie (Pr. Friedland), 1896](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) · DE  
+78. [Program progimnazjum w Debrznie (Pr. Friedland), 1896](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) · DE  
    S. 11: absolwenci ze świadectwem dojrzałości do obersekundy, Wielkanoc 1896. — Odczyt ze skanu · XII 2026
 
-78. [Program progimnazjum w Debrznie (Pr. Friedland), 1902](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) · DE  
+79. [Program progimnazjum w Debrznie (Pr. Friedland), 1902](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) · DE  
    S. 12: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1901/02. — Odczyt ze skanu · XII 2026
 
-79. [Program progimnazjum w Debrznie (Pr. Friedland), 1884](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) · DE  
+80. [Program progimnazjum w Debrznie (Pr. Friedland), 1884](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) · DE  
    S. 18: tabela egzaminu końcowego, Wielkanoc 1884. — Odczyt ze skanu · XII 2026
 
-80. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
+81. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
    S. 88–89: 5, 6 i 7 VIII 1887: Springsee, Feldsee, nadleśnictwo Lindenberg. — Odczyt ze skanu · XII 2026
 
-81. [Haus der Abgeordneten, sesja 1876, druk nr 109, s. 720](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) · DE  
+82. [Haus der Abgeordneten, sesja 1876, druk nr 109, s. 720](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) · DE  
    Wybory uzupełniające w okręgu Chojnice–Tuchola–Człuchów w listopadzie 1875 roku: unieważniony wybór landrata von Tepper-Laskiego w Kaldau, na jego miejsce Müller. — Odczyt ze skanu · XII 2026
 
-82. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
+83. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
    Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
 
-83. [„Der Gesellige”, Grudziądz, nr 240, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_240_246314/page/n1) · DE  
+84. [„Der Gesellige”, Grudziądz, nr 240, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_240_246314/page/n1) · DE  
    Wiadomość z Człuchowa z 10 października: jubileusz nauczyciela Gohra — Odczyt ze skanu · XII 2026
 
-84. [„Der Gesellige”, Grudziądz, nr 248, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2) · DE  
+85. [„Der Gesellige”, Grudziądz, nr 248, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n2) · DE  
    Wiadomość z Człuchowa z 19 października: włamanie w Kaldau — Odczyt ze skanu · XII 2026
 
-85. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+86. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 168 wpisów z miejscem Kaldau, Kreis Schlochau, 143 różne nazwiska z imieniem, 33 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kladau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
-86. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+87. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
-87. [„Thorner Presse”, Toruń, nr 8, 1887](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_008_152460/page/n2) · DE  
+88. [„Thorner Presse”, Toruń, nr 8, 1887](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_008_152460/page/n2) · DE  
    Wiadomość z Człuchowa z 6 stycznia: powiatowa szkółka drzew w Kaldau — Odczyt ze skanu · XII 2026
 
-88. [„Der Gesellige”, Grudziądz, nr 179, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4) · DE  
+89. [„Der Gesellige”, Grudziądz, nr 179, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n4) · DE  
    Opis robót ręcznych na wystawie w Grudziądzu: Agnes Markert z Kaldau — Odczyt ze skanu · XII 2026
 
-89. [„Der Gesellige”, Grudziądz, nr 167, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) · DE  
+90. [„Der Gesellige”, Grudziądz, nr 167, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n1) · DE  
    Wiadomość z powiatu chojnickiego z 17 lipca: wścieklizna w pobliżu Kaldau — Odczyt ze skanu · XII 2026
 
-90. [„Die Presse”, Toruń, nr 240, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5) · DE  
+91. [„Die Presse”, Toruń, nr 240, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_240_166738/page/n5) · DE  
    Wiadomość z Człuchowa z 10 października: ścięte drzewa owocowe i pies policyjny — Odczyt ze skanu · XII 2026
 
-91. [„Der Gesellige”, Grudziądz, nr 276, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_276_246358/page/n4) · DE  
+92. [„Der Gesellige”, Grudziądz, nr 276, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_276_246358/page/n4) · DE  
    Wiadomość o jubileuszu 50 lat służby kasjera leśnego Egidy’ego w Kołdowie — Odczyt ze skanu · XII 2026
 
-92. [„Der Gesellige”, Grudziądz, nr 92, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4) · DE  
+93. [„Der Gesellige”, Grudziądz, nr 92, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4) · DE  
    Wiadomość z powiatu człuchowskiego z 17 kwietnia: Egidy odchodzi na emeryturę i dostaje order — Odczyt ze skanu · XII 2026
 
-93. [„Der Gesellige”, Grudziądz, nr 38, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_038_257479/page/n6) · DE  
+94. [„Der Gesellige”, Grudziądz, nr 38, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_038_257479/page/n6) · DE  
    Ogłoszenie: Leistikow, kapitan w stanie spoczynku i kasjer leśny w „Kaldau bei Schlochau”, szuka wychowawczyni — Odczyt ze skanu · XII 2026
 
-94. [„Der Gesellige”, Grudziądz, nr 16, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_016_263986/page/n5) · DE  
+95. [„Der Gesellige”, Grudziądz, nr 16, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_016_263986/page/n5) · DE  
    Ogłoszenie nadleśnictwa Pflastermühl: za drewno płaci się w kasie leśnej w Rzeczenicy — Odczyt ze skanu · XII 2026
 
-95. [„Der Gesellige”, Grudziądz, nr 224, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4) · DE  
+96. [„Der Gesellige”, Grudziądz, nr 224, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4) · DE  
    Wiadomość z Człuchowa z 21 września: od 1 października trzy kasy leśne zamiast dwóch — Odczyt ze skanu · XII 2026
 
-96. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1958, nr 10, 5 XII 1958](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958) · PL  
+97. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1958, nr 10, 5 XII 1958](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109958) · PL  
    S. 4, poz. 43, orzeczenie z 27 XI 1958: grunty „położone w granicach administracyjnych miasta Człuchowa”, w tym „osiedle Kałdowo”, 768,47 ha. — Odczyt ze skanu · XII 2026
 
-97. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1968, nr 2, 15 II 1968](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341) · PL  
+98. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1968, nr 2, 15 II 1968](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341) · PL  
    S. 9, wykaz dróg według stanu na 31 XII 1966. Droga nr 472 Kałdowo–Dąbki–Płaszczyca: „m. Człuchów, gromada Człuchów (Wieś), Sąpolno”. — Odczyt ze skanu · XII 2026
 
-98. [Głos Koszaliński / Głos Słupski, 19 X 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66067) · PL  
+99. [Głos Koszaliński / Głos Słupski, 19 X 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66067) · PL  
    S. 4: konkurs łąkowy, wysokie zbiory siana zespołu z Kałdowa. — Tekst rozpoznany maszynowo · XII 2026
 
-99. [Głos Koszaliński / Głos Słupski, 11 VIII 1967, nr 192 (4610)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66705) · PL  
+100. [Głos Koszaliński / Głos Słupski, 11 VIII 1967, nr 192 (4610)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66705) · PL  
    S. 4: ogłoszenie zakładów „Płytolen”, punkty skupu słomy lnianej, wśród nich Kałdowo, pow. Człuchów. — Tekst rozpoznany maszynowo · XII 2026
 
-100. [Głos Koszaliński / Głos Słupski, 10 IX 1970, nr 253 (5648)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70591) · PL  
+101. [Głos Koszaliński / Głos Słupski, 10 IX 1970, nr 253 (5648)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70591) · PL  
    S. 4: przetarg na przewóz lnu, trasa Kałdowo – Biały Bór, 40 km. — Tekst rozpoznany maszynowo · XII 2026
 
-101. [Głos Pomorza, 27 IV 1989, nr 99 (11439)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978) · PL  
+102. [Głos Pomorza, 27 IV 1989, nr 99 (11439)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978) · PL  
    S. 7: przegląd śpiewających szóstek zuchowych w Człuchowie, uczestnicy ze szkół podstawowych, także z Kołdowa. — Tekst rozpoznany maszynowo · XII 2026
 
-102. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) · PL  
+103. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) · PL  
    S. 2: stacje redukcyjne w Kołdowie i Ględowie, sieć z przyłączami do budynków, gaz z kierunku Chojnic. — Tekst rozpoznany maszynowo · XII 2026
 
-103. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) · PL  
+104. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) · PL  
    S. 3: „Popłynął gaz”, uroczystość w Człuchowie i Ględowie, 146 przyłączy w gminie. — Tekst rozpoznany maszynowo · XII 2026
 
-104. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 X 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611) · PL  
+105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 X 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611) · PL  
    S. 3: „Dwie wsie: Ględowo oraz Kołdowo mają już gaz”, mówi wójt. — Odczyt ze skanu · XII 2026
 
-105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
    S. 5: 18,3 km kanalizacji dla Kołdowa, Piaskowa, Dąbek i Nowosiółek, zanieczyszczony strumień i jezioro Krępsk. — Tekst rozpoznany maszynowo · XII 2026
 
-106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630) · PL  
+107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630) · PL  
    S. 5: gmina Człuchów kończy budowę, 700 mieszkańców czterech miejscowości. — Tekst rozpoznany maszynowo · XII 2026
 
-107. [„Der Gesellige”, Grudziądz, nr 217, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) · DE  
+108. [„Der Gesellige”, Grudziądz, nr 217, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) · DE  
    Wiadomość z 14 września: sejmik ma mówić o przyłączeniu Kaldau do miasta — Odczyt ze skanu · XII 2026
 
-108. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
+109. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
    Wiadomość z 23 października: co uchwalił sejmik powiatowy. O Kaldau nie ma tam mowy — Odczyt ze skanu · XII 2026
 
-109. [Wikipedia niemiecka, hasło Kreis Schlochau](https://de.wikipedia.org/wiki/Kreis_Schlochau) · DE  
+110. [Wikipedia niemiecka, hasło Kreis Schlochau](https://de.wikipedia.org/wiki/Kreis_Schlochau) · DE  
    Lista gmin: „Kaldau, 1923 zur Stadt Schlochau” — Opracowanie wtórne · odczyt XII 2026
 
-110. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 26 VIII 1823](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15) · DE  
+111. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 26 VIII 1823](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15) · DE  
    S. 15, ogłoszenie rejencji w Kwidzynie z 18 VII 1823: dzierżawa folwarków Schlochau i Kaldau na osiemnaście lat, z browarem, karczmami i rybołówstwem. — Odczyt ze skanu · XII 2026
 
-111. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 19 VII 1868](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5) · DE  
+112. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 19 VII 1868](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLFCWXLJJMMUT2XRK5LIWC7AF4QXZT5V?issuepage=5) · DE  
    S. 5, wiadomość z Człuchowa: złote wesele emerytowanego leśniczego Borka z Kaldau 15 VII. — Odczyt ze skanu · XII 2026
 
-112. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 III 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKNOJS6KTXIK2P42LVRYFSKKLHOMTAN6?issuepage=11) · DE  
+113. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 III 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKNOJS6KTXIK2P42LVRYFSKKLHOMTAN6?issuepage=11) · DE  
    S. 11: pozew kupca Rosenthala z Człuchowa o 75 marek za welocyped. — Odczyt ze skanu · XII 2026
 
-113. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 X 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NOD655YNAWZQW5HWKCULJUGG3CVEO2JF?issuepage=14) · DE  
+114. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 X 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NOD655YNAWZQW5HWKCULJUGG3CVEO2JF?issuepage=14) · DE  
    S. 14: firma R. Weinberg w Ględowie, właściciel kupiec Rudolph Weinberg z Kaldau. — Odczyt ze skanu · XII 2026
 
-114. [National-Zeitung, 8 XI 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/67RSRYJM2CDCYV25GCNEZLQLNACYMHFY?issuepage=2) · DE  
+115. [National-Zeitung, 8 XI 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/67RSRYJM2CDCYV25GCNEZLQLNACYMHFY?issuepage=2) · DE  
    S. 2: list R. Weinberga z Kaldau do gazety „Der Gesellige” o wyborach w Chojnicach. — Odczyt ze skanu · XII 2026
 
-115. [National-Zeitung, 22 IV 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNGPEOBUH4KRPYI55WTGGJQNHUAP7C2K?issuepage=2) · DE  
+116. [National-Zeitung, 22 IV 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNGPEOBUH4KRPYI55WTGGJQNHUAP7C2K?issuepage=2) · DE  
    S. 2: Weinberg przemawia na zebraniu wyborców okręgu człuchowsko-złotowskiego. — Odczyt ze skanu · XII 2026
 
-116. [Staatsbürger-Zeitung, 19 V 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) · DE  
+117. [Staatsbürger-Zeitung, 19 V 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) · DE  
    S. 2: zebranie w Ględowie i wyzwiska pod adresem Weinberga. Gazeta antysemicka. — Odczyt ze skanu · XII 2026
 
-117. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 30 XII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIQX2QB3Q6XUOQDYNRWCQQRDCKNBAMUM?issuepage=20) · DE  
+118. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 30 XII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIQX2QB3Q6XUOQDYNRWCQQRDCKNBAMUM?issuepage=20) · DE  
    S. 20: upadłość kupca Rudolfa Weinberga w Człuchowie. — Odczyt ze skanu · XII 2026
 
-118. [Deutsche Tageszeitung, 23 III 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15) · DE  
+119. [Deutsche Tageszeitung, 23 III 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15) · DE  
    S. 15, ogłoszenie P. Platha z Przechlewa: mały majątek Kaldau na sprzedaż. — Odczyt ze skanu · XII 2026
 
-119. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 12 XII 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LMKP7F5YXF6K3BL4ZJKF6EYEK5HIZQBC?issuepage=25) · DE  
+120. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 12 XII 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LMKP7F5YXF6K3BL4ZJKF6EYEK5HIZQBC?issuepage=25) · DE  
    S. 25: wpis firmy „Gebrüder Bergemann, Kalksandsteinfabrik Kaldau”. — Odczyt ze skanu · XII 2026
 
-120. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 20 VIII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8) · DE  
+121. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 20 VIII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRIMHUULKZTZRG44LYXXKC4ZMMFIX2NG?issuepage=8) · DE  
    S. 8: cztery osoby o nazwisku Schwanz mogą się nazywać Schwanitz, zgoda z 19 VII 1920. — Odczyt ze skanu · XII 2026
 
-121. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 17 VIII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FNBATQH4TUBSD7QKMGBASZIQSSJOAWYP?issuepage=8) · DE  
+122. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 17 VIII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FNBATQH4TUBSD7QKMGBASZIQSSJOAWYP?issuepage=8) · DE  
    S. 8: porucznik marynarki Schultz, urodzony w Kaldau, może się nazywać Schultz-Kalau. — Odczyt ze skanu · XII 2026
 
-122. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 3 XI 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31) · DE  
+123. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 3 XI 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPXDM4SBFIUYVQZK76ZDHIOBNAAOCJVE?issuepage=31) · DE  
    S. 31: wpis spółdzielni elektrycznej w Kaldau, statut z 30 IX 1921. — Odczyt ze skanu · XII 2026
 
-123. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 11 V 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38) · DE  
+124. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 11 V 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QVDSYBTXQ7R4DXY3ZGATDDVO2AZXQPR7?issuepage=38) · DE  
    S. 38: firma „Schwanitz und Giesel” w Kaldau, założona 1 III 1922. — Odczyt ze skanu · XII 2026
 
-124. [Berliner Tageblatt, 2 IX 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3) · DE  
+125. [Berliner Tageblatt, 2 IX 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7P4HGAR47QMMCB647UDDWLYD4KPECGIS?issuepage=3) · DE  
    S. 3, artykuł „Mißbrauch der Amnestie”: wybicie szyb w synagodze w Człuchowie i umorzenie sprawy. — Odczyt ze skanu · XII 2026
 
-125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
+126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
    S. 6: wiejskie dożynki w Kołdowie, loteria. — Tekst rozpoznany maszynowo · XII 2026
 
-126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003, nr 37 (254)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
+127. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003, nr 37 (254)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
    S. 6: konkurs na wieniec na dożynkach gminy Człuchów, „stół obfitości” z Kołdowa. — Tekst rozpoznany maszynowo · XII 2026
 
-127. [„Die Presse”, Toruń, nr 211, 8 IX 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4) · DE  
+128. [„Die Presse”, Toruń, nr 211, 8 IX 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4) · DE  
    Wiadomość z Człuchowa z 4 września: miasto chce przyłączyć część Kołdowa — Odczyt ze skanu · XII 2026
 
-128. [Kamienie pamięci w Berlinie, Alex Sommerfeld](https://www.stolpersteine-berlin.de/de/prenzlauer-allee/15/alex-sommerfeld) · DE  
+129. [Kamienie pamięci w Berlinie, Alex Sommerfeld](https://www.stolpersteine-berlin.de/de/prenzlauer-allee/15/alex-sommerfeld) · DE  
    za Muzeum Warsztatu dla Niewidomych Ottona Weidta; Alex i jego żona Rosa zamordowani w Auschwitz — Strona internetowa · XII 2026
 
-129. [Wikipedia, kamienie pamięci w Berlinie-Prenzlauer Berg](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg) · DE  
+130. [Wikipedia, kamienie pamięci w Berlinie-Prenzlauer Berg](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Prenzlauer_Berg) · DE  
    Alex Sommerfeld, ur. 1879 w Kołdowie, „Kaldau koło Człuchowa”, handlarz, robotnik w warsztacie Ottona Weidta — Strona internetowa · XII 2026
 
-130. [Lista wywiezionych do Warszawy, 3 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) · DE  
+131. [Lista wywiezionych do Warszawy, 3 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) · DE  
    Isidor Weile i Recha Leopold, urodzeni w Kołdowie; lista odtworzona po latach — Odczyt ze skanu · XII 2026
 
-131. [Lista wywiezionych do Warszawy, 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) · DE  
+132. [Lista wywiezionych do Warszawy, 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) · DE  
    Selma Schwarz z domu Vansburger, ur. 1890 w Kołdowie; lista odtworzona po latach — Odczyt ze skanu · XII 2026
 
-132. [„Der Gesellige”, Grudziądz, nr 174, VII 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1) · DE  
+133. [„Der Gesellige”, Grudziądz, nr 174, VII 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_174_245926/page/n1) · DE  
    Wiadomość z Człuchowa: leśniczy Stenger, jeleń i dwa dziki. — Odczyt ze skanu · XII 2026
 
-133. [Gladbacher Volkszeitung, 5 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) · DE  
+134. [Gladbacher Volkszeitung, 5 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) · DE  
    S. 1: skarga na okręgi wyborcze w powiecie. Gazeta katolicka. — Odczyt ze skanu · XII 2026
 
-134. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
+135. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
    S. 1: przebieg linii zamykającej celny pas graniczny. — Odczyt ze skanu · XII 2026
 
-135. [Deutscher Reichsanzeiger, 20 XI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRTEJCDPONEC5SWLLLNCKMPQP4V6VTRV?issuepage=30) · DE  
+136. [Deutscher Reichsanzeiger, 20 XI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRTEJCDPONEC5SWLLLNCKMPQP4V6VTRV?issuepage=30) · DE  
    S. 30: wpis firmy „Kaldauer Thonwerke, Helmuth Blumenthal” z 7 listopada. — Odczyt ze skanu · XII 2026
 
-136. [Deutscher Reichsanzeiger, 18 VIII 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UDCYQOI77IBUHMFPGBJRF4HIBDJCXABF?issuepage=19) · DE  
+137. [Deutscher Reichsanzeiger, 18 VIII 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UDCYQOI77IBUHMFPGBJRF4HIBDJCXABF?issuepage=19) · DE  
    S. 19: wpis spółki „Norddeutsche Bergbau-Aktiengesellschaft” w sądzie w Polanowie, cel, kapitał, założyciele, zarząd i rada. — Odczyt ze skanu · XII 2026
 
-137. [Deutscher Reichsanzeiger, 26 III 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3KAYW563S52XYRZBZR2FYZTA3KCLUQ7Z?issuepage=18) · DE  
+138. [Deutscher Reichsanzeiger, 26 III 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3KAYW563S52XYRZBZR2FYZTA3KCLUQ7Z?issuepage=18) · DE  
    S. 18: wpis browaru Rudolpha Leya w Kołdowie z 22 marca. — Odczyt ze skanu · XII 2026
 
-138. [Deutscher Reichsanzeiger, 1 XII 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NY5RO6SP2ZP25FC3RD2FPGT2FQNTA4IB?issuepage=38) · DE  
+139. [Deutscher Reichsanzeiger, 1 XII 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NY5RO6SP2ZP25FC3RD2FPGT2FQNTA4IB?issuepage=38) · DE  
    S. 38: wpis firmy budowlanej Hermanna Knopa z Kołdowa z 14 listopada. — Odczyt ze skanu · XII 2026
 
-139. [Deutscher Reichsanzeiger, 11 XI 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HMPG4SZRPJB2AGGOJJVCZMTPTQGJOEV3?issuepage=27) · DE  
+140. [Deutscher Reichsanzeiger, 11 XI 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HMPG4SZRPJB2AGGOJJVCZMTPTQGJOEV3?issuepage=27) · DE  
    S. 27: wpis spółki „Johannamühle Blumenthal & Co.” z 2 listopada, wspólnicy. — Odczyt ze skanu · XII 2026
 
-140. [Deutscher Reichsanzeiger, 6 IX 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3FSY27VSDQMHCWIAY6IOH3YWYMWZECPG?issuepage=16) · DE  
+141. [Deutscher Reichsanzeiger, 6 IX 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3FSY27VSDQMHCWIAY6IOH3YWYMWZECPG?issuepage=16) · DE  
    S. 16: druga firma Blumenthala, w Człuchowie, wygasła 25 sierpnia. — Odczyt ze skanu · XII 2026
 
-141. [Deutscher Reichsanzeiger, 26 VIII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CMO5TEYQD23IFRVW5BNUY32Y4G722ACY?issuepage=21) · DE  
+142. [Deutscher Reichsanzeiger, 26 VIII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CMO5TEYQD23IFRVW5BNUY32Y4G722ACY?issuepage=21) · DE  
    S. 21: firma z Kołdowa przechodzi na Evę Blumenthal z Berlina, wpis z 14 sierpnia. — Odczyt ze skanu · XII 2026
 
-142. [Deutscher Reichsanzeiger, 16 II 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) · DE  
+143. [Deutscher Reichsanzeiger, 16 II 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) · DE  
    S. 17: firma wykreślona 31 XII 1937. — Odczyt ze skanu · XII 2026
 
-143. [„Der Gesellige”, Grudziądz, nr 286, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_286_246046/page/n5) · DE  
+144. [„Der Gesellige”, Grudziądz, nr 286, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_286_246046/page/n5) · DE  
    Wiadomość z powiatu człuchowskiego z 4 grudnia: polowania w nadleśnictwie Lindenberg. — Odczyt ze skanu · XII 2026
 
-144. [„Die Presse”, Toruń, nr 264, 9 XI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4) · DE  
+145. [„Die Presse”, Toruń, nr 264, 9 XI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4) · DE  
    Wiadomość z Człuchowa z 5 listopada: majątek pani Markert kupił Schneider — Odczyt ze skanu · XII 2026
 
-145. [Königsberger Hartungsche Zeitung, 26 VII 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) · DE  
+146. [Königsberger Hartungsche Zeitung, 26 VII 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) · DE  
    S. 2, wiadomość z Człuchowa z 22 lipca: odnalazł się syn gospodarza Kannenberga z Kaldau. — Tekst rozpoznany maszynowo · XII 2026
 
-146. [„Der Gesellige”, Grudziądz, nr 110, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) · DE  
+147. [„Der Gesellige”, Grudziądz, nr 110, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) · DE  
    Wiadomość z Człuchowa z 10 maja: Kulerski z Kaldau ma na razie uczyć muzyki. — Tekst rozpoznany maszynowo · XII 2026
 
-147. [Deutsche Tageszeitung, 11 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) · DE  
+148. [Deutsche Tageszeitung, 11 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) · DE  
    S. 9: zebranie związku Bauernbund w Człuchowie. Wśród mówców Schneider z Kaldau. Gazeta stała po stronie przeciwników związku. — Odczyt ze skanu · XII 2026
 
-148. [Dziennik Ustaw 1968, nr 45, poz. 331](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) · PL  
+149. [Dziennik Ustaw 1968, nr 45, poz. 331](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) · PL  
    S. 511–513: rozporządzenie z 10 grudnia 1968 roku o zmianie granic miast, punkt 2 o Człuchowie. Obowiązywało od 1 stycznia 1969 roku. — Odczyt ze skanu · XII 2026
 
-149. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) · PL  
+150. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) · PL  
    S. 13: „Pamiętają o prekursorze”, głaz przy leśnej drodze. — Tekst rozpoznany maszynowo · XII 2026
 
-150. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 VI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357) · PL  
+151. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 VI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357) · PL  
    S. 8: „W prezencie od »babci sąsiadki«”, Dzień Dziecka w Dąbkach. — Tekst rozpoznany maszynowo · XII 2026
 
-151. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
+152. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
    S. 2: „Truskawki z wołowiną”, przepis z Kołdowa. — Tekst rozpoznany maszynowo · XII 2026
 
-152. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 III 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82616) · PL  
+153. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 III 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82616) · PL  
    S. 2: przepisy z Kołdowa na pasztet z królika i jaskółcze gniazda. — Tekst rozpoznany maszynowo · XII 2026
 
-153. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) · PL  
+154. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) · PL  
    S. 2: setne urodziny mieszkanki Dąbek. — Tekst rozpoznany maszynowo · XII 2026
 
-154. [„Die Presse”, Toruń, nr 292, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) · DE  
+155. [„Die Presse”, Toruń, nr 292, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) · DE  
    Wiadomość z Człuchowa z 12 grudnia: śmierć nadleśniczego Hutterota. — Odczyt ze skanu · XII 2026
 
-155. [„Die Presse”, Toruń, nr 147, czerwiec 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1) · DE  
+156. [„Die Presse”, Toruń, nr 147, czerwiec 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_147_170449/page/n1) · DE  
    Wiadomość z Chojnic z 23 czerwca: „Ein großes Diebeslager mit Militärsachen”. — Odczyt ze skanu · XII 2026
 
-156. [„Die Presse”, Toruń, nr 23, styczeń 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_023_170308/page/n1) · DE  
+157. [„Die Presse”, Toruń, nr 23, styczeń 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_023_170308/page/n1) · DE  
    Wiadomość z Chojnic z 23 stycznia o kradzieży policyjnego psa. — Odczyt ze skanu · XII 2026
 
-157. [„Die Presse”, Toruń, nr 29, luty 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_029_170314/page/n1) · DE  
+158. [„Die Presse”, Toruń, nr 29, luty 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_029_170314/page/n1) · DE  
    Wiadomość z Chojnic z 31 stycznia: Puff i sierżant Krüger jadą do Oliwy. — Odczyt ze skanu · XII 2026
 
-158. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+159. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI, powiat człuchowski: Kaldau, 1248 mieszkańców, 52 wyjeżdżających, 4,1 procent. — Odczyt ze skanu · XII 2026
 
-159. [Program ochrony środowiska dla Gminy Człuchów na lata 2020–2023](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf) · PL  
+160. [Program ochrony środowiska dla Gminy Człuchów na lata 2020–2023](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf) · PL  
    Tabela 36 na s. 82: dąb szypułkowy w Skórzewie, leśnictwo Lipie, obwód 480 cm, wysokość 20 m, pomnik przyrody od 29 XI 1980. — Odczyt ze skanu · XII 2026
 
-160. [„Danziger Zeitung”, nr 9416, 5 XI 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659831/page/n2) · DE  
+161. [„Danziger Zeitung”, nr 9416, 5 XI 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659831/page/n2) · DE  
    Prywatny telegram z Chojnic z 5 listopada: zebranie elektorów rozwiązane, jeden człowiek aresztowany. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
