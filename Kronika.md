@@ -284,9 +284,9 @@ Dwaj synowie nauczyciela Gohra skończyli progimnazjum w [Debrznie](https://adam
 
 ### Majątek na sprzedaż
 
-4 listopada 1902 roku pani Markert sprzedała majątek w Kołdowie, tuż pod Człuchowem. Kupił go Schneider, za 153 000 marek. [145](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4)
+4 listopada 1902 roku pani Markert sprzedała majątek w Kołdowie, tuż pod Człuchowem. Kupił go Schneider, za 153 000 marek. [145](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_264_164216/page/n4) Księga adresowa wydana w 1903 roku podaje jeszcze panią Markert i 168 hektarów. [164](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
-W marcu 1904 roku P. Plath z [Przechlewa](https://adamzorib.github.io/przechlewo/) dał ogłoszenie do gazety dla rolników. Sprzedawał „mój mały majątek Kaldau”, tuż przy mieście i dworcu. Miał 200 mórg bardzo dobrej, pszennej ziemi, 23 morgi łąk z torfem, dom z dziewięcioma pokojami i ładny ogród. Plath polecał go komuś, kto żyje z oszczędności, albo oficerowi, który odszedł z wojska. Na początek chciał od 12 do 15 tysięcy marek. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15) Kto kupił, nie wiemy. Nie wiemy też, czy był to ten sam majątek, który miała pani Markert.
+W marcu 1904 roku P. Plath z [Przechlewa](https://adamzorib.github.io/przechlewo/) dał ogłoszenie do gazety dla rolników. Sprzedawał „mój mały majątek Kaldau”, tuż przy mieście i dworcu. Miał 200 mórg bardzo dobrej, pszennej ziemi, 23 morgi łąk z torfem, dom z dziewięcioma pokojami i ładny ogród. Plath polecał go komuś, kto żyje z oszczędności, albo oficerowi, który odszedł z wojska. Na początek chciał od 12 do 15 tysięcy marek. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4OEN4UOHJHL4TRSH6OH5QSEHHBPXJ3S?issuepage=15) Kto kupił, nie wiemy. Nie wiemy też, czy był to ten sam majątek, który miała pani Markert. Plath sprzedawał dużo mniej ziemi, bo 223 morgi to około 57 hektarów.
 
 ### Zakład Blumenthala
 
@@ -1331,6 +1331,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 163. [„Wielkopolanin”, Poznań, 28 VII 1888](https://polona.pl/preview/a6a09362-09e0-48cb-a626-90127684b5a2) · PL  
    S. 3: pięć powiatowych szkółek owocowych, największa w Kołdowie. — Odczyt ze skanu · I 2027
+
+164. [Westpreussisches Güter-Adressbuch, Szczecin 1903, s. 142–143](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) · DE  
+   Kaldau: wdowa Agnes Markert, 168 ha, zwierzęta. Liczby są na stronie lewej, nazwiska na prawej. Przedmowa jest z listopada 1902 roku, więc liczby nie są młodsze. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 
